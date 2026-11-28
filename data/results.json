@@ -1,6 +1,6 @@
 {
   "scan": {
-    "completed_at": "2026-11-27T22:44:53.897188+00:00",
+    "completed_at": "2026-11-28T21:46:03.388290+00:00",
     "initialized": true,
     "baseline_keywords": [
       "Apiary",
@@ -68,15 +68,15 @@
     },
     "historical_pages_checked": 1,
     "sort": "mostrecent",
-    "started_at": "2026-11-27T22:44:44.225615+00:00",
+    "started_at": "2026-11-28T21:45:55.908807+00:00",
     "window_days": 7,
-    "created_after": 1795561289,
-    "created_before": 1795819484,
+    "created_after": 1795646693,
+    "created_before": 1795902355,
     "keywords_scanned": 29,
     "results_per_page": 50,
     "baseline_at": "2026-10-16T23:00:04.157499+00:00",
-    "last_successful_scan": "2026-11-27T22:44:53.897188+00:00",
-    "new_items_added": 5,
+    "last_successful_scan": "2026-11-28T21:46:03.388290+00:00",
+    "new_items_added": 8,
     "older_unseen_items_rejected": 0,
     "unavailable_items_rejected": 0
   },
@@ -113,6 +113,132 @@
   ],
   "items": [
     {
+      "id": "3847119671",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3847119671",
+      "title": "FTC 30k HH Map \"Planet Murder\"",
+      "creator": "",
+      "description": "72x48 symmetrical map taking place in (vague idea) the Planet of Murder additive load. Recommend using with FTC Horus Heresy base map. Primarily for 3.0 edition, but could work for 2.0. I offered a little note for thematic play but entirely up to you. Courtesy and shoutout to FTC for the base map on which I built this map on. Credit goes to them!",
+      "thumbnail": "https://images.steamusercontent.com/ugc/14674923738432200997/3F26AADA9EBBAABB0ADA81F6BA550F80CC92666F/",
+      "preview": "https://images.steamusercontent.com/ugc/14674923738432200997/3F26AADA9EBBAABB0ADA81F6BA550F80CC92666F/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-11-28T04:20:41+00:00",
+      "found_at": "2026-11-28T21:45:55.908807+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3847131251",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3847131251",
+      "title": "DIMENSIONAL FUSION",
+      "creator": "",
+      "description": "JUEGO DE CARTAS ORIGINAL BETA",
+      "thumbnail": "https://images.steamusercontent.com/ugc/12281897161040090841/826796B4F43841FAB9B54F871B003BF8CBDBA7FE/",
+      "preview": "https://images.steamusercontent.com/ugc/12281897161040090841/826796B4F43841FAB9B54F871B003BF8CBDBA7FE/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-11-28T04:58:41+00:00",
+      "found_at": "2026-11-28T21:45:55.908807+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3847181943",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3847181943",
+      "title": "Tower Defense PvP Card Game - Wall & Wave",
+      "creator": "",
+      "description": "[h1]Tower Defense PvP Card Game – Wall & Wave[/h1] [b]A competitive 1v1 tower defense card game for Tabletop Simulator.[/b] Build your maze, then send your monsters into your opponent's maze – at the same time. Every card you play has two sides. The front is a tower or a wall for your own maze. The back is a group of monsters – and it marches straight into your opponent's next wave. Build your defense, lengthen the path, and send your opponent a wave they cannot hold. The castle that falls first loses. [h2]TL;DR – how to play[/h2] [list] [*][b]Roll[/b] the block dice and drop mountains, forests and lakes into your opponent's grid. [*][b]Build:[/b] drag cards from your hand onto your grid. Each card builds a tower or wall – and its back sends monsters to your opponent. [*][b]Fight:[/b] both waves march at the same time, your towers shoot on their own. [*][b]Repeat[/b] – income, build, fight. Monsters get stronger every round. [*][b]Win:[/b] the last castle with lives left wins. No opponent? The bot takes the empty seat. [/list] [h2]How it plays[/h2] [list] [*][b]Build phase (60 s, simultaneous):[/b] spend gold on tower and wall cards and place them on your grid. The path must always stay open – every card you play also sends its monster group to your opponent. [*][b]Fight phase (automatic):[/b] both waves march through both mazes at the same time. Your towers fire on their own. [*][b]Every monster that reaches your castle costs lives.[/b] You start with 30 – reach 0 and you lose. [/list] [h2]Features[/h2] [list] [*]Two-sided cards: tower or wall on the front, monster group on the back [*]5 tower types – Wall, Arrow, Ice (slow), Cannon (splash), Mage [*]Three elements – Fire, Water, Lightning – that beat each other in a circle [*]Upgrade cards: improve a tower AND empower the last monster group you sent [*]Block stones at the start: both players roll a D10 and wall up each other's grid [*]Endless escalation: monsters grow stronger, wave dice, and a Send Zone once your grid is full [*]Path preview while dragging a card, animated shots, fast-forward when nothing is in range [*]Empty seat? A bot takes over and plays its cards [*]Full rulebook, quick reference and card list in the in-game Notebook [/list] [h2]Players[/h2] [list] [*]2 players (White vs. Red) – or 1 player against the bot [*]Playing time: about 20–60 minutes [*]Language: English [/list] [h2]Getting started[/h2] Load the game, sit at White or Red and let the host click [b]NEW GAME[/b] at the top of the screen. The rules are in the Notebook (Tabs: Rules, Quick Reference, Card List). [h2]Credits[/h2] © 2026 Napo_II. All rights reserved. Created 28.11.2026. All game ideas, rules and balancing by Napo_II. All code, images, 3D models and textures made with Claude Code (Claude Opus 5.5). Special thanks to our test player The Maniac. [i]Feedback and bug reports are welcome in the comments![/i]",
+      "thumbnail": "https://images.steamusercontent.com/ugc/11782481844006018157/E9CD40D7F754ADA5502E31350E8F2669DA00C4A9/",
+      "preview": "https://images.steamusercontent.com/ugc/11782481844006018157/E9CD40D7F754ADA5502E31350E8F2669DA00C4A9/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "Red Rising",
+        "Rolling Realms"
+      ],
+      "created_at": "2026-11-28T07:35:03+00:00",
+      "found_at": "2026-11-28T21:45:55.908807+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3847271200",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3847271200",
+      "title": "Escape the Dark Castle (all expansions premixed)",
+      "creator": "",
+      "description": "All the expansions already mixed together",
+      "thumbnail": "https://images.steamusercontent.com/ugc/15987379805935858404/968D25B54944E1AA2E0588B25FFF0D180A625C92/",
+      "preview": "https://images.steamusercontent.com/ugc/15987379805935858404/968D25B54944E1AA2E0588B25FFF0D180A625C92/",
+      "keywords": [
+        "Between Two Castles"
+      ],
+      "created_at": "2026-11-28T11:15:44+00:00",
+      "found_at": "2026-11-28T21:45:55.908807+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3847431332",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3847431332",
+      "title": "Dragon Overload [Scripted]",
+      "creator": "",
+      "description": "[url=https://boardgamegeek.com/boardgame/467495/dragon-overload][img]https://i.ibb.co/SXXCqBvW/cta-bgg.png[/img][/url] [url=https://steamcommunity.com/id/Malixx]ABOUT THIS MOD[/url] [img]https://i.ibb.co/pB4pBJWm/separator.png[/img] In Dragon Overload, you must outmaneuver your rival to control five unique landscapes. Each territory is tied to a specific dragon suit with power levels from 1 to 9. With only three slots available per player and landscape, every decision is high-stakes. Each time you deploy a dragon, you are forced to gift a card from the breeding zone to your opponent. While you can use deception by playing a limited number of cards face down, the ultimate challenge is maintaining order. If your dragons' power is so overwhelming that it doubles your opponent's, they will descend into a chaotic \"overload\", costing you the very land you sought to conquer. After only 15 minutes, the player who claims the most territories (or all of them), wins. Dragon Overload is manufactured from FSC certified materials. [h3]Key Features[/h3] • One-Click Setup • Auto-Refilling Cards • Automatic Score Calculation • Automatic Hand Sorting • Random First Player Selection • Snap Points • Custom Table Design [url=https://steamcommunity.com/id/Malixx]CREDITS[/url] [img]https://i.ibb.co/pB4pBJWm/separator.png[/img] [b]Designer:[/b] Jay Bendixen [b]Artist:[/b] Nele Diel [b]Publisher:[/b] Lookout Games [b]Modder:[/b] Malixx [code][b]Disclaimer[/b]: This is a non-official, fan-made mod. All rights and trademarks related to this game remain the property of their original creators and publishers. This project is not affiliated with or supported by the official creators or publishers. It is shared out of passion to help players discover the original game. If you enjoy this mod, please support the creators by purchasing the official game. For any removal requests, please contact me at [b]malixx.quilt499@slmail.me[/b] and I will respond promptly.[/code]",
+      "thumbnail": "https://images.steamusercontent.com/ugc/18209744617791694953/6913EA00B26E908C421D52A355C7D7BC45945D1E/",
+      "preview": "https://images.steamusercontent.com/ugc/18209744617791694953/6913EA00B26E908C421D52A355C7D7BC45945D1E/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-11-28T16:22:47+00:00",
+      "found_at": "2026-11-28T21:45:55.908807+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3847454520",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3847454520",
+      "title": "The Lamps are Going Out: World War I 2nd Edition",
+      "creator": "",
+      "description": "\"The lamps are going out all over Europe. We shall not see them lit again in our lifetime.\" -Sir Edward Gray BGG Page: https://boardgamegeek.com/boardgame/176146/the-lamps-are-going-out-world-war-i A medium difficulty strategy game from Compass Games covering the tumult of the Great War from Summer 1914 to Fall 1918. Muster your armies, attempt to breach the enemies trenches, and try to hold out until the Yanks come over there! I have attempted to the best of my ability to add everything from the 2nd Edition into this version of the game. I acquired the images in this mod from various sources, so the quality of the images will vary based on components. If anything is missing or incomplete feel free to let me know!",
+      "thumbnail": "https://images.steamusercontent.com/ugc/9400123428084174306/C8FD37E727537FD1C4859F1577C77DFE62AC0AC7/",
+      "preview": "https://images.steamusercontent.com/ugc/9400123428084174306/C8FD37E727537FD1C4859F1577C77DFE62AC0AC7/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-11-28T17:00:14+00:00",
+      "found_at": "2026-11-28T21:45:55.908807+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3847549682",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3847549682",
+      "title": "Magical Athlete But Deadlock",
+      "creator": "",
+      "description": "Magical Athlete But Deadlock is a Deadlock-themed remake of Magical Athlete! Roll a die and move your Hero that many spaces - but all the Heroes have wacky, game-breaking abilities. Push three lanes, plus deliver the Urn in a fourth mutli-lane route, then whoever has the most souls wins! Before the racing begins, players will draft the four Heroes they will have in the game and choose before each lane which to use. A Lane ends once two racers have crossed the finish line - with, generally, only these two players receiving souls. Big thanks to my friends Azazel and Heath for helping to come up with ideas for this :)",
+      "thumbnail": "https://images.steamusercontent.com/ugc/11435504483473253763/78DEBE8AD5CBB28F34923DDDED22C73FD2BE1E0D/",
+      "preview": "https://images.steamusercontent.com/ugc/11435504483473253763/78DEBE8AD5CBB28F34923DDDED22C73FD2BE1E0D/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "My Little Scythe",
+        "Rolling Realms"
+      ],
+      "created_at": "2026-11-28T19:48:33+00:00",
+      "found_at": "2026-11-28T21:45:55.908807+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3847593475",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3847593475",
+      "title": "Microlonies PvE Sandbox & Procedural Exploration",
+      "creator": "",
+      "description": "[h1]Microlonies — PvE Sandbox & Procedural Exploration[/h1] Experience Microlonies in a new way with an unofficial PvE sandbox variant inspired by open-world RPGs and procedural exploration. Develop your own ant colony, discover new territories, manage your resources and survive in a dynamic environment. Players share the same world without competing against each other. Cooperation is optional. [h2]Features[/h2] [list] [*][b]Expanded hexagonal map[/b] — More space to explore and develop your colony. [*][b]Procedural exploration[/b] — Discover randomly drawn terrain tiles with randomized orientations. [*][b]PvE gameplay[/b] — Face termites and a persistent hostile ant faction. [*][b]Hostile ant faction[/b] — Controlled by players using dice-based actions and predefined decision trees. [*][b]Randomized combat and hunting[/b] — Unpredictable encounters and casualties. [*][b]Dynamic world events[/b] — Floods, diseases, droughts, migrations and resource discoveries. [*][b]Food and survival system[/b] — Manage food production, consumption and progressive starvation. [*][b]Colony progression[/b] — Unlock higher action power as your colony grows. [*][b]Renewable resources[/b] — Recycle pheromones and revisit hunting grounds. [*][b]No mandatory endgame[/b] — Explore, expand and survive at your own pace. [*][b]Solo and multiplayer gameplay.[/b] [/list] [h2]Included[/h2] [list] [*]Expanded modular hexagonal map. [*]French and English rulebooks. [*]Visual decision trees and dice reference tables. [*]D4, D6, D8, D10, D12 and D20 mechanics. [/list] [h2]Important[/h2] This is an unofficial, experimental fan-made variant. The original Microlonies rules remain the foundation of the game, with additional mechanics designed for longer, non-competitive sessions. [b]Game balance is still being tested. Feedback and suggestions are welcome![/b] [hr][/hr] [i]All credit for the original game and artwork goes to their respective creators.[/i]",
+      "thumbnail": "https://images.steamusercontent.com/ugc/15074216852191448766/2350B79EDCA24D841191BC17D126F893BBF3D6B1/",
+      "preview": "https://images.steamusercontent.com/ugc/15074216852191448766/2350B79EDCA24D841191BC17D126F893BBF3D6B1/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-11-28T21:09:43+00:00",
+      "found_at": "2026-11-28T21:45:55.908807+00:00",
+      "is_new": true
+    },
+    {
       "id": "3846497109",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3846497109",
       "title": "Temple of the Crushing Wave",
@@ -125,7 +251,7 @@
       ],
       "created_at": "2026-11-27T00:28:29+00:00",
       "found_at": "2026-11-27T22:44:44.225615+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3846819839",
@@ -140,7 +266,7 @@
       ],
       "created_at": "2026-11-27T16:55:24+00:00",
       "found_at": "2026-11-27T22:44:44.225615+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3846855058",
@@ -157,7 +283,7 @@
       ],
       "created_at": "2026-11-27T18:03:47+00:00",
       "found_at": "2026-11-27T22:44:44.225615+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3846886639",
@@ -172,7 +298,7 @@
       ],
       "created_at": "2026-11-27T19:01:34+00:00",
       "found_at": "2026-11-27T22:44:44.225615+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3846928183",
@@ -187,7 +313,7 @@
       ],
       "created_at": "2026-11-27T20:27:34+00:00",
       "found_at": "2026-11-27T22:44:44.225615+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3845917392",
