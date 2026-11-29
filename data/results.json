@@ -1,6 +1,6 @@
 {
   "scan": {
-    "completed_at": "2026-11-28T21:46:03.388290+00:00",
+    "completed_at": "2026-11-29T21:47:22.904017+00:00",
     "initialized": true,
     "baseline_keywords": [
       "Apiary",
@@ -68,15 +68,15 @@
     },
     "historical_pages_checked": 1,
     "sort": "mostrecent",
-    "started_at": "2026-11-28T21:45:55.908807+00:00",
+    "started_at": "2026-11-29T21:47:15.387157+00:00",
     "window_days": 7,
-    "created_after": 1795646693,
-    "created_before": 1795902355,
+    "created_after": 1795729563,
+    "created_before": 1795988835,
     "keywords_scanned": 29,
     "results_per_page": 50,
     "baseline_at": "2026-10-16T23:00:04.157499+00:00",
-    "last_successful_scan": "2026-11-28T21:46:03.388290+00:00",
-    "new_items_added": 8,
+    "last_successful_scan": "2026-11-29T21:47:22.904017+00:00",
+    "new_items_added": 12,
     "older_unseen_items_rejected": 0,
     "unavailable_items_rejected": 0
   },
@@ -113,6 +113,194 @@
   ],
   "items": [
     {
+      "id": "3847651626",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3847651626",
+      "title": "MORDHEIM XXI Statue of Count Gotthard",
+      "creator": "",
+      "description": "Battlemap for Mordheim XXI The Mordheim riots in 1979 was started in this square when the self-obsessed Count Steinhardt ordered his men to tear down the statue of the city's founder and hero to the people, Count Gotthard, and replace it with an image of himself. Credit to VonDerBrelje for making the MORDHEIM XXI Mod to Saught for making the asset packs and to Shyllaena for playtesting",
+      "thumbnail": "https://images.steamusercontent.com/ugc/15182302113532968138/18A102B94147E7CA7CA9794025B1B67C1AE1E9B2/",
+      "preview": "https://images.steamusercontent.com/ugc/15182302113532968138/18A102B94147E7CA7CA9794025B1B67C1AE1E9B2/",
+      "keywords": [
+        "Between Two Cities"
+      ],
+      "created_at": "2026-11-28T22:55:27+00:00",
+      "found_at": "2026-11-29T21:47:15.387157+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3847680596",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3847680596",
+      "title": "The Settlers of Catan – Scripted + New UI",
+      "creator": "",
+      "description": "[h1]The Settlers of Catan – Scripted, with a new on-screen interface[/h1] An updated version of the scripted Catan mod with all its expansions, reworked so that most of a turn can be played with on-screen buttons. For 2–6 players. [b]Tip:[/b] turn on Tabletop Simulator turns (the game offers a \"Turn on\" button). The turn panel, shop, trading and reminders are built around them. [h2]Turn panel[/h2] [list] [*]Buttons for [b]Roll Dice[/b], [b]Deal cards[/b], [b]End Turn[/b] and [b]Sort my cards[/b]. [*]It always tells you what to do next, and the other players see what the current player still has to do. [*]End Turn stays locked until the cards are dealt and every required action is done. [*]Discarded cards go back to their stacks when the turn ends. [*]The \"Who goes first?\" die picks the starting player and shuffles the development, progress and fish card decks. [/list] [h2]Shop and trading[/h2] [list] [*]Buy roads, ships, settlements, cities, development cards, city walls, knights and city improvements with one click. The cards are paid from your hand. [*]Bank trade with your harbor, merchant and trade improvement rates. [*]Player trading: send an offer, accept, decline or answer with a counter offer. You can also offer cards without naming what you want and let the others make proposals. [*]The shop and trading are not used in Explorers & Pirates. [/list] [h2]Reminders in one window[/h2] [list] [*]Barbarian raid, with a button to reset the barbarians. [*]After a 7: who has to discard and how many cards, and moving the robber. [*]Aqueduct: pick your free resource. [*]Bought pieces and metropolises that still have to be placed. [*]Longest Road and Largest Army: who takes the card, who gives it up, or when it goes back. [/list] [h2]Statistics[/h2] [list] [*]A small \"My stats\" window: your longest road, largest army or knights, compared with the best on the table. [*]A full window: barbarian defense, roads and ships, longest route, played knight cards and a chart of dice rolls. [/list] [h2]Hidden tiles and hidden numbers[/h2] [list] [*]Face-down tiles and numbers are locked, so nobody can push them around by accident. [*]To reveal one, hover over its centre and click (\"Flip the tile\" / \"Flip the number\"). [*]Only the current player can flip it, and only when there is a road or ship on that tile's edge, or a settlement or city on its corner. [*]A revealed land tile gets its number automatically, following the usual layout rules (no neighbouring 6 and 8). [*]A tile with both 2 and 12 shows a single hidden token. [/list] [h2]Table[/h2] [list] [*]A redesigned table with matching player areas on both sides. [*]Seats: Orange, Red, Yellow, Purple, Blue and Green (Yellow replaces White). [*]The old table tools are replaced by the on-screen buttons. [*]The automatic barbarian ship appears only in games with Cities & Knights. [/list] [h2]Credits[/h2] This mod would not exist without the work of others. Thank you! [list] [*]Original scripted mod by Bmb92: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2104528839]Settlers of Catan + Expansions (Scripted)[/url] [*]The version this one is built on: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2408610603]The Settlers of Catan (Scripted) + Expansions + Automatic Barbarian Fix[/url] [*]\"Who goes first?\" die by 0rganics [/list] [h2]Support[/h2] Enjoying the new interface? You can [url=https://ko-fi.com/vajkis]support my work on Ko-fi[/url]. Support is entirely optional and goes only towards my interface work, not the game or the original mods. The mod is free for everyone. [i]Unofficial fan-made mod. CATAN was created by Klaus Teuber; the game, its name and artwork belong to their respective owners. If you enjoy it, please buy the board game.[/i]",
+      "thumbnail": "https://images.steamusercontent.com/ugc/14776639368626818288/726DF992E2530CD265E31DECE110D49177B72DE4/",
+      "preview": "https://images.steamusercontent.com/ugc/14776639368626818288/726DF992E2530CD265E31DECE110D49177B72DE4/",
+      "keywords": [
+        "Between Two Cities",
+        "My Little Scythe",
+        "Origin Story",
+        "Red Rising",
+        "Rolling Realms"
+      ],
+      "created_at": "2026-11-29T00:02:50+00:00",
+      "found_at": "2026-11-29T21:47:15.387157+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3847702588",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3847702588",
+      "title": "Speed Duel YuGiOh",
+      "creator": "",
+      "description": "YuGiOh, Speed Duel, TCG. These are the 8 starter decks that come in the \"Battle City Finals\" box. Complete with all the appropriate Skill cards. Speed duel (if you don't know) is played with 20-30 card decks and 4000 Life Points, it is trying to be pretty close to the anime. You also get to choose 1 skill card you can use in the duel (some of the decks strategies rely on the cards so pick wisely!), some of the play styles allow you to choose 2 skills, that's up to you. The game plays faster than standard YuGiOh and each starter deck is supposedly balanced around each other's levels. Oh, and yes the 3 Egyptian Gods are in the decks! And they are powerful and useful at the current power level. If anyone likes this and wants more, let me know I have a few other starter boxes I can add. I did use a lot of other people's models and artwork and it is all amazing! I did model and script some of these things myself, like the Millennium Ring, that was all me. Enjoy!",
+      "thumbnail": "https://images.steamusercontent.com/ugc/12728824960640065743/4694D94D1C06F18F498702B0011EAAEC8B136C69/",
+      "preview": "https://images.steamusercontent.com/ugc/12728824960640065743/4694D94D1C06F18F498702B0011EAAEC8B136C69/",
+      "keywords": [
+        "Between Two Cities",
+        "Duel of Meloch"
+      ],
+      "created_at": "2026-11-29T00:57:16+00:00",
+      "found_at": "2026-11-29T21:47:15.387157+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3847816055",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3847816055",
+      "title": "BFDI: the Card Game - BFDIA addon",
+      "creator": "",
+      "description": "Custom addon for BFDI:TCD that contains characters from BFDIA and a new game mode. You can still play the normal varsion without issues. This is still really early on in development, so if any of the character's abilities are a bit busted, please let me know, I haven't had enough time to properly playtest them yet. Most assets from the original version come becquerel's port.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/17377263901681746927/06641B1D8F50D61F876E9C679DE05310EF38F88F/",
+      "preview": "https://images.steamusercontent.com/ugc/17377263901681746927/06641B1D8F50D61F876E9C679DE05310EF38F88F/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-11-29T06:10:20+00:00",
+      "found_at": "2026-11-29T21:47:15.387157+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3847858005",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3847858005",
+      "title": "WH40K - 11th - Tyranids - Army Tool Kit",
+      "creator": "",
+      "description": "[h1][b]MOD CONTENT[/b][/h1] [b]General Content[/b][list][*][b]Detachment Rules[/b] (Cards) for [b]TYRANIDS[/b]. [*][b]Stratagem Cards[/b] (Cards Decks) for [b]TYRANIDS[/b]. [*][b]Rules Cards[/b] for [b]Hyper-Adaptations.[/b] [*][b]Rules Cards[/b] for [b]Synaptic Imperatives.[/b] [*][b]Token[/b] for [b]Tunnel Marker[/b] (not of my own creation).[/list] [h1][b]IN FUTURE[/b][/h1] [b]Dice Set[/b][list][*]Die for Hive Fleets.[/list] [b]Token Set[/b][list][*][b]TOKENS&CARDS[/b] for detachment rules. [*][b]TOKENS&CARDS[/b] for unit rules. [*]...[/list] [hr][/hr][i]I use ThomasTheSingleton's picture as Tunnel Marker, thanks to him. ThomasTheSingleton's original MOD is [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3495350879][b]HERE[/b][/url][/i] [hr][/hr][i]If you see any bugs, want additions or fixes, please leave a comment or join me on discord: [url=https://discord.com/invite/tts40k][b]TTS Miniature Wargames[/b][/url][/i]",
+      "thumbnail": "https://images.steamusercontent.com/ugc/14823993545120838611/D47CEF887A7CAD91F2E6EF02E5BF126A83802787/",
+      "preview": "https://images.steamusercontent.com/ugc/14823993545120838611/D47CEF887A7CAD91F2E6EF02E5BF126A83802787/",
+      "keywords": [
+        "My Little Scythe",
+        "Origin Story"
+      ],
+      "created_at": "2026-11-29T08:14:41+00:00",
+      "found_at": "2026-11-29T21:47:15.387157+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3847988778",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3847988778",
+      "title": "Mycelia Better Board",
+      "creator": "",
+      "description": "This is Mycelia, a game about growing mushrooms. A copy of the rule book can be found here: https://bghub.org/r/mycelia.pdf I primarily made this beacuse the other version of mycelia here on the workshop is as little lacking in terms of the board. Stuff is just kinda placed haphazardley. So I made this one instead using the chimera table; Credit: Chimera Table by Lily, https://steamcommunity.com/sharedfiles/filedetails/?id=2145969771 Mycelia Board game port by Alex, https://steamcommunity.com/sharedfiles/filedetails/?id=3328422135",
+      "thumbnail": "https://images.steamusercontent.com/ugc/14114099041213848450/8CE91CE0D825F80DEBBA72E5D6FF3C21CDD55CB7/",
+      "preview": "https://images.steamusercontent.com/ugc/14114099041213848450/8CE91CE0D825F80DEBBA72E5D6FF3C21CDD55CB7/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-11-29T12:56:21+00:00",
+      "found_at": "2026-11-29T21:47:15.387157+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3848140386",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3848140386",
+      "title": "Jay Jay's Cozy Anime Village",
+      "creator": "",
+      "description": "A little village filled with npc's for your fantasy RPG. Great with Legends in the Mist or Fabula Ultima. . . At this point I have many workshop assets and it's hard to know where came what. So if you want to be credited just say something in the comments and I will gladly add your nome in the description <3",
+      "thumbnail": "https://images.steamusercontent.com/ugc/12303213361068437966/25F1BED046F3E3FE434F7DE57FCFC94FB5B4E490/",
+      "preview": "https://images.steamusercontent.com/ugc/12303213361068437966/25F1BED046F3E3FE434F7DE57FCFC94FB5B4E490/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-11-29T17:08:48+00:00",
+      "found_at": "2026-11-29T21:47:15.387157+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3848181088",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3848181088",
+      "title": "7 Wonders Duel – Juega contra la IA (Español)",
+      "creator": "",
+      "description": "## 🏛️ 7 Wonders Duel – Juega contra la IA Con mis conocimientos medios de programación y con la ayuda de la inteligencia artificial, he conseguido desarrollar un bot para poder disfrutar de partidas de 7 Wonders Duel en formato 1 vs 1 sin necesidad de tener otro jugador disponible. A diferencia del modo solitario oficial, este bot intenta comportarse como un jugador real, siguiendo las reglas clásicas del juego y tomando sus propias decisiones estratégicas. ## ⚔️ Características principales - Partidas contra la IA durante las tres edades. - Selección estratégica de maravillas. - Gestión de recursos y monedas. - Análisis de los costes y beneficios de cada construcción. - Anticipación de las posibles jugadas del rival. - Valoración de las victorias militares y científicas. - Selección inteligente de fichas de progreso. - Reparto animado de maravillas. - Nuevo peón de conflicto personalizado. - Reglamentos en castellano. - Nombres y diversas descripciones traducidos al español. ## 🛠️ Proyecto en desarrollo No soy un programador profesional. Este proyecto nace de mi afición por los juegos de mesa y de las ganas de poder disfrutar de 7 Wonders Duel cuando no tengo a nadie con quien jugar. La IA todavía tiene margen de mejora y es posible que cometa errores o tome decisiones poco óptimas. Mi intención es seguir actualizando el mod, corrigiendo errores y mejorando su comportamiento estratégico. Cualquier sugerencia, crítica constructiva o aviso de errores será bienvenido. ## ❤️ Agradecimientos Gracias a XenoGhosts por el mod original sobre el que he desarrollado esta versión. Todo el reconocimiento a los autores y creadores de 7 Wonders Duel. Este es un proyecto no oficial, realizado por un aficionado y sin ánimo de lucro. **¡Espero que disfrutéis jugando tanto como yo desarrollándolo!**",
+      "thumbnail": "https://images.steamusercontent.com/ugc/10214043733116680327/BE04390753CF96004ABE11FA3A90733B81E54068/",
+      "preview": "https://images.steamusercontent.com/ugc/10214043733116680327/BE04390753CF96004ABE11FA3A90733B81E54068/",
+      "keywords": [
+        "Duel of Meloch",
+        "Origin Story"
+      ],
+      "created_at": "2026-11-29T18:18:31+00:00",
+      "found_at": "2026-11-29T21:47:15.387157+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3848181978",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3848181978",
+      "title": "Custom Dice Roller",
+      "creator": "",
+      "description": "[b]Hi Im MusgraveOfCrows, and have You, yes YOU, ever found dice with a cool design or a cool model, [i]but then you had to[/i]:[/b] - Roll them manually - Do all the math to add them up - [u][b]And worst of all[/b][/u], clean up after spawning in [b]8d6[/b] for a fireball [b]Well have no fear!!!!![/b] [u][b]All you need now is this CUSTOM DICE ROLLER!!!!![/b][/u] [i](Plus a bag to hold the dice)[/i] Simply name the dice, place them in a bag on top of the dice roller, and hit the button to get started! These is no need to resize the dice they are scaled to the size of the roller, but just in case, there are buttons to do so also. [i][b]Currently only works[/b] with [b]Regular[/b] dice, [b]Custom Image[/b] dice, and [b]Custom Model[/b] dice Am working on adding AssetBundle compatibility soon[/i] If there are any bugs, don't hesitate to let me know and ill fix them ASAP [i]Big props to MrStump for making the original \"Dice Clicker Strip\" that this was used as the foundation to build this and the ppl over on the tabletop sim discord that helped with code when i got stuck.[/i]",
+      "thumbnail": "https://images.steamusercontent.com/ugc/11650014777811113156/2D4248AB02D56F9C03AC8B88B4331DE37804E5C8/",
+      "preview": "https://images.steamusercontent.com/ugc/11650014777811113156/2D4248AB02D56F9C03AC8B88B4331DE37804E5C8/",
+      "keywords": [
+        "Origin Story",
+        "Rolling Realms"
+      ],
+      "created_at": "2026-11-29T18:20:10+00:00",
+      "found_at": "2026-11-29T21:47:15.387157+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3848196608",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3848196608",
+      "title": "Sovereign's Gambit (Open Beta V.1)",
+      "creator": "",
+      "description": "Welcome to Sovereign's Gambit, a tabletop strategic card game where every decision matters and every card serves a purpose. Abandoning traditional mana systems, balance is woven directly into each card's design. Choose one of four Sovereigns to lead your forces, defend them from destruction, and dethrone the enemy Sovereign to claim victory. Every duel is a test of adaptation and resource management, where luck creates opportunity and skill determines who can seize it.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/12854485619706607418/BE172AE3774001D96AC25D5A8BA8501E50DFFC32/",
+      "preview": "https://images.steamusercontent.com/ugc/12854485619706607418/BE172AE3774001D96AC25D5A8BA8501E50DFFC32/",
+      "keywords": [
+        "Duel of Meloch"
+      ],
+      "created_at": "2026-11-29T18:44:20+00:00",
+      "found_at": "2026-11-29T21:47:15.387157+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3848202668",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3848202668",
+      "title": "Longue Vie au Roi [Scripted]",
+      "creator": "",
+      "description": "[url=https://boardgamegeek.com/boardgame/475901/longue-vie-au-roi][img]https://i.ibb.co/SXXCqBvW/cta-bgg.png[/img][/url] [url=https://steamcommunity.com/id/Malixx]ABOUT THIS MOD[/url] [img]https://i.ibb.co/pB4pBJWm/separator.png[/img] In Long live the King, your hand of cards represents your kingdom. It contains units dealt randomly at the beginning of the game and your King. Choose the placement of each card secretly at the beginning of the game. On your turn, in this order: - you may reveal one of your units to apply its effect and interact with the other kingdoms, - you must attack one of your neighbouring kingdoms and, finally, - you undergo an uprising if you have accumulated too much wrath of the people. The attacks must target the borders of the neighbouring kingdoms. You must guess the value of the units so that their kingdom falls card by card until their King is out. The wrath of the people accumulates in your kingdom when you fail an attack or because of the effects of units. Be the last standing kingdom to win the game! A game is played with 7 different units in addition to the King from the 11 in the box. Each unit has a specific effect to allow different kinds of games and massive replayability. [h3]Key Features[/h3] • One-Click Setup • Random First Player Selection • Snap Points [url=https://steamcommunity.com/id/Malixx]CREDITS[/url] [img]https://i.ibb.co/pB4pBJWm/separator.png[/img] [b]Designer:[/b] Jordy Questeur [b]Artist:[/b] Crocotame [b]Publisher:[/b] GRRRE Games [b]Modder:[/b] Malixx [code][b]Disclaimer[/b]: This is a non-official, fan-made mod. All rights and trademarks related to this game remain the property of their original creators and publishers. This project is not affiliated with or supported by the official creators or publishers. It is shared out of passion to help players discover the original game. If you enjoy this mod, please support the creators by purchasing the official game. For any removal requests, please contact me at [b]malixx.quilt499@slmail.me[/b] and I will respond promptly.[/code]",
+      "thumbnail": "https://images.steamusercontent.com/ugc/14959900917159338847/3F6B5D4B99BF668DABE081AC21926A2374B53D8E/",
+      "preview": "https://images.steamusercontent.com/ugc/14959900917159338847/3F6B5D4B99BF668DABE081AC21926A2374B53D8E/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-11-29T18:54:32+00:00",
+      "found_at": "2026-11-29T21:47:15.387157+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3848235625",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3848235625",
+      "title": "Sakura Arms: Makereth's Custom Megamis (\"Your Draw Pile\" Set)",
+      "creator": "",
+      "description": "These are the megamis I've been working on for some time. Enter into the mod to check the megamis and their kits. If you decide to use any in a game with your rival's consent, save them as objects and place them into a loaded game. Disclaimer — Unofficial Fan Content This mod is an unofficial, fan-made project inspired by Sakura Arms (桜降る代に決闘を). It is not affiliated with, endorsed by, sponsored by, or officially associated with the original creators, publishers, or rights holders of Sakura Arms. All rights to Sakura Arms, including its original characters, designs, names, trademarks, and other intellectual property, remain with their respective owners. No ownership of the original intellectual property is claimed or implied. AI-Generated Artwork Disclosure The character illustrations featured in this mod were created with the assistance of generative AI, under creative direction and with subsequent revisions to achieve the intended character designs. These illustrations are unofficial fan-made interpretations and should not be mistaken for official Sakura Arms artwork or illustrations produced by the game's original artists.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/13107909911417908518/942D6A08892ADAC2A4DC815DA9FEDC4CC11E1096/",
+      "preview": "https://images.steamusercontent.com/ugc/13107909911417908518/942D6A08892ADAC2A4DC815DA9FEDC4CC11E1096/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-11-29T19:53:33+00:00",
+      "found_at": "2026-11-29T21:47:15.387157+00:00",
+      "is_new": true
+    },
+    {
       "id": "3847119671",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3847119671",
       "title": "FTC 30k HH Map \"Planet Murder\"",
@@ -125,7 +313,7 @@
       ],
       "created_at": "2026-11-28T04:20:41+00:00",
       "found_at": "2026-11-28T21:45:55.908807+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3847131251",
@@ -140,7 +328,7 @@
       ],
       "created_at": "2026-11-28T04:58:41+00:00",
       "found_at": "2026-11-28T21:45:55.908807+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3847181943",
@@ -158,7 +346,7 @@
       ],
       "created_at": "2026-11-28T07:35:03+00:00",
       "found_at": "2026-11-28T21:45:55.908807+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3847271200",
@@ -173,7 +361,7 @@
       ],
       "created_at": "2026-11-28T11:15:44+00:00",
       "found_at": "2026-11-28T21:45:55.908807+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3847431332",
@@ -188,7 +376,7 @@
       ],
       "created_at": "2026-11-28T16:22:47+00:00",
       "found_at": "2026-11-28T21:45:55.908807+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3847454520",
@@ -203,7 +391,7 @@
       ],
       "created_at": "2026-11-28T17:00:14+00:00",
       "found_at": "2026-11-28T21:45:55.908807+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3847549682",
@@ -221,7 +409,7 @@
       ],
       "created_at": "2026-11-28T19:48:33+00:00",
       "found_at": "2026-11-28T21:45:55.908807+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3847593475",
@@ -236,7 +424,7 @@
       ],
       "created_at": "2026-11-28T21:09:43+00:00",
       "found_at": "2026-11-28T21:45:55.908807+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3846497109",
