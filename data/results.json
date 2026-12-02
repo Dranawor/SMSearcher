@@ -1,6 +1,6 @@
 {
   "scan": {
-    "completed_at": "2026-12-01T04:44:35.095707+00:00",
+    "completed_at": "2026-12-02T12:30:02.753303+00:00",
     "initialized": true,
     "baseline_keywords": [
       "Apiary",
@@ -68,15 +68,15 @@
     },
     "historical_pages_checked": 1,
     "sort": "mostrecent",
-    "started_at": "2026-12-01T04:44:27.988379+00:00",
+    "started_at": "2026-12-02T12:29:56.278746+00:00",
     "window_days": 7,
-    "created_after": 1795816042,
-    "created_before": 1796100267,
+    "created_after": 1795927475,
+    "created_before": 1796214596,
     "keywords_scanned": 29,
     "results_per_page": 50,
     "baseline_at": "2026-10-16T23:00:04.157499+00:00",
-    "last_successful_scan": "2026-12-01T04:44:35.095707+00:00",
-    "new_items_added": 5,
+    "last_successful_scan": "2026-12-02T12:30:02.753303+00:00",
+    "new_items_added": 4,
     "older_unseen_items_rejected": 0,
     "unavailable_items_rejected": 0
   },
@@ -113,6 +113,70 @@
   ],
   "items": [
     {
+      "id": "3849160642",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3849160642",
+      "title": "Dragoon - Scripted",
+      "creator": "",
+      "description": "DESCRIPTION Dragoon for 2 to 4 players: be the dragon, dominate the villages and be the first to hoard 50 gold. Scripted table: - START GAME: places the caves and dragons for the player count, resets the score track and deals 3 cards to each player. Then launches the POPULATE phase and finally rolls to see who gets to choose the first player. - POPULATE: rolls the dice for you, places villages, upgrades cities and pays the Thief. Then it tells who chooses the first player. - TRIBUTE: rolls for each player, pays gold for every claimed village and city, and moves the scorekeepers. - Winner check at the end of each round (50 gold or more, most gold wins; ties keep playing). - Play mats: drop a card on your mat and it goes to the discard pile. The DRAW button deals you one card. - Right-click a scorekeeper skull to add or remove gold by hand (cards, fights). - Rulebook and reference cards at every seat. Seats: Red, White (cream), Yellow, Brown (black dragon). Credits - Dragoon is a board game by Lay Waste Games. Buy the real game and support the designers. - Card, board and token images and the dragon, cave and skull models come from an earlier community Tabletop Simulator mod of Dragoon. Thank you very much for the high quality scans Varagon ! https://steamcommunity.com/id/varagon5011 - Castle cellar background and stone table texture: Poly Haven (CC0). - Scripting, castle tokens, torches, gold piles, dice tray and mats: made for this mod.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/16943609139084920191/60C7256E0341D95E482BF8A423D7239039C196F7/",
+      "preview": "https://images.steamusercontent.com/ugc/16943609139084920191/60C7256E0341D95E482BF8A423D7239039C196F7/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "Red Rising",
+        "Rolling Realms"
+      ],
+      "created_at": "2026-12-01T15:48:15+00:00",
+      "found_at": "2026-12-02T12:29:56.278746+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3849240385",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3849240385",
+      "title": "No Die Left Behind",
+      "creator": "",
+      "description": "This is a dice manipulation game where you try to get your students to perform the best by rolling yahtzee-like runs and sets.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/10993646998587540949/ABE7B9947A407907A03D392A54112CF371CD0522/",
+      "preview": "https://images.steamusercontent.com/ugc/10993646998587540949/ABE7B9947A407907A03D392A54112CF371CD0522/",
+      "keywords": [
+        "Rolling Realms"
+      ],
+      "created_at": "2026-12-01T18:36:51+00:00",
+      "found_at": "2026-12-02T12:29:56.278746+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3849261891",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3849261891",
+      "title": "JOEY'S CASTLE UA/CIS — 8P DLC",
+      "creator": "",
+      "description": "JOEY’S CASTLE UA/CIS — 8P DLC Фанатська адаптація Joey’s Castle 1.2 для 2–8 гравців. Знайди Золотого Кента й повернися з ним на старт. Звучить просто, поки хтось не відправить тебе в кільце без виходу або не виграє партію трьома шістками поспіль. На оновленому полі є чотири додаткові зони: • Шахова арена — білі проти чорних. Кожен керує своєю фігурою й виконує ціль із карти перетворення. • Кільце Уробороса — замкнений маршрут, де навіть смерть повертає тебе в кільце. Окремі карти дають шанс виграти просто звідти. • IT-термінал — задачі на Python і регістри. Відповідай у чаті через !code, забирай нагороду й повертайся на основне поле. • Дикий Захід — розшук, каравани, таємні ставки в салуні й потяг, на який ще треба встигнути. У звичайних колодах теж є нові карти: від хаотичних перестановок до чаю біля воріт, а ще писанки, кінцуґі й театру тіней. Правила зон і джерела ілюстрацій є в Notebook. Поруч із черговістю ходів є кнопка, яка перемішує всі колоди на столі.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/15109035064424740180/E8897DF7D9AF95A973389A1C4962489750A03E06/",
+      "preview": "https://images.steamusercontent.com/ugc/15109035064424740180/E8897DF7D9AF95A973389A1C4962489750A03E06/",
+      "keywords": [
+        "Between Two Castles"
+      ],
+      "created_at": "2026-12-01T19:25:30+00:00",
+      "found_at": "2026-12-02T12:29:56.278746+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3849296048",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3849296048",
+      "title": "Viticulture Essential Edition w. Expansions [UNSCRIPTED]",
+      "creator": "",
+      "description": "Since I don't see this anywhere I decided to make and upload it here. It is in it's current state unscripted, but I wanted to get it uploaded as soon as possible. I will make some set-up scripts and QoL-scripts for this at a later stage. Game Description In Viticulture, the players find themselves in the roles of people in rustic, pre-modern Tuscany who have inherited meagre vineyards. They have a few plots of land, an old crush pad, a tiny cellar, and three workers. They each have a dream of being the first to call their winery a true success. The players are in the position of determining how they want to allocate their workers throughout the year. Every season is different on a vineyard, so the workers have different tasks they can take care of in the summer and winter. There's competition over those tasks, and often the first worker to get to the job has an advantage over subsequent workers. Fortunately for the vineyard owners, people love to visit wineries, and it just so happens that many of those visitors are willing to help out around the vineyard when they visit as long as you assign a worker to take care of them. Their visits (in the form of cards) are brief but can be very helpful. Using those workers and visitors, the vineyard owners can expand their vineyards by building structures, planting vines, and filling wine orders, working towards the goal of running the most successful winery in Tuscany. Viticulture Essential Edition includes the base game of Viticulture and a few of the most popular modules from the original Tuscany expansion, including Mamas & Papas, Fields (previously known as Properties), expanded and revised Visitors, and Automa cards for a solo variant, along with a few minor rule changes.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/16251278882442192761/3756B1B21D83CCE863BC08EBF9295BE1CF4A3CB6/",
+      "preview": "https://images.steamusercontent.com/ugc/16251278882442192761/3756B1B21D83CCE863BC08EBF9295BE1CF4A3CB6/",
+      "keywords": [
+        "Origin Story",
+        "Viticulture"
+      ],
+      "created_at": "2026-12-01T20:43:26+00:00",
+      "found_at": "2026-12-02T12:29:56.278746+00:00",
+      "is_new": true
+    },
+    {
       "id": "3848329507",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3848329507",
       "title": "Au fil de l'épée -- Lac Peïpous",
@@ -126,7 +190,7 @@
       ],
       "created_at": "2026-11-29T23:01:58+00:00",
       "found_at": "2026-12-01T04:44:27.988379+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3848392436",
@@ -142,7 +206,7 @@
       ],
       "created_at": "2026-11-30T01:52:02+00:00",
       "found_at": "2026-12-01T04:44:27.988379+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3848417609",
@@ -158,7 +222,7 @@
       ],
       "created_at": "2026-11-30T03:06:24+00:00",
       "found_at": "2026-12-01T04:44:27.988379+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3848716182",
@@ -173,7 +237,7 @@
       ],
       "created_at": "2026-11-30T18:01:05+00:00",
       "found_at": "2026-12-01T04:44:27.988379+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3848853712",
@@ -188,7 +252,7 @@
       ],
       "created_at": "2026-11-30T23:30:45+00:00",
       "found_at": "2026-12-01T04:44:27.988379+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3847651626",
