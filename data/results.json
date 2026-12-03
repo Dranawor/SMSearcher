@@ -1,6 +1,6 @@
 {
   "scan": {
-    "completed_at": "2026-12-02T12:30:02.753303+00:00",
+    "completed_at": "2026-12-03T16:38:16.224415+00:00",
     "initialized": true,
     "baseline_keywords": [
       "Apiary",
@@ -68,15 +68,15 @@
     },
     "historical_pages_checked": 1,
     "sort": "mostrecent",
-    "started_at": "2026-12-02T12:29:56.278746+00:00",
+    "started_at": "2026-12-03T16:38:07.839765+00:00",
     "window_days": 7,
-    "created_after": 1795927475,
-    "created_before": 1796214596,
+    "created_after": 1796041802,
+    "created_before": 1796315887,
     "keywords_scanned": 29,
     "results_per_page": 50,
     "baseline_at": "2026-10-16T23:00:04.157499+00:00",
-    "last_successful_scan": "2026-12-02T12:30:02.753303+00:00",
-    "new_items_added": 4,
+    "last_successful_scan": "2026-12-03T16:38:16.224415+00:00",
+    "new_items_added": 9,
     "older_unseen_items_rejected": 0,
     "unavailable_items_rejected": 0
   },
@@ -113,6 +113,149 @@
   ],
   "items": [
     {
+      "id": "3848902279",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3848902279",
+      "title": "TrenchScribe | Trench Crusade – Warband Importer & Tools",
+      "creator": "",
+      "description": "[h1]TrenchScribe — v1.0[/h1] [h3]Warband Importer & Battlefield Companion for Trench Crusade[/h3] [b]Less preparation. More time in the trenches.[/b] TrenchScribe is a little project I started to make playing Trench Crusade in Tabletop Simulator easier. What started as a simple warband importer quickly grew into a tool for managing miniatures, checking unit cards, tracking activations and counting Blood Markers. [hr][/hr] [h1]Features[/h1] [h3]Warband Management[/h3] [list] [*][b]Direct JSON Import[/b] — Import your warband without external conversion tools. [*][b]Warband Manager[/b] — Browse and manage your imported units. [*][b]Unit Preview[/b] — Check equipment and unit information before linking models. [*][b]Model Linking[/b] — Link individual miniatures or groups of models to your warband. [*][b]Apply All[/b] — Configure multiple miniatures at once. [/list] [h3]Unit Cards[/h3] [list] [*]Access stats, equipment, abilities and special rules directly from your miniatures. [*]Read equipment and rule descriptions without leaving the table. [*]Two-column layout with pagination for longer descriptions. [/list] [h3]Activation Tracker[/h3] [list] [*]Keep track of activated units and turns. [*]Toggle activations directly from your miniatures. [*]Mark defeated units as Out of Combat. [*]Manage each player's warband independently. [/list] [h3]Blood Markers[/h3] [list] [*]Interactive Blood Marker counters directly on your miniatures. [*]Quick + and - controls. [*]Add, remove or clear markers through the context menu. [*]Compact, top-down counters that adapt to different miniature sizes. [*]Independent tracking for each model. [/list] [hr][/hr] [h1]How to Use[/h1] [olist] [*]Export your warband as JSON. [*]Import it into TrenchScribe. [*]Preview your units and select your miniatures. [*]Link your models and apply their information. [*]You're ready for the trenches! [/olist] [hr][/hr] [h1]Bring It to Your Own Table[/h1] TrenchScribe is a standalone object. Just save it to your Saved Objects and bring it into your favorite Trench Crusade table. Each player can use their own copy to manage their warband. [b]No need to replace your existing battlefield.[/b] [hr][/hr] [h1]A Small Community Project[/h1] This mod was put together over a couple of days, mostly because I wanted something that made playing Trench Crusade a little easier. There might still be some bugs or rough edges, so feel free to leave feedback, report issues or suggest new features. If it saves you some time at the table, consider leaving a rating! [hr][/hr] [h1]Credits[/h1] Originally started as an adaptation of YellowScribe, with new features and changes made specifically for Trench Crusade. Thanks to the YellowScribe developers for their original work. [i]Unofficial fan-made tool. Not affiliated with the official Trench Crusade team.[/i]",
+      "thumbnail": "https://images.steamusercontent.com/ugc/17608910322194820852/928EFFCD19501FC26B8FCA22CFCD64B087BCF90A/",
+      "preview": "https://images.steamusercontent.com/ugc/17608910322194820852/928EFFCD19501FC26B8FCA22CFCD64B087BCF90A/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "My Little Scythe",
+        "Origin Story"
+      ],
+      "created_at": "2026-12-01T01:48:59+00:00",
+      "found_at": "2026-12-03T16:38:07.839765+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3849093356",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3849093356",
+      "title": "Pathfinder 2 Area Effects",
+      "creator": "",
+      "description": "Are you tired of having to draw out all your area effects by hand? Have you ever been vexed trying to angle a howling blizzard into the air so as to avoid hitting an ally, only to be unable to work out what would actually be covered at ground level? Do you wish you could visualise your area effects in real-time using three-dimensional geometric models? Then these premade area effects are for you! This pack includes bursts, cones, cubes, cylinders, emanations, walls, and elevated platforms for flying creatures for Pathfinder Second Edition. Although designed for maximum compatibility with Pathfinder 2e area effects, these may also be implemented as a variant rule for Dungeons & Dragons and other grid-based systems. - Lines are in the works. - The unusual shape of the official orthogonal 15 foot cone has been ignored for now, as it does not fit the formulas that neatly generate all the other cones. - The cones cover a grid of angles covering an eighth of a sphere, and can be rotated and flipped for full coverage. The colour and opacity of each area effect can be adjusted with the usual tools. For lingering effects, I recommend lowering the opacity to between 10 and 64 after locking the area in place.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/18002378370542942998/80511201792E3275BD32AA937BD46D17C4B2B127/",
+      "preview": "https://images.steamusercontent.com/ugc/18002378370542942998/80511201792E3275BD32AA937BD46D17C4B2B127/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities"
+      ],
+      "created_at": "2026-12-01T13:17:51+00:00",
+      "found_at": "2026-12-03T16:38:07.839765+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3849582983",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3849582983",
+      "title": "The Gang Expansion (Fanmade)",
+      "creator": "",
+      "description": "I made over 50 new modifier cards for The Gang to play with friends. I now share it with the world through TTS. If you love The Gang, but want more variety in the modifiers and more craziness in general, this is for you. This project started by me being inspired by the Balatro jokers, so you may recognize the majority of the cards from that game. Later, me and my friends got inspired by other games or had completely original ideas. The yellow deck is Challenges, the red deck is Specialists and the black deck is Modifiers, which I define as cards that just change the game without being especially helpful or challenging. None of the assets were generated using AI. They were made by me in Inkscape with a few exceptions which were made by my friend in Inkscape. Hope you enjoy!",
+      "thumbnail": "https://images.steamusercontent.com/ugc/18014258637870845651/EF7106742029EAB853EF4B44D11D9DC71A53C162/",
+      "preview": "https://images.steamusercontent.com/ugc/18014258637870845651/EF7106742029EAB853EF4B44D11D9DC71A53C162/",
+      "keywords": [
+        "My Little Scythe",
+        "Origin Story",
+        "Red Rising"
+      ],
+      "created_at": "2026-12-02T12:58:07+00:00",
+      "found_at": "2026-12-03T16:38:07.839765+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3849626041",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3849626041",
+      "title": "Orbito (오르비토)",
+      "creator": "",
+      "description": "[b]One turn of the board can flip the game.[/b] Two-player four-in-a-row on a rotating board. Place a marble, press the center button, and the inner 4 and outer 12 spaces each move one step along their orbit. [list] [*] Original rules, faithfully implemented (push a rival marble, win check after rotating) [*] First-to-2/3/5 matches with head-to-head records [*] Reverse variants: fixed cycle / random (chaos) / chance [*] 12 languages, set per player (options panel and in-game messages) [/list] Original game : Orbito by Yossef Sonnenfeld (FlexiQ Games)",
+      "thumbnail": "https://images.steamusercontent.com/ugc/9670553309008322144/2B6C40B86722F795FE6482ABC813F9BDEFE9E106/",
+      "preview": "https://images.steamusercontent.com/ugc/9670553309008322144/2B6C40B86722F795FE6482ABC813F9BDEFE9E106/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "Origin Story"
+      ],
+      "created_at": "2026-12-02T14:35:52+00:00",
+      "found_at": "2026-12-03T16:38:07.839765+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3849786371",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3849786371",
+      "title": "KAN DOHYO",
+      "creator": "",
+      "description": "A compact 2 player duel game inspired by the traditions of sumo.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/14312910796307900835/E8D655A82E7D08352540830E1B74E41DA199B887/",
+      "preview": "https://images.steamusercontent.com/ugc/14312910796307900835/E8D655A82E7D08352540830E1B74E41DA199B887/",
+      "keywords": [
+        "Duel of Meloch"
+      ],
+      "created_at": "2026-12-02T20:15:59+00:00",
+      "found_at": "2026-12-03T16:38:07.839765+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3849943313",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3849943313",
+      "title": "Minecraft Explorer's Archipelago",
+      "creator": "",
+      "description": "This is a Tabletop setup for my manual MCE Archipelago randomizor. Shoutout to the people who ported the OG game: https://steamcommunity.com/sharedfiles/filedetails/?id=3408245490 If you want to play, you need to know how Archipelago works, which I'm not explaining here, just look it up. The download for the APworld can be found on the Manual Archipelago Discord server.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/14593444096074196690/13EB01DFBCB44A5BFD63D8F0EE67F778592294F3/",
+      "preview": "https://images.steamusercontent.com/ugc/14593444096074196690/13EB01DFBCB44A5BFD63D8F0EE67F778592294F3/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-03T04:11:17+00:00",
+      "found_at": "2026-12-03T16:38:07.839765+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3849950140",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3849950140",
+      "title": "2v2 2k destroyed city",
+      "creator": "",
+      "description": "for 2v2 2k matches or 1v1, this is 11th edition map of mine",
+      "thumbnail": "https://images.steamusercontent.com/ugc/13872625865618557010/63042C9596C0D5B3B78FDC1A1547129DA3A0A6E0/",
+      "preview": "https://images.steamusercontent.com/ugc/13872625865618557010/63042C9596C0D5B3B78FDC1A1547129DA3A0A6E0/",
+      "keywords": [
+        "Between Two Cities"
+      ],
+      "created_at": "2026-12-03T04:41:04+00:00",
+      "found_at": "2026-12-03T16:38:07.839765+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3849959649",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3849959649",
+      "title": "Kenobi's Black Death City Map #2",
+      "creator": "",
+      "description": "",
+      "thumbnail": "https://images.steamusercontent.com/ugc/13175932282911079132/AF0B0A39EBFCBA23792DCF616CC6B2442C1279E0/",
+      "preview": "https://images.steamusercontent.com/ugc/13175932282911079132/AF0B0A39EBFCBA23792DCF616CC6B2442C1279E0/",
+      "keywords": [
+        "Between Two Cities"
+      ],
+      "created_at": "2026-12-03T05:22:47+00:00",
+      "found_at": "2026-12-03T16:38:07.839765+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3850041316",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3850041316",
+      "title": "城堡嘉年华_CastleCombo_汉化",
+      "creator": "",
+      "description": "AI机翻",
+      "thumbnail": "https://images.steamusercontent.com/ugc/13760964044144344738/33099D66F50D9DCCF6F00B5FDFE3851704ACF233/",
+      "preview": "https://images.steamusercontent.com/ugc/13760964044144344738/33099D66F50D9DCCF6F00B5FDFE3851704ACF233/",
+      "keywords": [
+        "Between Two Castles"
+      ],
+      "created_at": "2026-12-03T11:16:21+00:00",
+      "found_at": "2026-12-03T16:38:07.839765+00:00",
+      "is_new": true
+    },
+    {
       "id": "3849160642",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3849160642",
       "title": "Dragoon - Scripted",
@@ -128,7 +271,7 @@
       ],
       "created_at": "2026-12-01T15:48:15+00:00",
       "found_at": "2026-12-02T12:29:56.278746+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3849240385",
@@ -143,7 +286,7 @@
       ],
       "created_at": "2026-12-01T18:36:51+00:00",
       "found_at": "2026-12-02T12:29:56.278746+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3849261891",
@@ -158,7 +301,7 @@
       ],
       "created_at": "2026-12-01T19:25:30+00:00",
       "found_at": "2026-12-02T12:29:56.278746+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3849296048",
@@ -174,7 +317,7 @@
       ],
       "created_at": "2026-12-01T20:43:26+00:00",
       "found_at": "2026-12-02T12:29:56.278746+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3848329507",
