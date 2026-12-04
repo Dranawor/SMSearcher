@@ -1,6 +1,6 @@
 {
   "scan": {
-    "completed_at": "2026-12-03T16:38:16.224415+00:00",
+    "completed_at": "2026-12-04T22:01:50.824484+00:00",
     "initialized": true,
     "baseline_keywords": [
       "Apiary",
@@ -68,14 +68,14 @@
     },
     "historical_pages_checked": 1,
     "sort": "mostrecent",
-    "started_at": "2026-12-03T16:38:07.839765+00:00",
+    "started_at": "2026-12-04T22:01:45.107656+00:00",
     "window_days": 7,
-    "created_after": 1796041802,
-    "created_before": 1796315887,
+    "created_after": 1796143096,
+    "created_before": 1796421705,
     "keywords_scanned": 29,
     "results_per_page": 50,
     "baseline_at": "2026-10-16T23:00:04.157499+00:00",
-    "last_successful_scan": "2026-12-03T16:38:16.224415+00:00",
+    "last_successful_scan": "2026-12-04T22:01:50.824484+00:00",
     "new_items_added": 9,
     "older_unseen_items_rejected": 0,
     "unavailable_items_rejected": 0
@@ -113,6 +113,146 @@
   ],
   "items": [
     {
+      "id": "3849523204",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3849523204",
+      "title": "Story Engine + Lore Master's Deck + Deck of Worlds [Scripted]",
+      "creator": "",
+      "description": "This is a compilation of the three main Story Engine decks I found on TTS's workshops. I automated some of the card functionalities to help brainstorm ideas faster! Some features include automated setup, expansions and booster randomization, and automated clean up. You can even reset decks individually mid-session to remove a specific deck, booster or expansion from mixed decks. Zones for expansions and boosters can be placed anywhere! The system allows you to even add more card decks by using the Tools button. Further instructions are available in the workshop under the Help button! ------------------------------------------------------------------------------------------------------ The workshops I borrowed assets from were heartsnhoney, titled \"Deck of Worlds + Expansions*\", unsimulacrum titled \"Story Engine\", and Umamajin titled \"The Lore Master's Deck.\" KELIow suggested the Kraken Table as well in their workshop titled \"The Story Engine (REUPLOAD).\" I apologize for any bugs that may occur! I don't know much scripting and pieced it together with the help of Gemini but I think the automation results make the decks much easier to use! Any ideas or suggestions to improve it are welcome! Thank you for checking it out!",
+      "thumbnail": "https://images.steamusercontent.com/ugc/15076829426078300515/7AA42E53AF977EDB7BF19F0C26303B8E7CC5F76F/",
+      "preview": "https://images.steamusercontent.com/ugc/15076829426078300515/7AA42E53AF977EDB7BF19F0C26303B8E7CC5F76F/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-12-02T09:51:48+00:00",
+      "found_at": "2026-12-04T22:01:45.107656+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3850136294",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3850136294",
+      "title": "Malediction + Rules Engine (fanmade)",
+      "creator": "",
+      "description": "A fanmade add-on to the Malediction Official Mod: an automated rules engine and AI opponents for Clash. This is a fan project, not an official Malediction product. It is published with the permission of Malediction's representatives. The game, its cards, its rules and the original mod belong to their owners. Official mod: https://steamcommunity.com/sharedfiles/filedetails/?id=3408533548 The game's site: malediction.gg WHAT IT ADDS One switch on the main menu, \"Rules engine\", on by default. With it on, Clash (Standard Duel) runs on the engine: - setup: terrain and husk placement, mulligan, the setup bid, deployment; - every round: initiative bid, activations and AP, movement ranges, line of effect, engagement, attacks with real dice, damage, reactions and swift spells, relics, mastery and the win; - a prompt on screen for every choice. Hot seat and online both work; - a Tutorial: a guided first game with a tip for every step; - Easy and Normal bot opponents to learn against; - Hard (experimental): an AI model plays the other seat through the Claude app. This needs a small connector program from the project's repository (link below), with Python installed. It is unofficial and not an Anthropic product. Without the connector, use Easy or Normal. VIDEOS The project's YouTube channel, Malediction Engine Lab, shows the engine in play: trailers, a walkthrough of what it does, and full narrated games against the bots. https://www.youtube.com/@male-lab KNOWN LIMITS - Clash only. Allegiance, Nemesis and Dominion always play by hand. - Built on the official mod's version of 11 November 2026. Newer official content arrives here after a rebuild. - Seekers: the ten before Fury and Dread. Nar'Tak and Mad Jonru are not in the engine yet; play them by hand (engine off). - You can hand a running game back to manual play at any time, but not during setup. - Work in progress: if the engine gets a rule wrong, the card text and the official rulebook are right. REPORTING BUGS On the GitHub issue tracker: https://github.com/rafaljanwojcik/malediction-engine/issues Please say which seeker decks were in play, the round, and what you clicked last. SOURCE CODE & CONTRIBUTIONS https://github.com/rafaljanwojcik/malediction-engine (GPL-3; see the NOTICE file there for what belongs to others)",
+      "thumbnail": "https://images.steamusercontent.com/ugc/14730719080323269565/BA0C929DC92B61662104F8857BA9A787BDFFA416/",
+      "preview": "https://images.steamusercontent.com/ugc/14730719080323269565/BA0C929DC92B61662104F8857BA9A787BDFFA416/",
+      "keywords": [
+        "Duel of Meloch",
+        "Origin Story"
+      ],
+      "created_at": "2026-12-03T15:16:14+00:00",
+      "found_at": "2026-12-04T22:01:45.107656+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3850158206",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3850158206",
+      "title": "Ruler of Alteri",
+      "creator": "",
+      "description": "Ruler of Alteri Recruit. Build. Fight. Earn the King's Favour. Welcome to Alteri, a mysterious island where rival expeditions compete to build the greatest settlement and earn the King's Favour! Ruler of Alteri is an original medieval fantasy strategy board game for 2–4 players, combining worker placement, settlement building, resource management, trading, monster combat and Royal Quests. Over 10 rounds, you'll recruit unique characters, expand your territory, construct buildings, gather resources, forge equipment and battle fearsome monsters. There's no single path to victory! Will you become a wealthy merchant, a master builder, a legendary monster hunter or a clever ruler who combines multiple strategies? What's waiting on Alteri? - ⚔️ 150 unique Recruits - Hire farmers, miners, hunters, warriors and unusual adventurers, each with different strengths and abilities. - 🏰 19 building types and 6 magnificent Wonders - Develop your settlement and establish thriving industries. - 🐉 90 Monsters - Challenge creatures across three difficulty tiers, from wild beasts to legendary dragons. - 📜 200 Royal Quests - Complete objectives and earn the King's Favour. - 🎲 125 Island Interaction Cards - Encounter unexpected events, mysterious visitors, opportunities and disasters. - 🛡️ 70 Equipment Cards - Forge weapons, armour and tools to strengthen your expedition. - 🗺️ Randomised Island - Every game features a different arrangement of territories and resources. Become the Ruler of Alteri! At the end of Round 10, the King arrives to inspect your settlement. Earn King's Favour through buildings, territories, Wonders, completed Quests, monster trophies, equipment and accumulated wealth. The player with the most King's Favour is crowned the Ruler of Alteri! --- Playtesters Welcome! Ruler of Alteri is an independently developed board game currently undergoing playtesting. I'm a first-time board game designer from the UK, and I'd love to hear what other tabletop gamers think! The game is fully playable, although some artwork, components and balancing are still being refined. If you give it a go, please leave a comment with your thoughts, suggestions or anything you found confusing. Thanks for checking out my game, and I hope you enjoy Alteri!👑",
+      "thumbnail": "https://images.steamusercontent.com/ugc/14583199208823438414/32E85211C6EEB422FABD8CC7BB1ADEBAACF474BD/",
+      "preview": "https://images.steamusercontent.com/ugc/14583199208823438414/32E85211C6EEB422FABD8CC7BB1ADEBAACF474BD/",
+      "keywords": [
+        "Expeditions",
+        "My Little Scythe",
+        "Origin Story"
+      ],
+      "created_at": "2026-12-03T16:00:29+00:00",
+      "found_at": "2026-12-04T22:01:45.107656+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3850201548",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3850201548",
+      "title": "Dice Throne - Wonderland",
+      "creator": "",
+      "description": "you have 7 character fully fonctionnal: Alice, the red queen, the white queen, the mad hatter, the cat, jaberwocky and bendersnatch each one have a unique mechanique",
+      "thumbnail": "https://images.steamusercontent.com/ugc/17857461561654720281/658BFB04D8699582C5765C1D2E24AEDAE3FB71E1/",
+      "preview": "https://images.steamusercontent.com/ugc/17857461561654720281/658BFB04D8699582C5765C1D2E24AEDAE3FB71E1/",
+      "keywords": [
+        "Red Rising"
+      ],
+      "created_at": "2026-12-03T17:36:43+00:00",
+      "found_at": "2026-12-04T22:01:45.107656+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3850285271",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3850285271",
+      "title": "Fallout: Board Game [EN]",
+      "creator": "",
+      "description": "This is Fallout the Board Game, the English version. Originally made by m4th, I've updated it all to english and altered some small things It is scripted so all you have to do is click 'Original Game' select the # of players, then choose the map. Rules included as is everything you'll need to play.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/12196587990105875252/D465890678DD6557F0383501A93B01B6FDE14C58/",
+      "preview": "https://images.steamusercontent.com/ugc/12196587990105875252/D465890678DD6557F0383501A93B01B6FDE14C58/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-12-03T20:48:14+00:00",
+      "found_at": "2026-12-04T22:01:45.107656+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3850320769",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3850320769",
+      "title": "Gamma World Table",
+      "creator": "",
+      "description": "This is my Gamma World table set up. Mainly for 4th edition, Mutant Master, but all the other editions are added. Original design: D&D 5e Table V4 by ColColonCleaner",
+      "thumbnail": "https://images.steamusercontent.com/ugc/13650888275704976484/B5EC9385951B799CF8B08E3F51E2840664762A62/",
+      "preview": "https://images.steamusercontent.com/ugc/13650888275704976484/B5EC9385951B799CF8B08E3F51E2840664762A62/",
+      "keywords": [
+        "My Little Scythe",
+        "Origin Story"
+      ],
+      "created_at": "2026-12-03T22:24:07+00:00",
+      "found_at": "2026-12-04T22:01:45.107656+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3850357190",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3850357190",
+      "title": "snake_byte():",
+      "creator": "",
+      "description": "A board game I made for CSCI-183: Introduction to Programming & Data Science. Specifically, the final UnEssay, in an attempt to find a way to teach people programming - a wholly digital skill - through a hands-on fashion. I believe I present this tomorrow... Hope I do well! In the collaborative gamemode, you and the other players are facing off against ratGPT, who is actually a mouse (mice are dicks and he's a compulsive liar and manipulator), in a mediated duel. Or as hired mercenaries. Or maybe it's not ratGPT and some other similarly foul creature took his place? Flavor it how you wish. You and your fellow pythons will work to complete various \"orders\" supplied by the audience before ratGPT can, in order to completely disgrace the clown as he so deserves, by using lines of Python code. In the competitive mode, you are facing one another. Maybe it's training, maybe not. Flavor how you wish, once again! Complete orders before the other players do to win! You'll also be supplied ERROR cards to mess with the other players (or fix your own mistake), as well as some code that can nullify those errors... There are also three difficulty levels! Hard mode has alllll the cards, Medium throws out the ones with red lights on them, and Easy has only the green light cards. The final bit of spice? Character cards. 6 standard characters that seem fairly balanced (I haven't tested it) & are based on different varieties of Python, plus 3 (or 4?) bonus characters (borrowing from Fiend Folio for this one...) that are more jokey and difficult. Optional, of course; If you're unfamiliar with Python programming, you should play on Easy Collaborative with no characters. Inspired by Clacks, mostly, with some contribution from Beacon Patrol and Isaac: Four Souls. All assets are handmade in Aseprite with AAP Splendor as a base color palette & sized up 5x for clarity. Most cards are 100x140px, the orders are 200x50. I hope the Rules in the Notebook tab upload alongside this. Definitely needs more \"Orders\" variety if it were to go physical... And, I don't know the playtime. Sorry. Or how the tagging system works here.... Um. Have fun!!",
+      "thumbnail": "https://images.steamusercontent.com/ugc/11967279960541102909/3A0E09777F4B05FBA31CDED5BAFE14899C0288A6/",
+      "preview": "https://images.steamusercontent.com/ugc/11967279960541102909/3A0E09777F4B05FBA31CDED5BAFE14899C0288A6/",
+      "keywords": [
+        "Duel of Meloch",
+        "Red Rising"
+      ],
+      "created_at": "2026-12-04T00:12:25+00:00",
+      "found_at": "2026-12-04T22:01:45.107656+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3850413098",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3850413098",
+      "title": "Five Crowns - (Up to 10 Players)",
+      "creator": "",
+      "description": "FIVE CROWNS is a five-suited rummy-style game that is a quick favorite for both avid and casual card players. It starts with 3 cards and 3s are wild, the next hand has 4 cards and 4s are wild and so on ‘til the Kings Go Wild! Make the right combinations, be the first to go out, then watch the others scramble as they get one last chance to cut their losses. The simplified rules in bottom right on-screen and you can get the full rulebook by clicking the book in-game. Scripting by reddaltoids: -Card Dealing, Scoring, and Cleanup buttons -Rules and Rulebook on the table Unique scripting by me: -Scores listed above players -Set turn order after a round (Player with the most points goes first) -Turn indicator -Improved card handling and sorting -Improved logic and edge case handing Original Scripting: https://steamcommunity.com/id/reddaltoids Table Model: https://steamcommunity.com/sharedfiles/filedetails/?id=1789417422 Card Images: https://steamcommunity.com/sharedfiles/filedetails/?id=275005913 All rights reserved. FIVE CROWNS®, SET® and all designated logos and slogans are registered trademarks of Cannei, LLC. I am not associated with Cannei, LLC. in any way shape or form.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/12486197584877944312/A2B1331DCB0147490CCCBA4C580D5270A5365705/",
+      "preview": "https://images.steamusercontent.com/ugc/12486197584877944312/A2B1331DCB0147490CCCBA4C580D5270A5365705/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-12-04T03:09:26+00:00",
+      "found_at": "2026-12-04T22:01:45.107656+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3850435514",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3850435514",
+      "title": "Space King BG - Capture the Flag",
+      "creator": "",
+      "description": "Simple PvPvE gamemode I made... It's a bit crunchy... Apparently google drawings aren't the best for jpegs lol. Luckily its still legible. With a little help writing rules from TheCreep7 in: https://discord.gg/dUJ8vmU7Y intended for use with: https://steamcommunity.com/sharedfiles/filedetails/?id=3823245571",
+      "thumbnail": "https://images.steamusercontent.com/ugc/13934600478128046522/2142DAECA45CFBFB7458C19D07DC5BF576169D41/",
+      "preview": "https://images.steamusercontent.com/ugc/13934600478128046522/2142DAECA45CFBFB7458C19D07DC5BF576169D41/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-04T04:41:43+00:00",
+      "found_at": "2026-12-04T22:01:45.107656+00:00",
+      "is_new": true
+    },
+    {
       "id": "3848902279",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3848902279",
       "title": "TrenchScribe | Trench Crusade – Warband Importer & Tools",
@@ -128,7 +268,7 @@
       ],
       "created_at": "2026-12-01T01:48:59+00:00",
       "found_at": "2026-12-03T16:38:07.839765+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3849093356",
@@ -144,7 +284,7 @@
       ],
       "created_at": "2026-12-01T13:17:51+00:00",
       "found_at": "2026-12-03T16:38:07.839765+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3849582983",
@@ -161,7 +301,7 @@
       ],
       "created_at": "2026-12-02T12:58:07+00:00",
       "found_at": "2026-12-03T16:38:07.839765+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3849626041",
@@ -178,7 +318,7 @@
       ],
       "created_at": "2026-12-02T14:35:52+00:00",
       "found_at": "2026-12-03T16:38:07.839765+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3849786371",
@@ -193,7 +333,7 @@
       ],
       "created_at": "2026-12-02T20:15:59+00:00",
       "found_at": "2026-12-03T16:38:07.839765+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3849943313",
@@ -208,7 +348,7 @@
       ],
       "created_at": "2026-12-03T04:11:17+00:00",
       "found_at": "2026-12-03T16:38:07.839765+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3849950140",
@@ -223,7 +363,7 @@
       ],
       "created_at": "2026-12-03T04:41:04+00:00",
       "found_at": "2026-12-03T16:38:07.839765+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3849959649",
@@ -238,7 +378,7 @@
       ],
       "created_at": "2026-12-03T05:22:47+00:00",
       "found_at": "2026-12-03T16:38:07.839765+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3850041316",
@@ -253,7 +393,7 @@
       ],
       "created_at": "2026-12-03T11:16:21+00:00",
       "found_at": "2026-12-03T16:38:07.839765+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3849160642",
