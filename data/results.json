@@ -1,6 +1,6 @@
 {
   "scan": {
-    "completed_at": "2026-12-04T22:01:50.824484+00:00",
+    "completed_at": "2026-12-05T21:55:33.829946+00:00",
     "initialized": true,
     "baseline_keywords": [
       "Apiary",
@@ -68,14 +68,14 @@
     },
     "historical_pages_checked": 1,
     "sort": "mostrecent",
-    "started_at": "2026-12-04T22:01:45.107656+00:00",
+    "started_at": "2026-12-05T21:55:26.927525+00:00",
     "window_days": 7,
-    "created_after": 1796143096,
-    "created_before": 1796421705,
+    "created_after": 1796248910,
+    "created_before": 1796507726,
     "keywords_scanned": 29,
     "results_per_page": 50,
     "baseline_at": "2026-10-16T23:00:04.157499+00:00",
-    "last_successful_scan": "2026-12-04T22:01:50.824484+00:00",
+    "last_successful_scan": "2026-12-05T21:55:33.829946+00:00",
     "new_items_added": 9,
     "older_unseen_items_rejected": 0,
     "unavailable_items_rejected": 0
@@ -113,6 +113,146 @@
   ],
   "items": [
     {
+      "id": "3850706385",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3850706385",
+      "title": "Bear Trap",
+      "creator": "",
+      "description": "Bear Trap (GMT 2026) Please read below controls guide! Controls: DO NOT rotate blocks. For the best gaming flow use: 1-4 keys to rotate the block, (1 fire/amb, 2 mobilized, 3 fort, 4 disordered) F to flip the block (FoV), Alt-Shift to view your flipped block without showing it to opponent. For more tabletop feeling check my other module with vertical blocks. Background \"Tomb of Bahlul Dana\" by Jamil Urahman Safi Have fun!",
+      "thumbnail": "https://images.steamusercontent.com/ugc/14659536875618248825/E060BFC98DD1E42D947F3C4D1D3179A2F30FAED4/",
+      "preview": "https://images.steamusercontent.com/ugc/14659536875618248825/E060BFC98DD1E42D947F3C4D1D3179A2F30FAED4/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-04T17:53:28+00:00",
+      "found_at": "2026-12-05T21:55:26.927525+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3850931509",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3850931509",
+      "title": "Eugene Oregan",
+      "creator": "",
+      "description": "Sorry if its poorly made. Made it in a rush for a map for my friends. Its fairly hefty so it might take a bit to load but once it has should run smoothly. Its really just a flat map of the entirety of Eugene oregano with some NATO symbols around Never really intended others to use it so remove the nato units if you need and sorry if it sucks",
+      "thumbnail": "https://images.steamusercontent.com/ugc/13077401406478306543/1E86B0DCB47B08AAAAA7F27A85125A636B224B67/",
+      "preview": "https://images.steamusercontent.com/ugc/13077401406478306543/1E86B0DCB47B08AAAAA7F27A85125A636B224B67/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-05T03:01:49+00:00",
+      "found_at": "2026-12-05T21:55:26.927525+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3850935284",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3850935284",
+      "title": "Idaho falls",
+      "creator": "",
+      "description": "Sorry if its poorly made. Made it in a rush for a map for my friends. Its fairly hefty so it might take a bit to load but once it has should run smoothly. Its really just a flat map of the entirety of Idaho falls. Never really intended others to use it so remove the nato units if you need and sorry if it sucks",
+      "thumbnail": "https://images.steamusercontent.com/ugc/15951966907060582073/F8ED87E4F8C12E1B65F53424938F8D4A418A80AD/",
+      "preview": "https://images.steamusercontent.com/ugc/15951966907060582073/F8ED87E4F8C12E1B65F53424938F8D4A418A80AD/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-05T03:12:53+00:00",
+      "found_at": "2026-12-05T21:55:26.927525+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3850938949",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3850938949",
+      "title": "Stripmine planet map",
+      "creator": "",
+      "description": "Sorry if its poorly made. Made it in a rush for a map for my friends. I dont think anyone will ever get use out of this map tbh but I always upload my stuff just in case! Just a map of a hypothetical planet with locations to visit on the planet",
+      "thumbnail": "https://images.steamusercontent.com/ugc/13628009079727377322/FA1C8EB7BB31A629599EF0A47CF531A9CDECEDCB/",
+      "preview": "https://images.steamusercontent.com/ugc/13628009079727377322/FA1C8EB7BB31A629599EF0A47CF531A9CDECEDCB/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-05T03:24:50+00:00",
+      "found_at": "2026-12-05T21:55:26.927525+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3850940307",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3850940307",
+      "title": "Fictional planet map",
+      "creator": "",
+      "description": "Sorry if its poorly made. Made it in a rush for a map for my friends. I dont think anyone will ever get use out of this map tbh but I always upload my stuff just in case! Just a map of a hypothetical planet with locations to visit on the planet",
+      "thumbnail": "https://images.steamusercontent.com/ugc/10555279783908682488/0C9F78CE18121A40F993784D2C215EF6124140A3/",
+      "preview": "https://images.steamusercontent.com/ugc/10555279783908682488/0C9F78CE18121A40F993784D2C215EF6124140A3/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-05T03:28:37+00:00",
+      "found_at": "2026-12-05T21:55:26.927525+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3850973071",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3850973071",
+      "title": "Maplestory for Exceed Fighting System",
+      "creator": "",
+      "description": "Play as the huge variety of classes modern MapleStory has to offer in the Exceed Fighting System engine! (because those two things definitely have a huge overlap in fanbase) This mod only contains the scripted character selection board and should be additively loadable with other modules. For general Exceed functionality and access to the full official roster, I recommend the Balanced Breakfast module by tirankin: https://steamcommunity.com/sharedfiles/filedetails/?id=1430620409 This is an unofficial set of characters primarily developed by me, with (at least) one guest character by Aevusonian. This set is still very much under development, feedback is very much appreciated in the workshop comments or through this form: https://forms.gle/Fw4tXMShd5j8ySnU7 Exceed belongs to Level 99 Games, Maplestory belongs to Nexon.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/17982920169454110620/1690078128B91007BE14F7541EF98417FAD6A13C/",
+      "preview": "https://images.steamusercontent.com/ugc/17982920169454110620/1690078128B91007BE14F7541EF98417FAD6A13C/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "Origin Story"
+      ],
+      "created_at": "2026-12-05T05:06:43+00:00",
+      "found_at": "2026-12-05T21:55:26.927525+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3850990395",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3850990395",
+      "title": "RISK: 2142",
+      "creator": "",
+      "description": "[i]The dawn of the 22nd century saw human civilization standing at the edge of a precipice. Having squandered so many years that could have been used to address the environmental costs of technological development, a last-ditch effort was mounted by international fiat to reverse global warming and restore predictability to the biosphere. The Shearwater Program of 2106 proved to be poorly conceived, and poorly timed: The AMOC (Atlantic Meridional Overturning Circulation) collapsed just before the program was activated at scale, only for the reflective atmospheric aerosols to persist longer than anticipated. Global temperatures plummeted, particularly in the northern hemisphere. Within a few short years, the Arctic ice began expanding across entire continents. Nations which had already been pressured by fuel shortages now lost their food sources, and would eventually be driven out of their lands entirely. Having accelerated its own crisis, humanity once again failed to commit to the measures necessary to change course. The extremely expensive proposals to reverse the cooling process were shelved as the international order broke down. Disputes over food supplies between China and India saw both engage in a limited nuclear war in 2110. Russia rediscovered its footing in the world, only to inherit an increasingly desperate Asian sphere. Africa’s climate, resources, and arable land made it far more important than ever, finally resulting in a continental union that was not inclined to serve any masters. The Americas once again failed to unite under a common cause, and Europe nearly lost its own when a civil war broke out in 2131. It is now the year 2139. With few exceptions, the world has been divided amongst six coalitions, superstates in all but name, governed largely by military necessity for the chief purpose of survival. The climate situation continues to deteriorate, and with it what remains of diplomatic relations between these heavily-armed blocs. In October, the leaders of the Pan-Asian Coalition decided to drop all pretenses and use force to acquire the resources they so sorely needed, marking the beginning of the Second Cold War. It is anything but cold.[/i] ----- [b]RISK: 2142[/b] is a heavily modified variant of the classic board game [i]RISK[/i], themed after [i]Battlefield: 2142[/i], and assembled by Warhawk Games. [b]R2142[/b] combines some of the simpler elements that make RISK accessible with more complicated and thematic options that bring the 2142 setting to life. R2142 is a game intended for two to four players, taking up the roles of the two main adversaries of the setting (the European Union or EUR, and the Pan-Asian Coalition or PAC), one additional faction that was mentioned but not elaborated upon (the Union of African States or UAS), and one of the three remaining alliances referred to in lore (speculated to be the North American Union, or NAU). A fifth faction exists to include a few smaller nations that have not joined any of these blocs (Non-Aligned Nations or NON), although this is not intended to act as a completely independent player. For those unfamiliar, the setting of Battlefield: 2142 presents a fairly conventional depiction of modern warfare with a few caveats, notably the significant change to geography in the northern hemisphere, severe resource scarcity, the use of a few hi-tech superweapons like air-battleships called Titans, and a lack of clarity with respect to diplomatic relations between the major alliances. In terms of the latter, this game has taken liberties with expanding upon limited background sources, providing just enough context to warrant different interpretations and outcomes with a four-player game. The most obvious divergence from RISK is that R2142 has a variety of unit types to choose from, operating in very different manners from each other. A good comparison is [i]Axis & Allies[/i], although R2142 mostly retains RISK’s dice combat and does not involve a technological progression system. Many units act as expensive force-multipliers for cheap land units, and high opportunity costs will likely lead to player dominance in one area at the expense of another. The environment itself is also mutable, and hostile, making the immediate benefits of conquest less clear. Random and player-driven events, using a card deck, can cause significant upsets when cleverly or unfortunately timed. When playing with all features, a diplomatic system exists for neutral countries, which likewise can alter the entire balance of a war in an instant. Lastly, although the setting had little to say on the subject, this game includes a simplified model for nuclear warfighting, with all of the liabilities it entails. Some of these mechanics may remain unused simply because players choose to focus on different areas, or, in the case of WMDs, to discourage their opponents from thinking of using them first. ----- [url=https://steamusercontent-a.akamaihd.net/ugc/16207731119650150582/4D52A0E72E1D4900ABDCF80D92872BA4176918D9/][b]Rulebook 1.0 Edition (December 5, 2026)[/b][/url] [url=https://steamcommunity.com/groups/warhawkgames][b]- WARHAWK GAMES -[/b][/url]",
+      "thumbnail": "https://images.steamusercontent.com/ugc/17335070663756386125/EEFEB806AD97580CDA2A231A79F1AE4C1CC2B3BC/",
+      "preview": "https://images.steamusercontent.com/ugc/17335070663756386125/EEFEB806AD97580CDA2A231A79F1AE4C1CC2B3BC/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-05T05:59:34+00:00",
+      "found_at": "2026-12-05T21:55:26.927525+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3851276943",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3851276943",
+      "title": "Pirate Stuff",
+      "creator": "",
+      "description": "A port of the Blackjack-based print-and-play minizine game by TechDweeb (whose video tutorial is available above)! Grab your boat and sail the high seas as you quest for Fame, Fortune, and Family, facing down opposing pirates, collecting treasure, plundering merchant ships and braving fierce storms along the way, all while managing your resources and playing some Blackjack. Please support the original creator by checking out the official game here: https://dicedweeb.itch.io/pirate-stuff This table contains everything you need to play - including cute little ship tokens in an array of colors and the official 2 Player co-op rules by TechDweeb in the Notebook. Have fun! ^_^ x",
+      "thumbnail": "https://images.steamusercontent.com/ugc/10806185690145067215/FE55745C0DCA7D8DBBF7FDB0BD3578782CF6C030/",
+      "preview": "https://images.steamusercontent.com/ugc/10806185690145067215/FE55745C0DCA7D8DBBF7FDB0BD3578782CF6C030/",
+      "keywords": [
+        "My Little Scythe",
+        "Origin Story"
+      ],
+      "created_at": "2026-12-05T16:56:33+00:00",
+      "found_at": "2026-12-05T21:55:26.927525+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3851357383",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3851357383",
+      "title": "Warhammer 40k table (PVE): Horde Mode｜中文化",
+      "creator": "",
+      "description": "戰鎚 40K 敵潮模式第 11 版 v0.9 的繁體中文牌桌。內含災厄、次要任務、秘密目標及補給卡、主規則與困難模式 PDF，以及繁中狀態標記。補給卡供查閱，依規則支付補給點數。 敵潮模式規則與卡牌由 The Poorhammer Podcast 製作。原始牌桌為 Warhammer 40k table (PVE): Horde Mode（創意工坊 3154620531）。 本中文化由 AI 協助翻譯。如發現翻譯或描述有誤，歡迎在留言區回饋。原作及素材的著作權歸各原作者與權利人所有。如收到任何版權異議或下架通知，將立即下架此工坊項目。 [b]English[/b] Traditional Chinese localization of the Warhammer 40,000 Horde Mode tabletop for 11th Edition (v0.9). It includes Misery, Secondary, Secret Objective, and Resupply cards, PDFs for the main rules and Hard Mode, and localized status tokens. The Resupply cards serve as a reference. Spend Supply Points as specified in the rules. The original Horde Mode rules and cards were created by The Poorhammer Podcast. This localization is based on Warhammer 40k table (PVE): Horde Mode (Workshop item 3154620531). AI assisted with the translation. If you spot any errors in the translation or description, please leave a comment. Copyright in the original works and assets belongs to their respective creators and rights holders. This Workshop item will be taken down immediately upon receipt of any copyright complaint or takedown notice.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/15824575139499385947/A126AD42F848A2112D69310AFE8666F47F7E9DAF/",
+      "preview": "https://images.steamusercontent.com/ugc/15824575139499385947/A126AD42F848A2112D69310AFE8666F47F7E9DAF/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-12-05T19:33:12+00:00",
+      "found_at": "2026-12-05T21:55:26.927525+00:00",
+      "is_new": true
+    },
+    {
       "id": "3849523204",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3849523204",
       "title": "Story Engine + Lore Master's Deck + Deck of Worlds [Scripted]",
@@ -125,7 +265,7 @@
       ],
       "created_at": "2026-12-02T09:51:48+00:00",
       "found_at": "2026-12-04T22:01:45.107656+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3850136294",
@@ -141,7 +281,7 @@
       ],
       "created_at": "2026-12-03T15:16:14+00:00",
       "found_at": "2026-12-04T22:01:45.107656+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3850158206",
@@ -158,7 +298,7 @@
       ],
       "created_at": "2026-12-03T16:00:29+00:00",
       "found_at": "2026-12-04T22:01:45.107656+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3850201548",
@@ -173,7 +313,7 @@
       ],
       "created_at": "2026-12-03T17:36:43+00:00",
       "found_at": "2026-12-04T22:01:45.107656+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3850285271",
@@ -188,7 +328,7 @@
       ],
       "created_at": "2026-12-03T20:48:14+00:00",
       "found_at": "2026-12-04T22:01:45.107656+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3850320769",
@@ -204,7 +344,7 @@
       ],
       "created_at": "2026-12-03T22:24:07+00:00",
       "found_at": "2026-12-04T22:01:45.107656+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3850357190",
@@ -220,7 +360,7 @@
       ],
       "created_at": "2026-12-04T00:12:25+00:00",
       "found_at": "2026-12-04T22:01:45.107656+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3850413098",
@@ -235,7 +375,7 @@
       ],
       "created_at": "2026-12-04T03:09:26+00:00",
       "found_at": "2026-12-04T22:01:45.107656+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3850435514",
@@ -250,7 +390,7 @@
       ],
       "created_at": "2026-12-04T04:41:43+00:00",
       "found_at": "2026-12-04T22:01:45.107656+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3848902279",
