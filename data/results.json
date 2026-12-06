@@ -1,6 +1,6 @@
 {
   "scan": {
-    "completed_at": "2026-12-05T21:55:33.829946+00:00",
+    "completed_at": "2026-12-06T21:54:56.711787+00:00",
     "initialized": true,
     "baseline_keywords": [
       "Apiary",
@@ -68,15 +68,15 @@
     },
     "historical_pages_checked": 1,
     "sort": "mostrecent",
-    "started_at": "2026-12-05T21:55:26.927525+00:00",
+    "started_at": "2026-12-06T21:54:50.901835+00:00",
     "window_days": 7,
-    "created_after": 1796248910,
-    "created_before": 1796507726,
+    "created_after": 1796334933,
+    "created_before": 1796594090,
     "keywords_scanned": 29,
     "results_per_page": 50,
     "baseline_at": "2026-10-16T23:00:04.157499+00:00",
-    "last_successful_scan": "2026-12-05T21:55:33.829946+00:00",
-    "new_items_added": 9,
+    "last_successful_scan": "2026-12-06T21:54:56.711787+00:00",
+    "new_items_added": 8,
     "older_unseen_items_rejected": 0,
     "unavailable_items_rejected": 0
   },
@@ -113,6 +113,136 @@
   ],
   "items": [
     {
+      "id": "3851104295",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3851104295",
+      "title": "Go Fish for Freaks: Kuromi Expansion",
+      "creator": "",
+      "description": "a set of 39 cards containing a bunch of random inside jokes between me and my friends. Don't play if you have a sense of humor",
+      "thumbnail": "https://images.steamusercontent.com/ugc/9465116558252821692/5994DFA3086D775B6FE8AC43AF867AF0181B9419/",
+      "preview": "https://images.steamusercontent.com/ugc/9465116558252821692/5994DFA3086D775B6FE8AC43AF867AF0181B9419/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-05T11:26:20+00:00",
+      "found_at": "2026-12-06T21:54:50.901835+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3851348275",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3851348275",
+      "title": "Red Doors, Killer Keys: BLACK MAZE DEEP | Scripted Chinese Edition",
+      "creator": "",
+      "description": "[h1]Red Doors, Killer Keys: BLACK MAZE DEEP | Scripted Chinese Edition[/h1] You wake up in a mansion full of red doors. Search the rooms for keys and find the exit before it’s too late. Work together, but be careful who you trust: whoever finds the Killer’s Key may already be among you. A hidden-role escape card game for 2–6 players. This Tabletop Simulator mod includes 40 preset levels, automatic card setup, a discard area, and color-coded player display areas. [h2]How to use the script[/h2] [olist] [*][b]Start a game.[/b] Any player can open the Script Menu (脚本菜单) at the top right. Check any optional cards you want to include, then select LV1–LV40. The script shuffles the deck and lays the cards face down in the central area (洗铺区). [*][b]Reshuffle during play.[/b] Move every card you want to shuffle into the central area, then click Shuffle & Lay Out (洗牌铺桌). Cards outside the area stay where they are. If you add new cards, the script recalculates the grid. [*][b]Organize your cards.[/b] The discard area (弃牌区) is directly below the central area. Each seat also has a five-card display area with snap points and a matching border color. [*][b]Start the next round.[/b] Click Next Round (下一局) twice to clear the cards generated for the current round and unlock level selection. [*][b]Reset the table.[/b] Click Reset Table (重置牌桌), then click again when the button says “Are you sure?” (确定吗？). This restores the starting setup and clears objects added during play. [/olist] The script handles setup, shuffling, and cleanup. Players still reveal cards and resolve card effects manually. The in-game cards and menu are in Chinese. Original game design by OZplanning. Published by HOBBY BASE.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/16287658578275053833/42F59465849AC7E2B22D31C5279CE88384E799E4/",
+      "preview": "https://images.steamusercontent.com/ugc/16287658578275053833/42F59465849AC7E2B22D31C5279CE88384E799E4/",
+      "keywords": [
+        "Origin Story",
+        "Red Rising"
+      ],
+      "created_at": "2026-12-05T19:14:01+00:00",
+      "found_at": "2026-12-06T21:54:50.901835+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3851553956",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3851553956",
+      "title": "Shadowverse Evolve: Dinasi Edition",
+      "creator": "",
+      "description": "[h1]Shadowverse Evolve: Dinasi Edition[/h1] [b]The ultimate Shadowverse: Evolve experience for Tabletop Simulator![/b] Welcome to the [b]Shadowverse Evolve: Dinasi Edition[/b], a custom Tabletop Simulator mod dedicated to bringing the full Shadowverse: Evolve (ENG) card game into one table. [h2]FEATURES[/h2] [b]• Complete Card Collection[/b] Over 8,000 cards uploaded and individually named, making it easier to find, browse and build your decks. The collection is continuously maintained and will receive updates as new cards are released. [b]• Prebuilt Decks[/b] A small selection of custom ready to play decks is available, allowing you to jump straight into a game without having to build everything from scratch. These are not standard/starter decks. [b]• Custom Music Box[/b] An integrated music player featuring albums and playlists from a wide variety of genres. Whether you're looking for something relaxing or something more energetic, there's plenty of music to accompany your games. [b]• Custom Table Artwork[/b] A specially designed table featuring original Cygames artwork and custom visual elements. [b]• Snap Points & Counter Tokens[/b] Carefully arranged snap points throughout the table make card placement smoother. The table also includes dedicated counter tokens to keep track of Defense, Attack, Stacks etc. [h2]CONTINUOUS UPDATES[/h2] New cards will be added as they are released, keeping the collection up to date and expanding the available content over time. [h2]CONTRIBUTORS[/h2] This mod wasn't done just by me (Kenzory), it was a group effort. Thank you @Red.SV for scraping and uploading all 8000+ cards inside of Tabletop, thank you @Faik and @Faffo for the help with naming each individual card by hand, and thank you @Proxya for the help with sorting them. --- [i]Shadowverse: Evolve is a property of Cygames. This is an unofficial fan-made Tabletop Simulator project and is not affiliated with, endorsed by, or sponsored by Cygames.[/i]",
+      "thumbnail": "https://images.steamusercontent.com/ugc/9942386530858793956/E1F1428227C3DF418976A60E1779293198A68348/",
+      "preview": "https://images.steamusercontent.com/ugc/9942386530858793956/E1F1428227C3DF418976A60E1779293198A68348/",
+      "keywords": [
+        "Origin Story",
+        "Red Rising"
+      ],
+      "created_at": "2026-12-06T02:31:01+00:00",
+      "found_at": "2026-12-06T21:54:50.901835+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3851821397",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3851821397",
+      "title": "Rallyman: DIRT (scripts bugfixed)",
+      "creator": "",
+      "description": "Original workshop page: https://steamcommunity.com/sharedfiles/filedetails/?id=2945002775 Original description: This is the core game of \"Rallyman: Dirt (2023)\" + 110% Expansion made for the backers that have yet to receive their game after the bankruptcy of Holy Grail Games, so they can at least play until everything is resolved. All rights belong to the owners of the assets, whoever that may be.... To do: Add all remaining expansions. Mod explanation: Clean table returns tiles to the boxes for each tile. Automatic Setup Select a track from rally boards by pressing [00ff00]Green SS1/SS2/SS3[-] button. Each rally board has multiple states. Select the next rally by pressing the 1,2,3... key or right clicking and selecting from state menu. Manual Setup: Using the control panel, enter tile number \"205a\" into the field then click somewhere else or click tab. Referenced tile will be spawned to the side of the table. Select side by hovering over tile and pressing 1 or 2. (Or right click and select from state menu) Rekee.net Import Players can create a track on rekee.net then click download button. Open the rtg file and copy the entire contents. Paste into the reekee.net field of the control panel. Select Tires & Dashboard R6 dashboard is in palyer area. To switch tires, press 1-5 or right click and select a different state. Other dashboards are stored in the player box next to cars. Take Gear Click take time card/gear card (or right click for a lose of control) above the deck to take a gear card. Card will be moved to hand facing the time side. Take Seconds Hold over seconds bag and press 1 to take one of the tokens to your hand. (Press 2,3,4, for multiple tokens). Update Time Press button to update time cards & tokens in player hand. (Right click to clear time.) Place dice using Keypad using position of player cursor on map, Keypad 1-6 will place gear dice Keypad 7 places coast dice Keypad 8 places break dice Keypad 9 places boost die (Dice are taken from those not currently on a tile) Game Keys Set keyboard shortcuts from Options menu > Game keys. Suggested keys are in description. Return (y) will return time cards, tokens (second, debrin, damage), dice, and dashboards* to start locations. (Dashboards are returned to box in player area.) Hover over object and press y key. Roll Flat Out (o) will roll all dice on tiles. Hover over dice or tile and press o key. Roll Individual die (i) hover over die and press i key. (Die will only roll if it is on a tile.) Super Swapper can be used to quickly swap player colors. Helpful when playing multiple colors by a single player. Changelog / Bugfixes (vs. Original Workshop Script): Rekee.net Importer Fixes: • Fixed alternating row offset (hex grid shift): Changed the horizontal half-tile offset check from the recalculated zrow coordinate to the original yrow coordinate from the Rekee file. Rows no longer shift unevenly every other line depending on track height. • Fixed missing duplicate tiles: Replaced tile-name indexing (rekee_list[tilename_0]) with sequential array insertion (table.insert). Tracks with multiple copies of the same tile (e.g., two 203a straights) now spawn every tile instead of overwriting duplicates. • Auto-cloning for single-copy / double-sided tiles: Added automatic tile cloning in GetTile() when a track uses both sides (A and B) or more copies of a tile than exist in the physical box bag (e.g., 326A and 326B in MCO-Monte-Carlo-SS2). • Fixed last-tile truncation & JSON compatibility: Replaced fragile string slicing (},) with proper JSON.decode parsing (with legacy fallback), ensuring the final tile in the array is never skipped and supporting both legacy .rtg exports and modern Rekee.net JSON formats. • Fixed B-side state flipping & locking: Scoped takenobject locally inside GetTile() so flipped (b-side) tiles reliably lock into place with the correct rotation. Super Swapper UI & Improvements: • Single-row compact layout: Reorganized the Super Swapper UI into a clean single horizontal row with updated color order (Red, Yellow, Blue, Green, Orange, Purple) and properly aligned background scaling. • Empty-seat switching: Removed the restriction preventing players from swapping into empty seats with 0 cards in hand, allowing seamless switching across multiple cars/teams. Added Feature: Quick 8-Stage Championship Selector • Built-in 8-Rally Championship: Added an interactive Stage Selector panel right on the table featuring 8 complete rallies (3 stages per rally, 24 stages total). Simply pick a rally and stage, and click to automatically build the track on the table. • Track Source: All stage layouts are based on the community roadbooks from RALLYMAN Tracks & Road-Books. • Tile Compatibility Adjustments: A few expansion tiles missing from this Workshop mod (such as certain The Climb pieces) have been replaced with matching geometric equivalents from the available sets so every stage loads and plays seamlessly.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/12970196553196724521/3745A8127675AE33359E96ECFB8F77995AF027D0/",
+      "preview": "https://images.steamusercontent.com/ugc/12970196553196724521/3745A8127675AE33359E96ECFB8F77995AF027D0/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "Origin Story",
+        "Red Rising",
+        "Rolling Realms",
+        "Stamp Swap"
+      ],
+      "created_at": "2026-12-06T13:57:18+00:00",
+      "found_at": "2026-12-06T21:54:50.901835+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3851843766",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3851843766",
+      "title": "Dune: War for Arrakis – English (Exclusive + Smugglers + Spacing Guild + Desert War",
+      "creator": "",
+      "description": "English translation of the Russian TTS mod of Dune: War for Arrakis, including the full Exclusive Edition content and all three expansions. • Base game + Smugglers + Spacing Guild + Desert War • Exclusive Edition: Possible Futures (7 scenarios, 11 extra leaders), 3-4 player mode with Cone of Silence, Ecological Testing Stations (advanced mode) • Scripted setup for 1v1, 1v2, 2v1 and 2v2 Credits: • Original TTS mod: Pestilence • Russian edition (Exclusive content, Desert War, scripts): Dart_Zalac • English translation and new card images by me Note: the Possible Futures leader cards, the extra Harkonnen Planning cards, three leader strips and the prescience panel labels have no official English version; they are fan translations. Ecological Testing Station cards come from CMON's official printable PDF. This is a fan-made mod. Dune: War for Arrakis is © CMON. Please support the publisher by buying the game.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/13863868612657078953/DDC7D2BC0B96139B51FA81729131955E9E198A51/",
+      "preview": "https://images.steamusercontent.com/ugc/13863868612657078953/DDC7D2BC0B96139B51FA81729131955E9E198A51/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-12-06T14:38:33+00:00",
+      "found_at": "2026-12-06T21:54:50.901835+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3851948232",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3851948232",
+      "title": "In the Footsteps of Darwin + Correspondence",
+      "creator": "",
+      "description": "In the Footsteps of Darwin (Game + Expansion) Twenty years after his famous expedition around the world, Charles Darwin is working on writing On the Origin of Species. To complete his masterpiece, he needs to gather new information about animal life—specifically from regions that were not well explored during his original voyage. In In the Footsteps of Darwin, players take on the roles of young naturalists who board the *Beagle* to assist the renowned scientist. Throughout the game, players must travel across different continents, study animals, accumulate knowledge, and publish scientific theories.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/13355049134110497633/DD7FA763C455B0DAD814196A3B33B6CD3E8B0145/",
+      "preview": "https://images.steamusercontent.com/ugc/13355049134110497633/DD7FA763C455B0DAD814196A3B33B6CD3E8B0145/",
+      "keywords": [
+        "Expeditions",
+        "Origin Story"
+      ],
+      "created_at": "2026-12-06T17:33:45+00:00",
+      "found_at": "2026-12-06T21:54:50.901835+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3851949461",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3851949461",
+      "title": "The Settlers of Catan - Scripted Turn Order",
+      "creator": "",
+      "description": "Original mod author, I just improved it: https://steamcommunity.com/sharedfiles/filedetails/?id=660395369",
+      "thumbnail": "https://images.steamusercontent.com/ugc/17131253571390997238/11203685D6CE18AE491E5EB8669FC42E96DE5965/",
+      "preview": "https://images.steamusercontent.com/ugc/17131253571390997238/11203685D6CE18AE491E5EB8669FC42E96DE5965/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-12-06T17:35:49+00:00",
+      "found_at": "2026-12-06T21:54:50.901835+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3851964161",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3851964161",
+      "title": "DARK SOULS - 1st Edition Complete",
+      "creator": "",
+      "description": "Dark Souls updated missing assets. Complete 1st edition content. This is a copy somewhat of another mod that was missing objects and pdfs. thanks to all the original creators!",
+      "thumbnail": "https://images.steamusercontent.com/ugc/12187661519639787616/326D373C6E6EC98EFEA753187E04C39F4903792B/",
+      "preview": "https://images.steamusercontent.com/ugc/12187661519639787616/326D373C6E6EC98EFEA753187E04C39F4903792B/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-12-06T17:59:36+00:00",
+      "found_at": "2026-12-06T21:54:50.901835+00:00",
+      "is_new": true
+    },
+    {
       "id": "3850706385",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3850706385",
       "title": "Bear Trap",
@@ -125,7 +255,7 @@
       ],
       "created_at": "2026-12-04T17:53:28+00:00",
       "found_at": "2026-12-05T21:55:26.927525+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3850931509",
@@ -140,7 +270,7 @@
       ],
       "created_at": "2026-12-05T03:01:49+00:00",
       "found_at": "2026-12-05T21:55:26.927525+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3850935284",
@@ -155,7 +285,7 @@
       ],
       "created_at": "2026-12-05T03:12:53+00:00",
       "found_at": "2026-12-05T21:55:26.927525+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3850938949",
@@ -170,7 +300,7 @@
       ],
       "created_at": "2026-12-05T03:24:50+00:00",
       "found_at": "2026-12-05T21:55:26.927525+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3850940307",
@@ -185,7 +315,7 @@
       ],
       "created_at": "2026-12-05T03:28:37+00:00",
       "found_at": "2026-12-05T21:55:26.927525+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3850973071",
@@ -202,7 +332,7 @@
       ],
       "created_at": "2026-12-05T05:06:43+00:00",
       "found_at": "2026-12-05T21:55:26.927525+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3850990395",
@@ -219,7 +349,7 @@
       ],
       "created_at": "2026-12-05T05:59:34+00:00",
       "found_at": "2026-12-05T21:55:26.927525+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3851276943",
@@ -235,7 +365,7 @@
       ],
       "created_at": "2026-12-05T16:56:33+00:00",
       "found_at": "2026-12-05T21:55:26.927525+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3851357383",
@@ -250,7 +380,7 @@
       ],
       "created_at": "2026-12-05T19:33:12+00:00",
       "found_at": "2026-12-05T21:55:26.927525+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3849523204",
