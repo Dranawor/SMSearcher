@@ -1,6 +1,6 @@
 {
   "scan": {
-    "completed_at": "2026-12-06T21:54:56.711787+00:00",
+    "completed_at": "2026-12-08T03:34:29.335804+00:00",
     "initialized": true,
     "baseline_keywords": [
       "Apiary",
@@ -68,15 +68,15 @@
     },
     "historical_pages_checked": 1,
     "sort": "mostrecent",
-    "started_at": "2026-12-06T21:54:50.901835+00:00",
+    "started_at": "2026-12-08T03:34:22.089157+00:00",
     "window_days": 7,
-    "created_after": 1796334933,
-    "created_before": 1796594090,
+    "created_after": 1796421296,
+    "created_before": 1796700862,
     "keywords_scanned": 29,
     "results_per_page": 50,
     "baseline_at": "2026-10-16T23:00:04.157499+00:00",
-    "last_successful_scan": "2026-12-06T21:54:56.711787+00:00",
-    "new_items_added": 8,
+    "last_successful_scan": "2026-12-08T03:34:29.335804+00:00",
+    "new_items_added": 7,
     "older_unseen_items_rejected": 0,
     "unavailable_items_rejected": 0
   },
@@ -113,6 +113,113 @@
   ],
   "items": [
     {
+      "id": "3852105556",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3852105556",
+      "title": "ARION — MASTER'S ARCHIVE [EN]",
+      "creator": "",
+      "description": "[h1]ARION — MASTER'S ARCHIVE[/h1] [i]English Edition | Version 2.0.0[/i] Your world. Your collection. Your Master's Archive. MASTER'S ARCHIVE is a powerful library management tool for Tabletop Simulator, designed for Game Masters, tabletop RPG players, collectors, and tabletop game creators. Stop wasting time searching through dozens of bags for the right miniature, monster, item, or map. Organize your entire collection into a convenient, searchable catalog. [h2]◆ MAIN FEATURES[/h2] [list] [*]Automatic cataloging of game objects. [*]Support for deeply nested bags. [*]Search by name, tags, GUID, and storage path. [*]Semantic search and synonym groups. [*]Combined filters for species, race, role, level, biome, habitat, and element. [*]Automatic object classification. [*]Create copies of objects directly on the game table. [*]Automatic retrieval and return of original objects. [*]Visual tag editor. [*]Bulk tag editing. [*]Favorites and usage history. [*]Adjustable interface scale. [*]Access permission management. [*]Original object protection and recovery mechanisms. [*]Fully English interface. [/list] [h2]◆ HOW TO USE[/h2] [list] [*]Place MASTER'S ARCHIVE on your game table. [*]Select a bag containing your game objects. [*]Press ADD SELECTED to connect your library. [*]Press REFRESH to build the catalog. [*]Use SEARCH or FILTERS to find an object. [*]Create a copy or retrieve the original object. [/list] [h2]◆ SEARCH EXAMPLES[/h2] [list] [*]dragon [*]species:undead [*]race:goblin [*]role:archer [*]biome:forest [*]element:fire [*]level:15 [*]race:goblin;role:archer;biome:forest [/list] Combine multiple filters to find exactly what you need. [h2]◆ PERFORMANCE[/h2] Successfully stress-tested with 25,001 catalog entries. Designed for large collections, efficient memory usage, and fast searching without continuously scanning the game table. [h2]◆ PERFECT FOR[/h2] [list] [*]Dungeons & Dragons [*]Pathfinder [*]Warhammer [*]Custom tabletop RPG campaigns [*]Fantasy and sci-fi miniature collections [*]Map and terrain libraries [*]Tabletop game development [*]Large asset collections [/list] [h2]◆ IMPORTANT INFORMATION[/h2] MASTER'S ARCHIVE is a library management tool, not a collection of miniatures or game assets. You can connect and organize your own collections. For normal gameplay, creating copies is recommended. Do not manually move bags during automatic original retrieval or return operations. Always keep backup saves of important libraries. [h2]◆ PROJECT INFORMATION[/h2] [b]Project:[/b] ARION — MASTER'S ARCHIVE [b]Version:[/b] 2.0.0 Release Candidate [b]Edition:[/b] English [b]Author:[/b] Vaennet [b]Platform:[/b] Tabletop Simulator [h2]◆ SUPPORT THE PROJECT[/h2] If you enjoy using MASTER'S ARCHIVE, please consider rating this workshop item, adding it to your favorites, and sharing your feedback in the comments. Bug reports and suggestions are welcome! [i]Your world. Your collection. Your Master's Archive.[/i]",
+      "thumbnail": "https://images.steamusercontent.com/ugc/13615745944400401359/A3F9217C8C4D82C6047AEDB55FE884636261A091/",
+      "preview": "https://images.steamusercontent.com/ugc/13615745944400401359/A3F9217C8C4D82C6047AEDB55FE884636261A091/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-12-06T21:58:16+00:00",
+      "found_at": "2026-12-08T03:34:22.089157+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3852155694",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3852155694",
+      "title": "Война Кольца / War of the Ring (RU) + дополнения [Scripted]",
+      "creator": "",
+      "description": "[h1]Война Кольца (2-е изд.) — русская версия со скриптами[/h1] Полная партия «Войны Кольца» с помощником по фазам: от раскладки до проверки победы. [h2]Что есть[/h2] [list] [*]Автоматическая раскладка армий, персонажей и колод [*]Панель раунда по фазам: возврат кубиков и добор событий, фаза Братства, Охота, бросок действий, розыгрыш, проверка победы [*]Панели бросков боя и Охоты, кнопки осады у крепостей [*]2–4 игрока: Свободные народы (Гондор, Рохан) против Тени (Король-чародей, Саруман) [*]Можно играть и без скриптов [*]Настройки: 3D или плоские фигуры, масштаб фигур, вид кубиков, звуки [*]Правила всех дополнений в PDF прямо на столе [/list] [h2]Дополнения (включаются при раскладке)[/h2] [list] [*]Lords of Middle-earth [*]Warriors of Middle-earth [*]Kings of Middle-earth [*]The Breaking of the Fellowship [*]The Fate of Erebor (с вариантом «Новые города») [*]The Hunt for the Ring (жетоны Тени и Свободных народов) [*]Sieges of Middle-earth [*]Промо: Древобород, Эовин и Дернхельм, альтернативные спутники [/list] [hr][/hr] [h1]War of the Ring (2nd ed.) — Russian, scripted[/h1] Full game with a phase-by-phase assistant: automatic setup, round panel, combat and Hunt rolls, siege buttons, 2–4 players (or no scripting at all). 3D or flat figures, sounds, all rulebooks inside. Expansions: Lords, Warriors and Kings of Middle-earth, The Breaking of the Fellowship, The Fate of Erebor, The Hunt for the Ring, Sieges of Middle-earth, promos.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/17748065665935530844/945835222A2190CCA3DDB0C323ABF36DB38E1ECD/",
+      "preview": "https://images.steamusercontent.com/ugc/17748065665935530844/945835222A2190CCA3DDB0C323ABF36DB38E1ECD/",
+      "keywords": [
+        "Rolling Realms"
+      ],
+      "created_at": "2026-12-06T23:45:55+00:00",
+      "found_at": "2026-12-08T03:34:22.089157+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3852164676",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3852164676",
+      "title": "Alpha Forja Aventura JCC",
+      "creator": "",
+      "description": "Versión Alpha de mi JCC (juego de cartas coleccionables/competitivo) donde estoy subiéndolo para obtener feedback del proyecto, quiero aclarar que las imágenes usadas son solo para este estado del juego antes de sustituirlo por arte original que se realizará una vez sepa que el juego va por buen camino.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/18292390575275608696/AC0D729E27A59F9BE321259BF90AF832365AA63C/",
+      "preview": "https://images.steamusercontent.com/ugc/18292390575275608696/AC0D729E27A59F9BE321259BF90AF832365AA63C/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-12-07T00:08:31+00:00",
+      "found_at": "2026-12-08T03:34:22.089157+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3852186023",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3852186023",
+      "title": "cubic pearto",
+      "creator": "",
+      "description": "pearto but cubed i guess?????????? I had this model hanging around my pc for a while so i just wanted to publish it somewere",
+      "thumbnail": "https://images.steamusercontent.com/ugc/18323686841146576647/12B964BDF8DFD64DDC34B935A1BE66043F2166AA/",
+      "preview": "https://images.steamusercontent.com/ugc/18323686841146576647/12B964BDF8DFD64DDC34B935A1BE66043F2166AA/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-07T01:12:36+00:00",
+      "found_at": "2026-12-08T03:34:22.089157+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3852285803",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3852285803",
+      "title": "Zehl's Maleghast Magnagothica Table",
+      "creator": "",
+      "description": "Hi there! I have been told by many folks that I should upload the table I made for my play group that better fit how we like to play! All credit due to all the wonderful assets at this table which was built off of Eule's workshop table in addition to small edits and additions I have added over time such as SpaceSam's meeples, my own meeples, and a few extra necromancer arts which should all be credited on the table or tokens. As always please go check out (and buy!) the game on Tom's itch https://tombloom.itch.io/magnagothica-maleghast https://tombloom.itch.io/games-for-freaks If this gets enough attention I'll write a better description. Best get killing before you get lost in these halls Elue's Table: https://steamcommunity.com/sharedfiles/filedetails/?id=3072216046 SpaceSam's Meeples: https://steamcommunity.com/sharedfiles/filedetails/?id=3558398539 BG3 Backgrounds: https://steamcommunity.com/sharedfiles/filedetails/?id=3718066853",
+      "thumbnail": "https://images.steamusercontent.com/ugc/9927835516872262413/3D0554C060B7A19BEB8327D078A7E209B3050BE2/",
+      "preview": "https://images.steamusercontent.com/ugc/9927835516872262413/3D0554C060B7A19BEB8327D078A7E209B3050BE2/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-07T07:08:00+00:00",
+      "found_at": "2026-12-08T03:34:22.089157+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3852467755",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3852467755",
+      "title": "ARTIFEX — Arcane RPG Collection",
+      "creator": "",
+      "description": "[h1]ARTIFEX — Arcane RPG Collection[/h1] [i]Forge your destiny. Discover the arcane.[/i] ARTIFEX is an original collection of interactive tabletop accessories designed for RPGs, board games and custom adventures. Featuring dark metal, antique gold and celestial engravings. [h2]INCLUDED COMPONENTS[/h2] [list] [*][b]TYR · ASTRA[/b] — Ritual coin with animated arcane effects. [*][b]SEPTEM[/b] — Seven calibrated polyhedral dice in six color variants. [*][b]ARCA[/b] — Interactive multicolor dice dispenser. [*][b]ARENA[/b] — Physical dice rolling tray. [*][b]ORACULUM[/b] — Astrolabe-inspired physical dice tower. [*][b]ARCANA ASTRA[/b] — Celestial playing card deck with 54 cards and a shared symmetrical back. [*][b]VITAE[/b] — Universal three-digit counter with customizable resource names. [/list] [h2]FEATURES[/h2] [list] [*]Original custom 3D models and textures. [*]Interactive Lua-powered accessories. [*]Persistent counter values. [*]Native dice physics. [*]Modular and reusable components. [*]Steam Cloud hosted assets. [/list] Right-click any accessory and select Save Object to use it in your own games. [hr][/hr] [h2]VERSION 1.0[/h2] Initial release. More artifacts are planned for future updates. [b]Created by Tyr.[/b] [i]ARTIFEX — Arcane RPG Collection · Vol. I[/i]",
+      "thumbnail": "https://images.steamusercontent.com/ugc/16371438841320412667/FD054A527B9182D7417F2634E89C0FBCFA21197E/",
+      "preview": "https://images.steamusercontent.com/ugc/16371438841320412667/FD054A527B9182D7417F2634E89C0FBCFA21197E/",
+      "keywords": [
+        "Origin Story",
+        "Rolling Realms"
+      ],
+      "created_at": "2026-12-07T16:14:20+00:00",
+      "found_at": "2026-12-08T03:34:22.089157+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3852518384",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3852518384",
+      "title": "Mago Stats Table - Warhammer 40,000 11th edition",
+      "creator": "",
+      "description": "A competitive Warhammer 40,000 (11th edition) table for two players, built on LCT (itself a fork of Hutber's FTC table), with Mago Stats built in. Each seat offers two choices: - Link to Mago Stats (https://mago-stats.ch): link your seat with your phone (a code or a QR code). Host and guest each link their own seat. Score, CP and secondaries go live to Mago Stats while you play, and at the end of round 5 one button records the game (one game for both players when both are linked). - Use Bunker only: no account needed. Paste your army list (GW app, New Recruit, ...) and the Command Bunker opens with your datasheets, chosen weapons and enhancements, stratagems and rules as cards next to your board. Spawn army: from the Command Bunker, lay your whole army on its mat, one base per model with its datasheet in the description (ForceOrg models by Raikoh and the ForceOrg team, with their agreement). A linked game survives a crash or a reload: the seat reconnects to the same game. The guest installs nothing: the host's TTS talks to Mago Stats. Credits: LCT by Las0mbra (github.com/Las0mbra/lct) and Hutber's FTC table, ForceOrg models by Raikoh and the ForceOrg team, map packs by their creators (credited on each map). Warhammer 40,000 is a trademark of Games Workshop; this is an unofficial fan project. --- Table 40k (11e édition) pour deux joueurs, basée sur LCT, avec Mago Stats intégré. Chaque siège propose « Link to Mago Stats » (score en direct et partie enregistrée sur mago-stats.ch, une seule partie pour les deux joueurs liés) ou « Use Bunker only » (sans compte : collez votre liste pour avoir fiches, armes, stratagèmes et règles sur la table). « Spawn army » pose votre armée sur son tapis.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/15130700365346360799/DF46D0E28F78BD5F732F78D039717F72A9D1FEBD/",
+      "preview": "https://images.steamusercontent.com/ugc/15130700365346360799/DF46D0E28F78BD5F732F78D039717F72A9D1FEBD/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities"
+      ],
+      "created_at": "2026-12-07T17:58:41+00:00",
+      "found_at": "2026-12-08T03:34:22.089157+00:00",
+      "is_new": true
+    },
+    {
       "id": "3851104295",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3851104295",
       "title": "Go Fish for Freaks: Kuromi Expansion",
@@ -127,7 +234,7 @@
       ],
       "created_at": "2026-12-05T11:26:20+00:00",
       "found_at": "2026-12-06T21:54:50.901835+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3851348275",
@@ -143,7 +250,7 @@
       ],
       "created_at": "2026-12-05T19:14:01+00:00",
       "found_at": "2026-12-06T21:54:50.901835+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3851553956",
@@ -159,7 +266,7 @@
       ],
       "created_at": "2026-12-06T02:31:01+00:00",
       "found_at": "2026-12-06T21:54:50.901835+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3851821397",
@@ -179,7 +286,7 @@
       ],
       "created_at": "2026-12-06T13:57:18+00:00",
       "found_at": "2026-12-06T21:54:50.901835+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3851843766",
@@ -194,7 +301,7 @@
       ],
       "created_at": "2026-12-06T14:38:33+00:00",
       "found_at": "2026-12-06T21:54:50.901835+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3851948232",
@@ -210,7 +317,7 @@
       ],
       "created_at": "2026-12-06T17:33:45+00:00",
       "found_at": "2026-12-06T21:54:50.901835+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3851949461",
@@ -225,7 +332,7 @@
       ],
       "created_at": "2026-12-06T17:35:49+00:00",
       "found_at": "2026-12-06T21:54:50.901835+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3851964161",
@@ -240,7 +347,7 @@
       ],
       "created_at": "2026-12-06T17:59:36+00:00",
       "found_at": "2026-12-06T21:54:50.901835+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3850706385",
