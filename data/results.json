@@ -1,6 +1,6 @@
 {
   "scan": {
-    "completed_at": "2026-12-08T03:34:29.335804+00:00",
+    "completed_at": "2026-12-09T00:47:36.674343+00:00",
     "initialized": true,
     "baseline_keywords": [
       "Apiary",
@@ -68,15 +68,15 @@
     },
     "historical_pages_checked": 1,
     "sort": "mostrecent",
-    "started_at": "2026-12-08T03:34:22.089157+00:00",
+    "started_at": "2026-12-09T00:47:25.458903+00:00",
     "window_days": 7,
-    "created_after": 1796421296,
-    "created_before": 1796700862,
+    "created_after": 1796528069,
+    "created_before": 1796777245,
     "keywords_scanned": 29,
     "results_per_page": 50,
     "baseline_at": "2026-10-16T23:00:04.157499+00:00",
-    "last_successful_scan": "2026-12-08T03:34:29.335804+00:00",
-    "new_items_added": 7,
+    "last_successful_scan": "2026-12-09T00:47:36.674343+00:00",
+    "new_items_added": 6,
     "older_unseen_items_rejected": 0,
     "unavailable_items_rejected": 0
   },
@@ -113,6 +113,98 @@
   ],
   "items": [
     {
+      "id": "3852749962",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3852749962",
+      "title": "The Good, the Bad, and the Wack",
+      "creator": "",
+      "description": "A two-player tabletop Western adventure for fans of tabletop role-playing games and Westerns. One person plays the hero, and the other serves as the Desertmaster. The hero chooses the Lone Ranger or Silent Hawk, explores a randomly generated desert map, completes quests, fights monsters, collects gold and materials, and crafts equipment before the Final Showdown.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/17092954711570677386/55EE1EE8820185528B4A351215E37E7FD1259216/",
+      "preview": "https://images.steamusercontent.com/ugc/17092954711570677386/55EE1EE8820185528B4A351215E37E7FD1259216/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities"
+      ],
+      "created_at": "2026-12-08T04:45:48+00:00",
+      "found_at": "2026-12-09T00:47:25.458903+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3852761189",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3852761189",
+      "title": "Sustained Stats Grim Dark Sci Fi Dice Logger",
+      "creator": "",
+      "description": "Have you ever thought it would be cool to track dice roll statistics from your last Grim Dark Sci Fi game? Sustained Stats dice logger is what you've been waiting for! What is it? -------------- A d6 dice logger passively capturing dice box rolls for your TTS Grim Dark Sci Fi games within the LCT wargamming table. It only works with LCT for now. How do I use it? ---------------------- As the game host, drop the dice logger model on the LCT table. It will show a Match ID. Its ready to go! Open a browser and go to grimdarkscifi.sustainedstats.app. Enter your Match ID. Start rolling dice and watch them live with roll history, statistics, streaks, Big Rolls, and other cool dice related numbers. What data does this logger send out of the game? ------------------------------------------------------------------ Your public steam account name, as it appears in TTS, and dice roll metadata. That's it. No logins, no accounts, no personal data collection. Check out the logger model script if you want to prove this for yourself. Is the online app free to use? --------------------------------------- Yes. All you need is a Match ID to track your rolls in the app. Check out https://www.sustainedstats.app for more info about how it works.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/16894298693277108050/81A4658F65A9CF7F062E40DAEEE9F81FDBF4D8BD/",
+      "preview": "https://images.steamusercontent.com/ugc/16894298693277108050/81A4658F65A9CF7F062E40DAEEE9F81FDBF4D8BD/",
+      "keywords": [
+        "Rolling Realms"
+      ],
+      "created_at": "2026-12-08T05:31:06+00:00",
+      "found_at": "2026-12-09T00:47:25.458903+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3852828517",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3852828517",
+      "title": "Jisogi Automated - Anime Studio Tycoon",
+      "creator": "",
+      "description": "Sharing this automated Jisogi, first thing to remember that every player needs to be manually seated to the Jisogi designated color (Red, Blue, Brown, and Purple) before starting the game. Majority of the functions are automated so it will be easier to introduce new players, for any manual moves please check the chat logs recommendation or the rulebook. For issue or bugs please let me know on the comments, suggestions are welcome too. Thank you! Jisogi is a brand new board game designed and published by Esper Game Studio, with art by Eisuke Gou and Senkawa Teien. \"Jisogi\" comes from 自転車操業, jitenshasōgyō, an expression that refers to barely keeping a business going (an analogy that a bicycle falls over when its wheels cease rotating). Get ready for a challenging tycoon-style game where you'll hustle to make your dream Anime against all odds. For more information visit the official page: https://www.esper.games/jisogi-en",
+      "thumbnail": "https://images.steamusercontent.com/ugc/10333388091193203215/A27A864A4690EAE6C1A1C9E45C2C29F2F4AA56AE/",
+      "preview": "https://images.steamusercontent.com/ugc/10333388091193203215/A27A864A4690EAE6C1A1C9E45C2C29F2F4AA56AE/",
+      "keywords": [
+        "Red Rising"
+      ],
+      "created_at": "2026-12-08T10:33:11+00:00",
+      "found_at": "2026-12-09T00:47:25.458903+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3852830311",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3852830311",
+      "title": "Zamok 1.0.2",
+      "creator": "",
+      "description": "ZAMOK — Tactical 1v1 Fortress Siege & Defense Game (Scripted | EN / UA / PL) 🇬🇧 ENGLISH ZAMOK is a fast-paced 1v1 tactical board game of bluffing, unit economy, and cold calculation. Deploy your garrison across three walls of your fortress, read your opponent's mind, and unleash devastating assault cards. The first player to breach any single enemy wall down to 0 HP (3 hits) wins immediately! Features: • Fully Scripted Gameplay: Automatic card dealing, synchronous turn phases (Dawn → Assault → Resolve), automated combat resolution, and Hospital recovery tracking. • Dynamic Fortress Visuals: 27 visual damage states showing real-time destruction of your castle walls. • Deep Tactics & Mind Games: Open garrison deployment for bluffing, hoarding assault cards for multi-turn combos, 50% Hospital casualties on breached walls, and tactical Tar tokens. • 3 Languages Built-In: Switch UI language on the board anytime (EN / UA / PL) + full rulebook in the Notebook. Players: 2 (Blue vs Red) | Playtime: 15–30 min --- 🇺🇦 УКРАЇНСЬКА ZAMOK — напружена тактична дуельна гра 1 на 1 про облогу та оборону фортець, побудована на блефі, економіці військ і холодному розрахунку. Розставляйте гарнізон на трьох стінах своєї фортеці, переграйте суперника психологічно та завдайте вирішального удару картами штурму. Перемагає той, хто першим проламає хоча б один сектор ворожої фортеці до 0 HP (3 влучання). Особливості: • Повна автоматизація (Lua-скрипт): автороздача карт, синхронні фази раунду (Світанок → Штурм → Підсумок), автоматичний підрахунок бою, Лазарет і кнопка спільного рестарту. • Динамічні руйнування замку: 27 візуальних станів фортеці, що змінюються залежно від пошкоджень стін. • Глибока тактика: відкрита розстановка фігурок для блефу, накопичення карт у руці для комбінацій, механіка Лазарету та жетони Смоли. • 3 мови в грі: перемикач мови інтерфейсу прямо на дошці (UA / EN / PL) + повний гайд із правилами в Нотатнику (Notebook). Гравці: 2 (Blue vs Red) | Час партії: 15–30 хв --- 🇵🇱 POLSKI ZAMOK to taktyczna gra pojedynkowa 1 na 1 o oblężeniu i obronie twierdzy, oparta na blefie, ekonomii jednostek i chłodnej kalkulacji. Rozstawiaj garnizon na trzech murach swojej twierdzy, przechytrz przeciwnika i uderz kartami szturmu. Wygrywa gracz, który jako pierwszy przebije choćby jeden sektor muru rywala do 0 HP (3 trafienia). Cechy gry: • Pełna automatyzacja (skrypt Lua): automatyczne dobieranie kart, synchroniczne fazy rundy (Świt → Szturm → Wynik), rozstrzyganie walk oraz obsługa Lazaretu. • Dynamiczny wygląd zamku: 27 stanów wizualnych pokazujących zniszczenia murów na żywo. • 3 języki w grze: przełącznik języka na planszy (PL / EN / UA) oraz pełna instrukcja w Notatniku (Notebook). Gracze: 2 (Blue vs Red) | Czas gry: 15–30 min",
+      "thumbnail": "https://images.steamusercontent.com/ugc/13625837490253060010/3C3549C2B0527E8ABB8C302AE4A21B6B83F488B0/",
+      "preview": "https://images.steamusercontent.com/ugc/13625837490253060010/3C3549C2B0527E8ABB8C302AE4A21B6B83F488B0/",
+      "keywords": [
+        "Between Two Castles",
+        "Red Rising"
+      ],
+      "created_at": "2026-12-08T10:40:57+00:00",
+      "found_at": "2026-12-09T00:47:25.458903+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3853003432",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3853003432",
+      "title": "chess warzs",
+      "creator": "",
+      "description": "game of chess up to 8 players but it is a turn based RTS game capture all other kings to win or most of the castles and prevent others from controlling just 1 castle and re enforce your castles by spawning in pieces at your castle you will need flex table",
+      "thumbnail": "https://images.steamusercontent.com/ugc/15596823092781237195/1D96FE64C301273E7392F2AA20AAAF7892EC4A05/",
+      "preview": "https://images.steamusercontent.com/ugc/15596823092781237195/1D96FE64C301273E7392F2AA20AAAF7892EC4A05/",
+      "keywords": [
+        "Between Two Castles"
+      ],
+      "created_at": "2026-12-08T17:42:41+00:00",
+      "found_at": "2026-12-09T00:47:25.458903+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3853037690",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3853037690",
+      "title": "Fool's Blade X Shovel Knight Expansion",
+      "creator": "",
+      "description": "Rough Print of the shovel knight cards before we can scan them to tts The \"Drop\" mechanic has been reworked for this version, now any time a card calls to \"drop\", you must roll a d8, on 1-5 you succeed.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/16761020642024445196/1E22E09D2936D15ACA466A9A32E7F97764271AA9/",
+      "preview": "https://images.steamusercontent.com/ugc/16761020642024445196/1E22E09D2936D15ACA466A9A32E7F97764271AA9/",
+      "keywords": [
+        "Rolling Realms"
+      ],
+      "created_at": "2026-12-08T18:48:28+00:00",
+      "found_at": "2026-12-09T00:47:25.458903+00:00",
+      "is_new": true
+    },
+    {
       "id": "3852105556",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3852105556",
       "title": "ARION — MASTER'S ARCHIVE [EN]",
@@ -125,7 +217,7 @@
       ],
       "created_at": "2026-12-06T21:58:16+00:00",
       "found_at": "2026-12-08T03:34:22.089157+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3852155694",
@@ -140,7 +232,7 @@
       ],
       "created_at": "2026-12-06T23:45:55+00:00",
       "found_at": "2026-12-08T03:34:22.089157+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3852164676",
@@ -155,7 +247,7 @@
       ],
       "created_at": "2026-12-07T00:08:31+00:00",
       "found_at": "2026-12-08T03:34:22.089157+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3852186023",
@@ -170,7 +262,7 @@
       ],
       "created_at": "2026-12-07T01:12:36+00:00",
       "found_at": "2026-12-08T03:34:22.089157+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3852285803",
@@ -185,7 +277,7 @@
       ],
       "created_at": "2026-12-07T07:08:00+00:00",
       "found_at": "2026-12-08T03:34:22.089157+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3852467755",
@@ -201,7 +293,7 @@
       ],
       "created_at": "2026-12-07T16:14:20+00:00",
       "found_at": "2026-12-08T03:34:22.089157+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3852518384",
@@ -217,7 +309,7 @@
       ],
       "created_at": "2026-12-07T17:58:41+00:00",
       "found_at": "2026-12-08T03:34:22.089157+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3851104295",
