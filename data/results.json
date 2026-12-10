@@ -1,6 +1,6 @@
 {
   "scan": {
-    "completed_at": "2026-12-09T00:47:36.674343+00:00",
+    "completed_at": "2026-12-10T05:04:36.238676+00:00",
     "initialized": true,
     "baseline_keywords": [
       "Apiary",
@@ -68,15 +68,15 @@
     },
     "historical_pages_checked": 1,
     "sort": "mostrecent",
-    "started_at": "2026-12-09T00:47:25.458903+00:00",
+    "started_at": "2026-12-10T05:04:30.030051+00:00",
     "window_days": 7,
-    "created_after": 1796528069,
-    "created_before": 1796777245,
+    "created_after": 1796604456,
+    "created_before": 1796879070,
     "keywords_scanned": 29,
     "results_per_page": 50,
     "baseline_at": "2026-10-16T23:00:04.157499+00:00",
-    "last_successful_scan": "2026-12-09T00:47:36.674343+00:00",
-    "new_items_added": 6,
+    "last_successful_scan": "2026-12-10T05:04:36.238676+00:00",
+    "new_items_added": 8,
     "older_unseen_items_rejected": 0,
     "unavailable_items_rejected": 0
   },
@@ -113,6 +113,131 @@
   ],
   "items": [
     {
+      "id": "3853185004",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3853185004",
+      "title": "Rio de Janeiro Belle Époque",
+      "creator": "",
+      "description": "[h1]Rio de Janeiro Belle Époque[/h1] [b]Três cenários independentes para Arkham Horror: The Card Game (material de fã, Bardo Alado)[/b] O Rio de Janeiro do começo do século XX, capital do Brasil e cidade da Belle Époque tropical, esconde horrores além da compreensão. Este pacote traz três cenários independentes para 1 a 4 jogadores. Cada um também pode ser jogado como história paralela em uma campanha (custa 2 pontos de experiência por investigador). [list] [*][b]Lampiões Quebrados (1918)[/b]: a cidade é devastada pela epidemia, e trechos de autores da literatura brasileira acompanham a investigação. [*][b]Ressonante (1930)[/b]: forças sobrenaturais se infiltram nas associações políticas de uma capital em ebulição. [*][b]Sinistro (1925)[/b]: uma investigação pelas entranhas do Rio, inspirada em contos fantásticos de Machado de Assis, com baralho de exploração. [/list] [b]Conteúdo:[/b] guia dos cenários em PDF, coleção de locais Rio de Janeiro, cartas em português, bolsa do caos com 3 níveis de dificuldade e montagem automática no padrão do Arkham SCE (botão Place). [b]Requisitos:[/b] Caixa Básica. As preparações alternativas usam O Legado de Dunwich (Lampiões e Ressonante) e As Chaves Escarlates (Sinistro). As cartas oficiais necessárias já vêm na caixa. ------------------------ Early 20th-century Rio de Janeiro, Brazil's capital in its tropical Belle Époque, hides horrors beyond comprehension. This pack contains three standalone scenarios for 1 to 4 players. Each can also be played as a side story within a campaign (costs 2 experience per investigator). [list] [*][b]Lampiões Quebrados (\"Broken Streetlamps\", 1918)[/b]: the city is ravaged by the epidemic, with passages from Brazilian authors woven into the investigation. [*][b]Ressonante (\"Resonant\", 1930)[/b]: supernatural forces seep into the political associations of a restless capital. [*][b]Sinistro (\"Sinister\", 1925)[/b]: an investigation through Rio's underbelly, inspired by Machado de Assis's fantastic tales, featuring an exploration deck. [/list] [b]Contents:[/b] scenario guide (PDF), Rio de Janeiro location set, cards in Portuguese, chaos bag with 3 difficulty levels, and automatic setup following the Arkham SCE standard (Place button). [b]Requirements:[/b] Core Set. Alternative setups use The Dunwich Legacy (Lampiões and Ressonante) and The Scarlet Keys (Sinistro). The required official cards are included in the box. [i]Fan-made content, not affiliated with Fantasy Flight Games. Cards and guide are in Brazilian Portuguese.[/i]",
+      "thumbnail": "https://images.steamusercontent.com/ugc/9358661174134242784/4FD64713AAC304D98917A8D4FAE543FC454A2B1D/",
+      "preview": "https://images.steamusercontent.com/ugc/9358661174134242784/4FD64713AAC304D98917A8D4FAE543FC454A2B1D/",
+      "keywords": [
+        "Between Two Cities",
+        "Origin Story"
+      ],
+      "created_at": "2026-12-09T00:55:47+00:00",
+      "found_at": "2026-12-10T05:04:30.030051+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3853200188",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3853200188",
+      "title": "Bowler Hat Guy - Pirate Villainous Homebrew Port",
+      "creator": "",
+      "description": "Ported from my Disney Villainous Bowler Hat Guy",
+      "thumbnail": "https://images.steamusercontent.com/ugc/17802017955900350287/24FE8E44D47D110F688E3BC2205C440B1D1D2F4C/",
+      "preview": "https://images.steamusercontent.com/ugc/17802017955900350287/24FE8E44D47D110F688E3BC2205C440B1D1D2F4C/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-09T01:45:56+00:00",
+      "found_at": "2026-12-10T05:04:30.030051+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3853205316",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3853205316",
+      "title": "Marchando a la extinción (Juego de cartas)",
+      "creator": "",
+      "description": "Un juego de cartas original creado principalmente solo para jugar con mis amigos pero avanzo mucho y lo quize compartir, aun falta modificar algo del arte pero ademas de eso DEBERIA estar en un estado jugable. LAS REGLAS ESTAN EN EL NOTEBOOK DEL JUEGO feedback esta totalmente bienvenido :)",
+      "thumbnail": "https://images.steamusercontent.com/ugc/14619456141469350389/F399BC0FF3F1C6C7B912E1812E0BECD1C3C196EF/",
+      "preview": "https://images.steamusercontent.com/ugc/14619456141469350389/F399BC0FF3F1C6C7B912E1812E0BECD1C3C196EF/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-12-09T02:01:52+00:00",
+      "found_at": "2026-12-10T05:04:30.030051+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3853262065",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3853262065",
+      "title": "New Super Go Fish Deluxe+ (For Super Players)",
+      "creator": "",
+      "description": "The hit classic among Go-Fish enthusiasts is back! From the ashes of time, Super Go-Fish has returned to grace you and your friend's skull-balls and funny nerves! With over 400 cards (duplicated 3 additional times) of absolute chaos, you'll finally be able to put your friends through the greatest session of side-splitting terrorization! -All the original 182 cards, plus 218 all new cards! -The original forest and table of Super Go-Fish lovingly ressurected from the depths of hell, also known as the lake next to the forest! -Biffy Jones! He's watching you always! -No use of AI! Super Go-Fish Deluxe - For Super Players originally created by hollowtones and rud, Original Deck created by SocksBX. New cards added by Arlisbloxer05, FaberPolychrome, blockbuster331, zrksyd, trash_witch_, and Gedjit AKA angrymechanist. (This custom version of the deck was made due to the original workshop becoming broken and subsiquently deleted, in the hopes that both the cards wouldn't be lost to time. If SocksBX wishes for this deck to remain off the workshop, I will oblige.)",
+      "thumbnail": "https://images.steamusercontent.com/ugc/13411018399696368528/606AF12CADD4967CCC3A3B3B7AEDDBFB6F4E8C6D/",
+      "preview": "https://images.steamusercontent.com/ugc/13411018399696368528/606AF12CADD4967CCC3A3B3B7AEDDBFB6F4E8C6D/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-12-09T05:57:08+00:00",
+      "found_at": "2026-12-10T05:04:30.030051+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3853450353",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3853450353",
+      "title": "Dice Tower Yahtzee Edition / Würfelturm Kniffel Version",
+      "creator": "",
+      "description": "A dice tower, in the shape of a tower on a small island, with a questionable (but working) dice mechanism! It works best on the dice scale that I´ve set, maybe even smaller. Throw the dice one by one or they will become stuck. I hope you enjoy my little project, it was a surprisingly large amount of work. Ein Würfelturm auf einer kleinen Insel, gemacht für Kniffel. Die Würfelgröße sollte so gelassen werden, wenn skaliert werden muss, dann eher kleiner. Die Würfel rollen am besten , wenn sie einzeln geworfen werden. Ich wünsche euch viel Spaß!",
+      "thumbnail": "https://images.steamusercontent.com/ugc/10133841947126022866/587AD2D34CDB76741A3CFE694D9B788BD7D6687D/",
+      "preview": "https://images.steamusercontent.com/ugc/10133841947126022866/587AD2D34CDB76741A3CFE694D9B788BD7D6687D/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-09T16:21:28+00:00",
+      "found_at": "2026-12-10T05:04:30.030051+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3853514897",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3853514897",
+      "title": "7 Sins",
+      "creator": "",
+      "description": "7 Sins is a 2-player card game of demons, Gates and fusions. Each player builds an army from the seven deadly sins (Pride, Greed, Lust, Envy, Gluttony, Wrath and Sloth) and tries to break the enemy's four Gates. HOW TO WIN Destroy all 4 of your opponent's Gates. WHAT'S ON THE TABLE - Two player boards with snapping slots: Front and Back rows, World, Graveyard, Fusion deck, 4 Gates and Main deck - A full Main deck and Fusion deck for each player, plus the 4 Gates in each player's hand - Damage chips (10 / 50 / 100) and Clone tokens for each side - A red die and a green die - The full rules in the Notebook (Rules tab) BUTTONS (beside each board) - Start Game: rolls both dice to decide who goes first, then deals 6 cards to each player - Draw 1: draws a card into your hand - End Turn: passes the turn and draws for the next player - Reset Table: press twice to put everything back for a new game QUICK START 1. Sit at Red or Green. 2. Place your 4 Gates face down on your Gate slots in any order you like. 3. Press Start Game. Only for 2 players. The rules may still change as the game is tested. 7 Sins is the first deck of a bigger game: the Multiverse Card Game (that's the name on the card backs). More decks from other worlds will follow. © 2026 Shady Dawood. All card art and text are original work. Please don't copy or re-upload them.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/18277463647426928833/4FA54880555B29542CAD00811A9281FF28E6C813/",
+      "preview": "https://images.steamusercontent.com/ugc/18277463647426928833/4FA54880555B29542CAD00811A9281FF28E6C813/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "Origin Story",
+        "Red Rising",
+        "Rolling Realms"
+      ],
+      "created_at": "2026-12-09T18:43:25+00:00",
+      "found_at": "2026-12-10T05:04:30.030051+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3853612481",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3853612481",
+      "title": "Central City Western Outskirts Battle",
+      "creator": "",
+      "description": "Table for the Alpha Strike Kriegsspiel Test.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/13022380700581604604/BF49E3881E3CB9A557298C0C3E0F6C1541F319EE/",
+      "preview": "https://images.steamusercontent.com/ugc/13022380700581604604/BF49E3881E3CB9A557298C0C3E0F6C1541F319EE/",
+      "keywords": [
+        "Between Two Cities"
+      ],
+      "created_at": "2026-12-09T22:29:33+00:00",
+      "found_at": "2026-12-10T05:04:30.030051+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3853618315",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3853618315",
+      "title": "Wilson's Game",
+      "creator": "",
+      "description": "This Game is Terrible. A Maximum of Seven Players experiencing literal Hell-On-Earth. Only a Single Playtest was done; and everyone gave up after 3 Hours. It is Recommended you at least have Ultrakill for a Joyous Experience. (More Coming in the Future) ================================================================ I DO NOT OWN 'UNO Infinity', 'Insane Monopoly: Pyramid Scheme', 'Communopoly', 'Poopopoly', 'Gregor Samsa Buck Recreation', 'Realistic Monopoly', 'Realistic Game of Life', 'American Diplomacy' OR 'Havoc of The Tainted Throne'. YOU CAN FIND THE ORIGINAL GAMES (and their creators) IN THE LINKS BELOW. ALL CREDIT GOES TO THEM & THEIR AMAZING WORK ON THESE GAMES. Insane Monopoly: https://steamcommunity.com/sharedfiles/filedetails/?id=2799779462 Realistic Monopoly: https://steamcommunity.com/sharedfiles/filedetails/?id=3268277520 UNO Infinity: https://steamcommunity.com/sharedfiles/filedetails/?id=2563720457 Realistic Game of Life: https://steamcommunity.com/sharedfiles/filedetails/?id=3112994101 Havoc of The Tainted Throne: https://steamcommunity.com/sharedfiles/filedetails/?id=2963855137 POOPOPLY: https://steamcommunity.com/sharedfiles/filedetails/?id=3540797146 American Diplomacy: https://steamcommunity.com/sharedfiles/filedetails/?id=3327286180 Communopoly: https://steamcommunity.com/sharedfiles/filedetails/?id=3000874000 Gregor Samsa Buck Recreation: https://steamcommunity.com/sharedfiles/filedetails/?id=2999205032 ================================================================================================================== A Big Thank You to Valefisk alongside Yatesy for the Inspiration. The Link to Yatesy's Game is below. Yatesy's Torture Game: https://steamcommunity.com/sharedfiles/filedetails/?id=2902130183 ================================================================================================================== The Collection of Portal 2 Maps for the Jules Agony Cards: https://steamcommunity.com/sharedfiles/filedetails/?id=3678754301 ===================================================================================================",
+      "thumbnail": "https://images.steamusercontent.com/ugc/10428550657173485801/D7F6E0B9CEE6E13EC749C419AE785570F9331861/",
+      "preview": "https://images.steamusercontent.com/ugc/10428550657173485801/D7F6E0B9CEE6E13EC749C419AE785570F9331861/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-12-09T22:44:21+00:00",
+      "found_at": "2026-12-10T05:04:30.030051+00:00",
+      "is_new": true
+    },
+    {
       "id": "3852749962",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3852749962",
       "title": "The Good, the Bad, and the Wack",
@@ -126,7 +251,7 @@
       ],
       "created_at": "2026-12-08T04:45:48+00:00",
       "found_at": "2026-12-09T00:47:25.458903+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3852761189",
@@ -141,7 +266,7 @@
       ],
       "created_at": "2026-12-08T05:31:06+00:00",
       "found_at": "2026-12-09T00:47:25.458903+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3852828517",
@@ -156,7 +281,7 @@
       ],
       "created_at": "2026-12-08T10:33:11+00:00",
       "found_at": "2026-12-09T00:47:25.458903+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3852830311",
@@ -172,7 +297,7 @@
       ],
       "created_at": "2026-12-08T10:40:57+00:00",
       "found_at": "2026-12-09T00:47:25.458903+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3853003432",
@@ -187,7 +312,7 @@
       ],
       "created_at": "2026-12-08T17:42:41+00:00",
       "found_at": "2026-12-09T00:47:25.458903+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3853037690",
@@ -202,7 +327,7 @@
       ],
       "created_at": "2026-12-08T18:48:28+00:00",
       "found_at": "2026-12-09T00:47:25.458903+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3852105556",
