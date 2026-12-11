@@ -1,6 +1,6 @@
 {
   "scan": {
-    "completed_at": "2026-12-10T05:04:36.238676+00:00",
+    "completed_at": "2026-12-11T07:09:41.199307+00:00",
     "initialized": true,
     "baseline_keywords": [
       "Apiary",
@@ -68,15 +68,15 @@
     },
     "historical_pages_checked": 1,
     "sort": "mostrecent",
-    "started_at": "2026-12-10T05:04:30.030051+00:00",
+    "started_at": "2026-12-11T07:09:36.654313+00:00",
     "window_days": 7,
-    "created_after": 1796604456,
-    "created_before": 1796879070,
+    "created_after": 1796706276,
+    "created_before": 1796972976,
     "keywords_scanned": 29,
     "results_per_page": 50,
     "baseline_at": "2026-10-16T23:00:04.157499+00:00",
-    "last_successful_scan": "2026-12-10T05:04:36.238676+00:00",
-    "new_items_added": 8,
+    "last_successful_scan": "2026-12-11T07:09:41.199307+00:00",
+    "new_items_added": 6,
     "older_unseen_items_rejected": 0,
     "unavailable_items_rejected": 0
   },
@@ -113,6 +113,101 @@
   ],
   "items": [
     {
+      "id": "3853328003",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3853328003",
+      "title": "Haati [Scripted]",
+      "creator": "",
+      "description": "[url=https://boardgamegeek.com/boardgame/472816/haati][img]https://i.ibb.co/SXXCqBvW/cta-bgg.png[/img][/url] [url=https://steamcommunity.com/id/Malixx]ABOUT THIS MOD[/url] [img]https://i.ibb.co/pB4pBJWm/separator.png[/img] Haati is a two-player tactical card game inspired by the sacred animals of India. Each turn, both players secretly choose one of their Animal cards and reveal them simultaneously. The Elephant defeats the Tiger, the Tiger defeats the Mouse, and the Mouse defeats the Elephant. When both animals match, the highest value wins. Because players hold only two Animal cards at a time, information gradually becomes more predictable throughout the round. As a result, Haati evolves from simple card play into a tense battle of deduction, anticipation, and mind games. Winning a duel is rewarding—but losing can be just as powerful: The winner places their Animal in the Palace and gains Prestige through Favors and Honor. The loser places their Animal in the Jungle, where they can influence both players' collections and determine which card their opponent will draw next. Throughout the game, players build collections of Animals, recruit Character cards with unique abilities, and constantly balance short-term gains against long-term planning. A key feature of Haati is its dual scoring system: Favors provide immediate Prestige but disappear between rounds. Honor is harder to obtain but carries Prestige over from one round to the next. With simple rules, meaningful decisions, and constant interaction, Haati offers a rich strategic experience in only 20 minutes. Easy to learn yet full of subtle choices, it captures the feel of a classic card duel in a compact and elegant design. [h3]Key Features[/h3] • One-Click Setup • Auto-Refilling Cards • Automatic Score Calculation • Random First Player Selection • Snap Points • Custom Table Design [url=https://steamcommunity.com/id/Malixx]CREDITS[/url] [img]https://i.ibb.co/pB4pBJWm/separator.png[/img] [b]Designer:[/b] Johannes Goupy, Joachim Thôme [b]Artist:[/b] Christine Alcouffe [b]Publisher:[/b] TIKI Editions [b]Modder:[/b] Malixx [code][b]Disclaimer[/b]: This is a non-official, fan-made mod. All rights and trademarks related to this game remain the property of their original creators and publishers. This project is not affiliated with or supported by the official creators or publishers. It is shared out of passion to help players discover the original game. If you enjoy this mod, please support the creators by purchasing the official game. For any removal requests, please contact me at [b]malixx.quilt499@slmail.me[/b] and I will respond promptly.[/code]",
+      "thumbnail": "https://images.steamusercontent.com/ugc/17971332839395538689/D47E365FE540B21DF9FF0210695D279179EFA5CE/",
+      "preview": "https://images.steamusercontent.com/ugc/17971332839395538689/D47E365FE540B21DF9FF0210695D279179EFA5CE/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "Duel of Meloch",
+        "Origin Story"
+      ],
+      "created_at": "2026-12-09T10:40:02+00:00",
+      "found_at": "2026-12-11T07:09:36.654313+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3853328299",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3853328299",
+      "title": "Tsukimi [Scripted]",
+      "creator": "",
+      "description": "[url=https://boardgamegeek.com/boardgame/461480/tsukimi][img]https://i.ibb.co/SXXCqBvW/cta-bgg.png[/img][/url] [url=https://steamcommunity.com/id/Malixx]ABOUT THIS MOD[/url] [img]https://i.ibb.co/pB4pBJWm/separator.png[/img] Tsukimi is a two-player abstract strategy game inspired by the Japanese moon-viewing festival of the same name. During the celebration, rival rabbit clans gather beneath the harvest moon to claim offerings of mochi placed upon the lunar surface. Players compete to position their rabbits around the moon in order to secure the most valuable mochi tiles and earn the highest score. At the start of the game, mochi tiles are arranged around a circular moon board. On a turn, a player chooses one available mochi tile and places it onto an empty space of the moon. To take a tile, players may need to discard rabbits from their reserve depending on the tile’s distance from the temple tile along the outer ring. Each newly placed mochi tile must be adjacent to at least one previously placed tile, gradually building clusters across the moon. After placing a tile, players may apply its effects, which allow them to place rabbits onto surrounding vertices or move rabbits already on the board. Rabbits are used to control mochi tiles: at the end of the game, each tile is claimed by the clan with the majority of rabbits surrounding it. Forming groups of exactly three matching mochi tiles — by flavour or value — also allows a player to remove an opposing rabbit from the board, creating opportunities to disrupt the rival clan’s influence. Once all mochi tiles have been placed, players total the values of the tiles they control. The clan with the most points wins the festival. The game also includes a “Dark Side of the Moon” variant in which rabbit management becomes more restrictive, as rabbits are recruited and discarded from a shared supply during play. [h3]Key Features[/h3] • One-Click Setup • Automatic Score Calculation • Random First Player Selection • Snap Points • Custom Table Design [url=https://steamcommunity.com/id/Malixx]CREDITS[/url] [img]https://i.ibb.co/pB4pBJWm/separator.png[/img] [b]Designer:[/b] José Manuel Fernández Aguilera [b]Artist:[/b] Crocotame [b]Publisher:[/b] Zacatrus [b]Modder:[/b] Malixx [code][b]Disclaimer[/b]: This is a non-official, fan-made mod. All rights and trademarks related to this game remain the property of their original creators and publishers. This project is not affiliated with or supported by the official creators or publishers. It is shared out of passion to help players discover the original game. If you enjoy this mod, please support the creators by purchasing the official game. For any removal requests, please contact me at [b]malixx.quilt499@slmail.me[/b] and I will respond promptly.[/code]",
+      "thumbnail": "https://images.steamusercontent.com/ugc/12283696003818323055/D0F93B7EE70553A7E401DE49EF31B858CD189BC1/",
+      "preview": "https://images.steamusercontent.com/ugc/12283696003818323055/D0F93B7EE70553A7E401DE49EF31B858CD189BC1/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "Origin Story"
+      ],
+      "created_at": "2026-12-09T10:40:53+00:00",
+      "found_at": "2026-12-11T07:09:36.654313+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3853356041",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3853356041",
+      "title": "[FR] Darkest Dungeon (Version Complete)",
+      "creator": "",
+      "description": "[h1]Darkest Dungeon: The Board Game (Français) [/h1] ------------------------------------------------------------------------------- • Core Box • The Crimson Court (expansion) • The Weald (expansion) • The Cove (expansion) • The Warrens (expansion) • The Color of Madness (expansion) • The Darkest Heroes (Custom : Boite à Heroes ) • The Strongbox (Custom : Boite à rangement) • Master Webber (Bonus boss) • The Musketeer (Bonus hero) • The Darkest Compendium (Artbook & lore) ------------------------------------------------------------------------------- [b]Thanks to Mythic Games & Red Hook Studios[/b] https://store.steampowered.com/developer/redhookstudios",
+      "thumbnail": "https://images.steamusercontent.com/ugc/12421608930088561368/EB1BEBB2BE18E526452BFE3DF7F8A9C2C8107AF5/",
+      "preview": "https://images.steamusercontent.com/ugc/12421608930088561368/EB1BEBB2BE18E526452BFE3DF7F8A9C2C8107AF5/",
+      "keywords": [
+        "Red Rising"
+      ],
+      "created_at": "2026-12-09T12:20:38+00:00",
+      "found_at": "2026-12-11T07:09:36.654313+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3853701915",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3853701915",
+      "title": "Crumble",
+      "creator": "",
+      "description": "[h1]Crumble[/h1] Build a castle. Put three chickens in it. Then take turns knocking everyone else's down. For 1 to 6 players: against the computer, around one screen, or online. Real physics, nothing to learn but a cannon. [h2]How it plays[/h2] [list] [*][b]Pick a castle[/b] from 41, from a glass house of cards to an outhouse with a queue, sorted by how tough they are. Or stack your own and save it. [*][b]Aim[/b] with three sliders: Turn, Angle and Power. Then FIRE. [*][b]Glass shatters, planks snap, kegs explode[/b], and set off the kegs next to them. [*]A chicken that falls is out. The last side with a chicken standing wins, or play for points over 5, 8 or 12 rounds. [/list] [h2]Nobody to play with?[/h2] [list] [*][b]Give a side to the computer[/b], or five of them: easy, normal or hard. [*][b]Practice range:[/b] fire at any castle as often as you like. Nothing counts there. [/list] [h2]To change things up[/h2] [list] [*][b]Seven maps:[/b] a wall to shoot over, an alley of kegs, rubber bumpers for bank shots, a hill with a golden egg, the dark... [*][b]Shatter on impact:[/b] what a cannonball hits hard breaks into pieces, in a puff of dust. [*][b]Special shots:[/b] heavy, split, blast, a bouncy ball and a rubber chicken. [*][b]More extras, all off until you turn them on:[/b] wind, supply crates, teams, sudden death, trick shots, sounds. [*][b]Not only chickens:[/b] penguins, garden gnomes or sheep. [/list] [h2]Good to know[/h2] [list] [*]Every side has its own symbol and name, not just a colour. [*]Playing with friends: sit at a seat first. Each player gets a side, and only they can aim and fire it. [*]All the rules are in the game, under \"How to play\". [/list]",
+      "thumbnail": "https://images.steamusercontent.com/ugc/12163235223498403010/28A44DEEC58140659C5D2BE420BE71484D13FB57/",
+      "preview": "https://images.steamusercontent.com/ugc/12163235223498403010/28A44DEEC58140659C5D2BE420BE71484D13FB57/",
+      "keywords": [
+        "Between Two Castles"
+      ],
+      "created_at": "2026-12-10T03:14:28+00:00",
+      "found_at": "2026-12-11T07:09:36.654313+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3854054274",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3854054274",
+      "title": "Duel pour cardia + extension [FR]",
+      "creator": "",
+      "description": "Duel pour cardia + l'exetension protecteur de la nature en Francais",
+      "thumbnail": "https://images.steamusercontent.com/ugc/10714841742621066761/EB5A340F2DB76F9EBB9C9EA9489926D15806ADC4/",
+      "preview": "https://images.steamusercontent.com/ugc/10714841742621066761/EB5A340F2DB76F9EBB9C9EA9489926D15806ADC4/",
+      "keywords": [
+        "Duel of Meloch"
+      ],
+      "created_at": "2026-12-10T20:36:36+00:00",
+      "found_at": "2026-12-11T07:09:36.654313+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3854102859",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3854102859",
+      "title": "Lost City",
+      "creator": "",
+      "description": "Lost City, 1st mission FR.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/17592371626516192297/53910B86B8FEF6E735EAA33B650B75A70F88A872/",
+      "preview": "https://images.steamusercontent.com/ugc/17592371626516192297/53910B86B8FEF6E735EAA33B650B75A70F88A872/",
+      "keywords": [
+        "Between Two Cities"
+      ],
+      "created_at": "2026-12-10T22:34:55+00:00",
+      "found_at": "2026-12-11T07:09:36.654313+00:00",
+      "is_new": true
+    },
+    {
       "id": "3853185004",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3853185004",
       "title": "Rio de Janeiro Belle Époque",
@@ -126,7 +221,7 @@
       ],
       "created_at": "2026-12-09T00:55:47+00:00",
       "found_at": "2026-12-10T05:04:30.030051+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3853200188",
@@ -141,7 +236,7 @@
       ],
       "created_at": "2026-12-09T01:45:56+00:00",
       "found_at": "2026-12-10T05:04:30.030051+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3853205316",
@@ -156,7 +251,7 @@
       ],
       "created_at": "2026-12-09T02:01:52+00:00",
       "found_at": "2026-12-10T05:04:30.030051+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3853262065",
@@ -171,7 +266,7 @@
       ],
       "created_at": "2026-12-09T05:57:08+00:00",
       "found_at": "2026-12-10T05:04:30.030051+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3853450353",
@@ -186,7 +281,7 @@
       ],
       "created_at": "2026-12-09T16:21:28+00:00",
       "found_at": "2026-12-10T05:04:30.030051+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3853514897",
@@ -205,7 +300,7 @@
       ],
       "created_at": "2026-12-09T18:43:25+00:00",
       "found_at": "2026-12-10T05:04:30.030051+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3853612481",
@@ -220,7 +315,7 @@
       ],
       "created_at": "2026-12-09T22:29:33+00:00",
       "found_at": "2026-12-10T05:04:30.030051+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3853618315",
@@ -235,7 +330,7 @@
       ],
       "created_at": "2026-12-09T22:44:21+00:00",
       "found_at": "2026-12-10T05:04:30.030051+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3852749962",
