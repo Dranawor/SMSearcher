@@ -1,6 +1,6 @@
 {
   "scan": {
-    "completed_at": "2026-12-11T07:09:41.199307+00:00",
+    "completed_at": "2026-12-12T07:05:56.475633+00:00",
     "initialized": true,
     "baseline_keywords": [
       "Apiary",
@@ -68,15 +68,15 @@
     },
     "historical_pages_checked": 1,
     "sort": "mostrecent",
-    "started_at": "2026-12-11T07:09:36.654313+00:00",
+    "started_at": "2026-12-12T07:05:51.476449+00:00",
     "window_days": 7,
-    "created_after": 1796706276,
-    "created_before": 1796972976,
+    "created_after": 1796800181,
+    "created_before": 1797059151,
     "keywords_scanned": 29,
     "results_per_page": 50,
     "baseline_at": "2026-10-16T23:00:04.157499+00:00",
-    "last_successful_scan": "2026-12-11T07:09:41.199307+00:00",
-    "new_items_added": 6,
+    "last_successful_scan": "2026-12-12T07:05:56.475633+00:00",
+    "new_items_added": 1,
     "older_unseen_items_rejected": 0,
     "unavailable_items_rejected": 0
   },
@@ -113,6 +113,24 @@
   ],
   "items": [
     {
+      "id": "3853327711",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3853327711",
+      "title": "Qu'on leur coupe la tête ! [Scripted]",
+      "creator": "",
+      "description": "[url=https://boardgamegeek.com/boardgame/475855/quon-leur-coupe-la-tete][img]https://i.ibb.co/SXXCqBvW/cta-bgg.png[/img][/url] [url=https://steamcommunity.com/id/Malixx]ABOUT THIS MOD[/url] [img]https://i.ibb.co/pB4pBJWm/separator.png[/img] Rebellion is brewing against the Queen of Hearts. With your soldiers, recruit iconic characters from the tale and overthrow the regime! Universe Try to overthrow the cruel and capricious Queen of Wonderland. Send your soldiers to recruit iconic characters from the tale and win either by forming the most powerful group or by successfully painting three white rosebushes red—the symbol that will spark the revolution! Gameplay A game consists of 3 rounds and an epilogue. Place 3 cards face up between the players and give each player 7 cards. On each turn, players simultaneously choose and reveal a card from their hand. The highest number is played first, followed by the second highest, which then applies its power. Players play their cards in front of one of the 3 face-up squares. The first square has 3 spaces on each side (you can place up to 3 cards on it), the second has two spaces, and the third has one space. When all the spaces are filled (6 cards have been played on each side), the player with the highest combined value on each side is counted to determine who receives the 3 cards. But before doing so, the Queen discards all played cards with the highest value. In addition, each card has a special power that will lead to many surprises! Winned cards are set aside. To calculate the final score, players keep only the lowest value in each suit. This value will be the multiplier for the number of cards won in the suit. Example: if your lowest spade card is a 2 and you have 3 spades, your total is 2 x 3 = 6 points. [h3]Key Features[/h3] • One-Click Setup • Automatic Score Calculation • Random First Player Selection • Snap Points [url=https://steamcommunity.com/id/Malixx]CREDITS[/url] [img]https://i.ibb.co/pB4pBJWm/separator.png[/img] [b]Designer:[/b] Bruno Cathala, Florian Sirieix [b]Artist:[/b] Ben Basso [b]Publisher:[/b] Matagot [b]Modder:[/b] Malixx [code][b]Disclaimer[/b]: This is a non-official, fan-made mod. All rights and trademarks related to this game remain the property of their original creators and publishers. This project is not affiliated with or supported by the official creators or publishers. It is shared out of passion to help players discover the original game. If you enjoy this mod, please support the creators by purchasing the official game. For any removal requests, please contact me at [b]malixx.quilt499@slmail.me[/b] and I will respond promptly.[/code]",
+      "thumbnail": "https://images.steamusercontent.com/ugc/16550996441336537395/8FCD2522856D3593EF6E6C3332F206A1385801DF/",
+      "preview": "https://images.steamusercontent.com/ugc/16550996441336537395/8FCD2522856D3593EF6E6C3332F206A1385801DF/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "Origin Story",
+        "Red Rising"
+      ],
+      "created_at": "2026-12-09T10:39:11+00:00",
+      "found_at": "2026-12-12T07:05:51.476449+00:00",
+      "is_new": true
+    },
+    {
       "id": "3853328003",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3853328003",
       "title": "Haati [Scripted]",
@@ -128,7 +146,7 @@
       ],
       "created_at": "2026-12-09T10:40:02+00:00",
       "found_at": "2026-12-11T07:09:36.654313+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3853328299",
@@ -145,7 +163,7 @@
       ],
       "created_at": "2026-12-09T10:40:53+00:00",
       "found_at": "2026-12-11T07:09:36.654313+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3853356041",
@@ -160,7 +178,7 @@
       ],
       "created_at": "2026-12-09T12:20:38+00:00",
       "found_at": "2026-12-11T07:09:36.654313+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3853701915",
@@ -175,7 +193,7 @@
       ],
       "created_at": "2026-12-10T03:14:28+00:00",
       "found_at": "2026-12-11T07:09:36.654313+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3854054274",
@@ -190,7 +208,7 @@
       ],
       "created_at": "2026-12-10T20:36:36+00:00",
       "found_at": "2026-12-11T07:09:36.654313+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3854102859",
@@ -205,7 +223,7 @@
       ],
       "created_at": "2026-12-10T22:34:55+00:00",
       "found_at": "2026-12-11T07:09:36.654313+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3853185004",
