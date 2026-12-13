@@ -1,6 +1,6 @@
 {
   "scan": {
-    "completed_at": "2026-12-12T07:05:56.475633+00:00",
+    "completed_at": "2026-12-13T05:38:35.312369+00:00",
     "initialized": true,
     "baseline_keywords": [
       "Apiary",
@@ -68,15 +68,15 @@
     },
     "historical_pages_checked": 1,
     "sort": "mostrecent",
-    "started_at": "2026-12-12T07:05:51.476449+00:00",
+    "started_at": "2026-12-13T05:38:28.782497+00:00",
     "window_days": 7,
-    "created_after": 1796800181,
-    "created_before": 1797059151,
+    "created_after": 1796886356,
+    "created_before": 1797140308,
     "keywords_scanned": 29,
     "results_per_page": 50,
     "baseline_at": "2026-10-16T23:00:04.157499+00:00",
-    "last_successful_scan": "2026-12-12T07:05:56.475633+00:00",
-    "new_items_added": 1,
+    "last_successful_scan": "2026-12-13T05:38:35.312369+00:00",
+    "new_items_added": 7,
     "older_unseen_items_rejected": 0,
     "unavailable_items_rejected": 0
   },
@@ -113,6 +113,119 @@
   ],
   "items": [
     {
+      "id": "3854808080",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3854808080",
+      "title": "GOT: Risk Modified",
+      "creator": "",
+      "description": "This is a modified version of nattydredd's Risk:Game of thrones mod - https://steamcommunity.com/sharedfiles/filedetails/?id=2073092318. not sure where they got their assets from but i got most of mine from their mod. I also remade the unit pieces for each faction using models i found online (dont ask where, i was literally scraping the barrel trying to find decent ones, i think a couple might be AI generated but idk) combining them in Blender with other pieces and exporting them to OBJ's that can be loaded into TTS. this version also features additions myself and my friendgroup came up with called \"The Iron Bank\". which includes custom elements, game pieces, game cards (like maesters but different) and new ways to play that we implement in our real world Risk Games. there is an included rulebook within this map. i have also included the Risk GOT edition general rulebook for newer players. it's hard to read but for some reason it is the only one in existence. tactical squinting is advised. i also added different counters for farms (Iron Bank expansion addition) territories, castles and ports. lastly, because their tray models have lovely high walls, i made custom dice bins using Thunder BlaZe's Star Wars Themed Dice Trays [Unofficial] - https://steamcommunity.com/sharedfiles/filedetails/?id=2544103908. changing the imperial logo to fit the theme. (Thank you Thunder). sharing this because i like Risk GOT. Iron Bank expansion: Rules and additions The bank is now the Iron Bank -Players now have the option of taking out Loans from the Iron Bank Players may take out a loan at any time, when a player withdraws a loan, their name and loan amount is entered into the banks ledger held by the player running the Iron Bank. Players can take out a loan on their turn without interest, or take out a loan off-turn with a $200 gold interest rate. interest doubles with each turn your debt remains. Players are then given 2 turns to repay the loan or extend it via an additonal loan. Loans made on-turn will have interest applied after the first extension. Failure to repay the loan will result in the Golden company seizure. the Golden company seizure: On the turn when payment is due, should the target player be unable to repay the loan after collecting their tallied gold, their capital will be beset by an army of Golden Company soldiers equal to the amount of units on the target players capital BEFORE they have the chance to deploy units. players must roll 6s+, while the Golden Company wins all ties. Maester and character cards ARE usable. Iron Bank cards however must be returned to the Iron Bank immediately. No more may be purchased until the debt is settled. Golden Company armies will continue to spawn on the players turn, equal to the initial attack, until the capital is taken. the Capital will then be held by a total of 15 Golden Company armies until either the loan is repaid or the capital is retaken, wherein the loan is then forgiven. While the golden company is being deployed, the debtor may not make loans or receive Iron Bank cards, both purchased or otherwise. In the event where the Deptor possesses the Iron throne, BOTH kings landing and their home seat of power will be beset by Golden Company forces equal to the number of units on the territory with the most armies positioned. (a different addition we made up, might add later) Tokens: Players now have the choice to buy specialized token to place on any territory they own at any point during their turn.Tokens cannot be stacked. - Farms generate $100 gold during turn tally, however, they are destroyed upon conquest without a special iron bank card. - Ports also generate $100 gold and serves as a normal port access point. Like farms, ports are destroyed when the territory is conquered from land. When conquered from sea however, Port tokens are retained. - Forts act as a placeable castle, they can be fortified with castle tokens and count during turn tally like a regular castle. when a forts territory is conquered, the fort is destroyed, and unlike farms and ports, forts cannot be saved from conquest. forts cannot be buit on territories with a castle. Tokens do not count towards final count up. “The Iron Bank will have its due”",
+      "thumbnail": "https://images.steamusercontent.com/ugc/13508607493778959626/A63381DB51728BB3AE17626863F079C21DBF2786/",
+      "preview": "https://images.steamusercontent.com/ugc/13508607493778959626/A63381DB51728BB3AE17626863F079C21DBF2786/",
+      "keywords": [
+        "Between Two Castles",
+        "My Little Scythe",
+        "Rolling Realms"
+      ],
+      "created_at": "2026-12-12T09:01:28+00:00",
+      "found_at": "2026-12-13T05:38:28.782497+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3854870165",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3854870165",
+      "title": "universal travels 3",
+      "creator": "",
+      "description": "you appear to have stumbled into a new reality,this one seems to be ruled by two kings,both at war,however a strange mutation seems to have begun,can you find your way out of this place,or will you fall victim to its creatures",
+      "thumbnail": "https://images.steamusercontent.com/ugc/14575543849074055722/905C181FA4DE4E712903643EAA234A95C63DE143/",
+      "preview": "https://images.steamusercontent.com/ugc/14575543849074055722/905C181FA4DE4E712903643EAA234A95C63DE143/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities"
+      ],
+      "created_at": "2026-12-12T11:37:40+00:00",
+      "found_at": "2026-12-13T05:38:28.782497+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3855012870",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3855012870",
+      "title": "Cambio (Scripted)",
+      "creator": "",
+      "description": "[h1]CAMBIO (SCRIPTED)[/h1] The memory card game where you can't see your own hand. Remember your cards, mess with your mates, and get the lowest score. Fully scripted: dealing, private peeks, power cards, snaps, calling Cambio and scoring are all handled for you. Nobody has to know the rules to play. [h2]How to play[/h2] [list] [*]Everyone gets 4 face-down cards. Swap them round blind if you want, then look at your bottom two. After that, it's all memory. [*]On your turn, DRAW a card. Grab one of your own cards to swap it in, or PLAY TO MIDDLE. [*]Lowest total wins. When you think you're lowest, call CAMBIO! at the start of your turn. Everyone else gets one last go, then all cards are revealed. [/list] [h2]Power cards[/h2] Play these straight from the draw to use their power: [list] [*][b]7 / 8 - MATES:[/b] look at one of a mate's cards [*][b]9 / 10 - MINE:[/b] look at one of your own cards [*][b]Jack - BLIND SWAP:[/b] swap any two cards from different players, no looking [*][b]Queen - LOOK & SWAP:[/b] look at any card, then choose whether to swap it [/list] [h2]Snapping[/h2] If you know a face-down card matches the top of the middle pile, snap it: right-click the card and choose [b]Cambio: SNAP[/b], or bind [b]Cambio: Snap hovered card[/b] in Options > Game Keys. [list] [*]Snap right and the card's gone. If it was a mate's, you give them one of yours. [*]Snap wrong and you take a penalty card. [/list] [h2]Card values[/h2] [list] [*]Red King: -1 (best card) [*]Joker: 0 [*]Ace: 1 [*]2-10: face value [*]Jack: 11, Queen: 12 [*]Black King: 20 (worst card) [/list] [h2]Features[/h2] [list] [*]Button-driven turns with a prompt bar that tells each player exactly what to do [*]Private peeks: cards go into your hand for a few seconds so only you see them [*]No card names in chat, so nobody can scroll back and cheat the memory game [*]Deck picker with multiple card back designs [*]House rule toggle: let swapped-out power cards use their power too [*]Round results and running totals on screen, saved with the table [*]Works on round and rectangle tables [/list] [h2]For the host[/h2] Sit everyone down, pick a deck with the arrows in the side panel, and hit [b]Deal new round[/b]. Hover any button in the host panel to see what it does. Skip turn sorts out anyone who goes AFK. [h2]Credits[/h2] Scripting, deck and design by Burrows Production. Found a bug or want a house rule added? Leave a comment.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/9678056500368860459/38CB9336DA339E3E34EFB9FF26BC1D49B6A70D14/",
+      "preview": "https://images.steamusercontent.com/ugc/9678056500368860459/38CB9336DA339E3E34EFB9FF26BC1D49B6A70D14/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "Red Rising",
+        "Stamp Swap"
+      ],
+      "created_at": "2026-12-12T16:10:21+00:00",
+      "found_at": "2026-12-13T05:38:28.782497+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3855148332",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3855148332",
+      "title": "Dust-Up Duel - Maskva Era 9",
+      "creator": "",
+      "description": "",
+      "thumbnail": "https://images.steamusercontent.com/ugc/17400621229849906166/F936152393378697F9795957E7A3EDC376E2F56B/",
+      "preview": "https://images.steamusercontent.com/ugc/17400621229849906166/F936152393378697F9795957E7A3EDC376E2F56B/",
+      "keywords": [
+        "Duel of Meloch"
+      ],
+      "created_at": "2026-12-12T20:10:06+00:00",
+      "found_at": "2026-12-13T05:38:28.782497+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3855168771",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3855168771",
+      "title": "Epic Spell Wars of the Battle Wizards: Duel at Mt. Skullzfyre – Turkish",
+      "creator": "",
+      "description": "This mod is a Turkish translation of the first game in the Epic Spell Wars series. Originally started so my friend group could gather around the table again, I am sharing it publicly so anyone who wants to play in Turkish can enjoy it. All translation, editing, and revisions were done by me. If you encounter any translation errors, missing text, or table layout issues while playing, please mention them in the comments and I will gladly fix them in future updates. Source and Scope Base original mod: https://steamcommunity.com/sharedfiles/filedetails/?id=469011622 Translated content: The first game included in the source mod has been translated; the second game is not included in this translation. Current status (~90%): Gameplay, cards, and core texts are complete, making the mod fully playable from start to finish in its current state. Some secondary character images and cosmetic details have not been added yet and may be included in future updates. All rights to the original game and the English source mod belong to their respective creators and the mod author; this project is strictly a Turkish localization.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/13819177262711248282/F90D5221B430B9F886FFD2817B672CFE7328A78F/",
+      "preview": "https://images.steamusercontent.com/ugc/13819177262711248282/F90D5221B430B9F886FFD2817B672CFE7328A78F/",
+      "keywords": [
+        "Duel of Meloch",
+        "My Little Scythe",
+        "Origin Story"
+      ],
+      "created_at": "2026-12-12T20:45:51+00:00",
+      "found_at": "2026-12-13T05:38:28.782497+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3855230770",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3855230770",
+      "title": "Dragon Water",
+      "creator": "",
+      "description": "[h1]Dragon Water[/h1] Flood a dungeon, fill a castle moat or stretch a single cube across the table to make a sea. In [b]Play[/b] mode, miniatures pass through the water and stand on the terrain below. [h2]From a pond to an ocean[/h2] [list] [*]Use [b]Gizmo[/b] to adjust length, width and depth independently. Lower the block into the terrain to shape the shoreline. [*]Right-click the block and choose [b]Color Tint[/b] to set the colour and opacity. Try clear turquoise for the shallows, murky green for a swamp or violet for an enchanted pool. [*]Click [b]Play[/b] at the edge to lock the water in place and disable collisions. Place your miniatures now. [*]To make changes, move the miniatures out of the water and click [b]Edit[/b]. The block becomes solid again. Press [b]L[/b] to unlock it for dragging. [/list] [i]Includes one reusable, static water block. Save it to your Saved Objects and bring it to any map. No external models or textures required.[/i] [b]Can't reach the button?[/b] The host or GM can type [b]!water[/b] in chat to see the command for each block. [hr][/hr] [h1]Dragon Water — вода для боевых карт[/h1] Затопите подземелье, заполните крепостной ров или растяните один куб на весь стол, чтобы получить море. В режиме [b]Play[/b] миниатюры проходят сквозь воду и встают на дно. [h2]От пруда до океана[/h2] [list] [*]В [b]Gizmo[/b] отдельно настройте длину, ширину и глубину. Опустите блок в рельеф, чтобы очертания берега повторяли форму местности. [*]Нажмите ПКМ по блоку и выберите [b]Color Tint[/b]. Настройте цвет и прозрачность. Попробуйте бирюзовое мелководье, мутно-зелёное болото или фиолетовый магический источник. [*]Нажмите [b]Play[/b] у края блока. Вода зафиксируется и перестанет мешать миниатюрам. Теперь их можно расставить. [*]Чтобы изменить воду, сначала уберите из неё миниатюры и нажмите [b]Edit[/b]. Блок снова станет твёрдым. Для перетаскивания снимите блокировку клавишей [b]L[/b]. [/list] [i]В комплекте один блок воды без анимации. Сохраните его в «Сохранённые объекты» и используйте на любых картах. Внешние модели и текстуры не нужны.[/i] [b]Кнопка за краем стола?[/b] Хост или мастер может ввести [b]!water[/b] в чат, чтобы увидеть команду для каждого блока. [hr][/hr] [h2]AZ-DragonLord[/h2] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3855210083]Dragon Vortices[/url] • [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3855131092]Nest Pack[/url] [url=https://vk.ru/az_dragonlord]VK[/url] • [url=https://youtube.com/@azdragonlord]YouTube[/url]",
+      "thumbnail": "https://images.steamusercontent.com/ugc/9952606670555370447/20A0B4D76BC09C38A8C263594AD5DE037E49FB8C/",
+      "preview": "https://images.steamusercontent.com/ugc/9952606670555370447/20A0B4D76BC09C38A8C263594AD5DE037E49FB8C/",
+      "keywords": [
+        "Between Two Castles"
+      ],
+      "created_at": "2026-12-12T22:42:51+00:00",
+      "found_at": "2026-12-13T05:38:28.782497+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3855281509",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3855281509",
+      "title": "Sorcery: Contested Realm - Lag & Undo Fix",
+      "creator": "",
+      "description": "Ctrl+Z fixed",
+      "thumbnail": "https://images.steamusercontent.com/ugc/15157868143714524436/07DDF503F27CC35003CB88DE0C390A3E02D4670B/",
+      "preview": "https://images.steamusercontent.com/ugc/15157868143714524436/07DDF503F27CC35003CB88DE0C390A3E02D4670B/",
+      "keywords": [
+        "Rolling Realms"
+      ],
+      "created_at": "2026-12-13T00:42:44+00:00",
+      "found_at": "2026-12-13T05:38:28.782497+00:00",
+      "is_new": true
+    },
+    {
       "id": "3853327711",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3853327711",
       "title": "Qu'on leur coupe la tête ! [Scripted]",
@@ -128,7 +241,7 @@
       ],
       "created_at": "2026-12-09T10:39:11+00:00",
       "found_at": "2026-12-12T07:05:51.476449+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3853328003",
