@@ -1,6 +1,6 @@
 {
   "scan": {
-    "completed_at": "2026-12-13T05:38:35.312369+00:00",
+    "completed_at": "2026-12-14T05:07:04.866389+00:00",
     "initialized": true,
     "baseline_keywords": [
       "Apiary",
@@ -68,14 +68,14 @@
     },
     "historical_pages_checked": 1,
     "sort": "mostrecent",
-    "started_at": "2026-12-13T05:38:28.782497+00:00",
+    "started_at": "2026-12-14T05:06:59.757075+00:00",
     "window_days": 7,
-    "created_after": 1796886356,
-    "created_before": 1797140308,
+    "created_after": 1796967515,
+    "created_before": 1797224819,
     "keywords_scanned": 29,
     "results_per_page": 50,
     "baseline_at": "2026-10-16T23:00:04.157499+00:00",
-    "last_successful_scan": "2026-12-13T05:38:35.312369+00:00",
+    "last_successful_scan": "2026-12-14T05:07:04.866389+00:00",
     "new_items_added": 7,
     "older_unseen_items_rejected": 0,
     "unavailable_items_rejected": 0
@@ -113,6 +113,125 @@
   ],
   "items": [
     {
+      "id": "3855339206",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3855339206",
+      "title": "STASH / Ничка — Official Edition",
+      "creator": "",
+      "description": "Asymmetric ukrainian two-player board game about a mischievous ferret hiding its food and an owner trying to find it.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/14734113912874583606/7362CE918837BAB196D1FAF0F743F9264F68344C/",
+      "preview": "https://images.steamusercontent.com/ugc/14734113912874583606/7362CE918837BAB196D1FAF0F743F9264F68344C/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities"
+      ],
+      "created_at": "2026-12-13T03:32:15+00:00",
+      "found_at": "2026-12-14T05:06:59.757075+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3855537346",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3855537346",
+      "title": "20 Strong: Nemesis [Scripted]",
+      "creator": "",
+      "description": "[h1]About the Game[/h1] In Nemesis, you desperately want to reach Earth in one piece, but it won’t be easy. As you explore the ship and evade the intruders, you may encounter crewmates willing to betray you. Roll dice to move throughout the ship. Discover critical functions like generators, engines, and escape pods. The longer you take, the more noise you’ll make. Rooms start inactive at the beginning of the game, so you’ll need to get the ship up and running again to have any chance of escaping. Get the generators online and engines running, and prep the escape pods! The ship is full of useful items. Salvage what military or technical tools you can and utilize them wisely. Every player has their own objectives. Their choices might even require you not to make it off the ship alive. Focus on your survival and make sure you’re in one of those escape pods! [h2]Get the Game[/h2] [url=https://chiptheorygames.com/products/20-strong-nemesis-deck]20 Strong: Nemesis Deck – Chip Theory Games[/url] [hr][/hr] [h1]How to Play (Game Flow)[/h1] [olist] [*]The host chooses the number of players (1–3) in the setup menu. [*]Every player sits at a color and clicks a hero. Hover over a hero to preview the card. Each hero can be taken only once. [*]When everyone has a hero, the host presses [b]START GAME[/b]. [*]The script builds the ship, deals the cards, puts each player's die on the starting room and sets the round counter. Wait a few seconds until the table is ready. [*]Play using the rulebook. Move your die from room to room. To look at a room in secret, take its card into your hand first, then put it back and flip it. [*]Standing on a freshly activated room that has items, press [b]ADD ITEMS[/b]. Later, when you perform the scavenge action, press [b]SCAVENGE FOR ITEMS[/b] to take the top item into your hand. [*]Keep your Health, Strategy and Recovery up to date in your personal panel. The host moves the round counter. [/olist] [h1]What the Script Automates[/h1] [list] [*]Hero selection with card previews, and a one-click game start [*]Laying out the ship map (shuffled, with the starting room face up) [*]Dealing hero and quest cards to players' hands [*]Placing every player's die on the start room, showing starting Health [*]The round counter and the time token (host controls) [*]Adding the correct number of Technical or Military items under a room when it is activated [*]Taking the top item of a room into your hand, with the number of items left shown [*]Room activate / deactivate buttons, also available from the right-click menu on any room card [*]Personal panel with Health, Strategy and Recovery trackers. The Health die always shows the panel value and snaps back if it is rolled or bumped [*]Warnings when time runs out (round 0) or a player's Health reaches 0 [*]Save and load: the full state of the game is kept [/list] [h1]What the Script Does NOT Automate[/h1] [list] [*]Movement rules, noise, combat and intruders [*]Resolving cards, enemy effects and special abilities [*]Checking whether a player actually performed the scavenge action before taking an item [*]Changing Health, Strategy and Recovery during play (players adjust them with the panel buttons) [*]Deciding when a room should be activated or deactivated by game effects [*]Keeping hidden information hidden (players are trusted to follow the rules) [*]Objectives, betrayals and the end-of-game scoring [/list] [hr][/hr] [h1]Important Notes[/h1] [list] [*]This mod is based on the latest 2026 version of the game and includes all content available in that version. [*]The mod automates selected parts of game setup and certain repetitive procedures. Gameplay decisions and the resolution of game mechanics are still handled by the players. [*]Please refer to the original rulebook for the official rules. [*]This is a fan-made Tabletop Simulator adaptation and is not an official digital release. [/list] [h1]Credits[/h1] All credit for the original game, its artwork, and its design belongs to their respective creators. [b]Designer[/b] [url=https://boardgamegeek.com/boardgamedesigner/60315/josh-j-carlson]Josh J. Carlson[/url], [url=https://boardgamegeek.com/boardgamedesigner/122802/logan-giannini]Logan Giannini[/url] [b]Publisher[/b] [url=https://boardgamegeek.com/boardgamepublisher/22593/chip-theory-games]Chip Theory Games[/url] [b]Tabletop Simulator Mod:[/b] Cook",
+      "thumbnail": "https://images.steamusercontent.com/ugc/17125645882250491470/5EFB42B2595E5E0651F15737FB4E4F22569BC8D6/",
+      "preview": "https://images.steamusercontent.com/ugc/17125645882250491470/5EFB42B2595E5E0651F15737FB4E4F22569BC8D6/",
+      "keywords": [
+        "Origin Story",
+        "Rolling Realms"
+      ],
+      "created_at": "2026-12-13T12:25:33+00:00",
+      "found_at": "2026-12-14T05:06:59.757075+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3855603225",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3855603225",
+      "title": "Overlord Models",
+      "creator": "",
+      "description": "Some models from my absolute favorite game Overlord (2007) Made in the 2.0 Beta DISCLAIMER: All models and textures in this mod are from Overlord (2007). Originally developed by Triumph Studios and published by Codemasters, all rights belong to Codemasters / Electronic Arts.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/12174631851311135259/DDABD32710F4DCCCAA2B6A7BAF826A2D460CCBFD/",
+      "preview": "https://images.steamusercontent.com/ugc/12174631851311135259/DDABD32710F4DCCCAA2B6A7BAF826A2D460CCBFD/",
+      "keywords": [
+        "My Little Scythe",
+        "Origin Story"
+      ],
+      "created_at": "2026-12-13T14:29:00+00:00",
+      "found_at": "2026-12-14T05:06:59.757075+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3855721987",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3855721987",
+      "title": "Black Rose Wars - Complete Collection",
+      "creator": "",
+      "description": "🥀 BLACK ROSE WARS — COMPLETE COLLECTION Experience the ultimate Black Rose Wars collection in Tabletop Simulator! Welcome to our passion project! We've been working on bringing the world of Black Rose Wars to Tabletop Simulator with enhanced visuals, an extensive collection of content, and a constantly evolving experience. Our goal is to create one of the most complete, visually polished, and immersive Black Rose Wars experiences available on Tabletop Simulator, bringing together content from across the series in one place. -------- ✨ FEATURES & CONTENT 🔮 30 SCHOOLS OF MAGIC DECKS Explore a massive variety of spells, strategies, synergies, and magical combinations! - 19 Schools of Magic Decks from Black Rose Wars: Rebirth. - 11 Schools of Magic Decks from the Sator Expansion. All decks feature a consistent visual design throughout the collection. 🧙 64 PLAYABLE MAGES Choose from an extensive roster of Mages, each offering unique abilities, signature spells, and different playstyles. - 40 Mages from Black Rose Wars: Rebirth. - 24 Mages from the Sator Expansion. 📦 ALL EXPANSIONS Explore an extensive collection of expansions, featuring additional Mages, Schools of Magic, Spells, Evocations, and much more! The Sator Expansion is now available, bringing classic content from the original Black Rose Wars into the world of Black Rose Wars: Rebirth. 🎨 ENHANCED VISUALS & UPSCALED ASSETS - Upscaled and enhanced Cards, Tokens, Tiles, and Miniatures. - Carefully reconstructed and restored visual assets. - Consistent graphic design across the entire collection. - Improved artwork quality, clarity, and readability. - A sharper, cleaner, and more immersive tabletop experience. Every effort has been made to preserve the original dark fantasy atmosphere and artistic identity of Black Rose Wars. -------- 🎨 AI-ASSISTED RESTORATION Some of the visual assets in this collection, including cards, tiles, and tokens, have been restored, reconstructed, and enhanced with the assistance of AI tools. AI has been used primarily to improve image quality, reconstruct missing or obscured details, restore existing artwork, and enhance visual assets while remaining as faithful as possible to the original artistic style and visual identity of Black Rose Wars. This project also involves extensive manual editing, graphic reconstruction, restoration, and refinement. Countless hours have been dedicated to rebuilding game components, recreating card layouts, refining visual details, and ensuring consistency throughout the entire collection. Our goal has always been to preserve, celebrate, and enhance the beautiful artwork of Black Rose Wars, not to replace its original artistic vision. -------- 🚀 FUTURE UPDATES The project is far from finished! We are continuously working on expanding and improving this collection. Future updates are planned to include: - 🎨 Further Visual Improvements — Continued restoration and refinement of existing game components. - 👑 Avatars — Additional content to further expand the gameplay experience. - ⚙️ Lua Scripts & Automation — New scripted features to simplify game setup, gameplay, and game management. - 🏰 A Brand-New Custom Table — A specially designed table inspired by the dark fantasy atmosphere and artistic identity of Black Rose Wars. - ✨ General Improvements & Bug Fixes — Continued polishing, corrections, and quality-of-life improvements. We are committed to making this collection even more complete, immersive, and enjoyable over time. -------- 📝 FEEDBACK & ERROR REPORTING Given the enormous amount of content included in this project and the extensive manual reconstruction of its components, some errors may have gone unnoticed. If you encounter any typos, incorrect card text, missing information, graphical inconsistencies, or other issues, please feel free to contact us or leave a comment on the Workshop page. Suggestions and constructive feedback are always welcome! Your feedback helps us identify issues, improve the quality of the collection, and provide a better experience for the entire Black Rose Wars community. -------- ❤️ SPECIAL THANKS A very special thanks to MrRedFox and his collaborator for their incredible work adapting the Sator Expansion from the original Black Rose Wars to Black Rose Wars: Rebirth. Their work involved rebalancing the original Schools of Magic cards to make them compatible with the gameplay and mechanics of Black Rose Wars: Rebirth, as well as redesigning their visual layouts to match the artistic identity of the newer game. We would also like to express our sincere gratitude to MrRedFox for kindly granting us permission to use his adapted cards in our project. Using their adaptation as our foundation, we reconstructed the visual assets and card layouts to ensure that the Sator Expansion cards seamlessly match the consistent graphic design and visual quality of the rest of our collection. Their dedication and generosity have played an important role in making this expansion available within our project. Discord: mrredfox Thank you for your amazing contribution to the Black Rose Wars community! -------- ❤️ A PROJECT MADE WITH PASSION This is a fan-made project created and developed by Dante Schuldiner and Elloren Forest, two passionate Black Rose Wars enthusiasts who love the game and want to share an enhanced digital experience with the community. We've dedicated countless hours to restoring artwork, reconstructing game components, improving visual quality, and organizing this extensive collection. Seeing this project grow and sharing it with other Black Rose Wars fans is an incredibly rewarding experience, and we are excited to continue improving it. -------- 👥 PROJECT CREATORS & CONTACT Dante Schuldiner Discord: danteschuldiner Elloren Forest Discord: ellorenforest Feel free to reach out to us on Discord if you have any questions, suggestions, feedback, or if you encounter any issues while playing. If you enjoy the mod, please consider leaving a rating, adding it to your favorites, and sharing it with your friends! Your support and feedback motivate us to continue expanding and refining this project. Thank you for playing, and may the Black Rose guide your path! -------- ⚖️ DISCLAIMER This is an unofficial, fan-made Tabletop Simulator mod. We are not affiliated with, endorsed by, or sponsored by Ludus Magnus Studio. All rights to Black Rose Wars, its original artwork, characters, and game content belong to their respective owners. This project is a tribute to the incredible work of the original creators and artists behind Black Rose Wars. Please support the official game and its creators!",
+      "thumbnail": "https://images.steamusercontent.com/ugc/17776343771451204712/89F0D696F7C4AECA37D99566BF7ECC3A2D82E5EA/",
+      "preview": "https://images.steamusercontent.com/ugc/17776343771451204712/89F0D696F7C4AECA37D99566BF7ECC3A2D82E5EA/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "Origin Story",
+        "Red Rising"
+      ],
+      "created_at": "2026-12-13T17:45:29+00:00",
+      "found_at": "2026-12-14T05:06:59.757075+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3855755939",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3855755939",
+      "title": "Life is Card",
+      "creator": "",
+      "description": "[b]Life is Card[/b] is a deceptively simple social card game where everyone playing decides on a scenario and goal and then proceeds to attempt to complete it using six fundamental actions. A game can last from five minutes to an hour and is appropriate for most ages, personalities, space quadrants, and pirates. This has been uploaded by a fan with permission from the author. The information below is a combination of the legacy rules intended by the author and the updated rules we created after many play sessions. We nicknamed this game \"D&D in a box\" as your creativity can really make any scenario happen. The main thing is improv and relying on the rule of \"Yes, and\". The scenarios can be competitive or cooperative based on your play styles. [h3]How to Play[/h3] [b]1. Create a Scenario.[/b] This can be anything you want from screwing in a light bulb to slaying a dragon. The main thing is to make a general scenario, a limitation, and a winning condition. Example: Scenario - screw in a light bulb. Limitation - there is only one light bulb. Winning condition - successfully screwed in lightbulb. [b]2. Everyone draws up to six cards.[/b] These are your available actions. [b]3. Everyone plays a card.[/b] You can either play a card from your hand or discard one to blindly draw from the deck. You may not look at this card until resolving actions. [b]4. Everyone flips their cards.[/b] With all cards face up, the highest number goes first, and that player states what they do. Then, the next highest number goes. A card represents one action and one action only. So a \"use\" doesn't mean you can use a car, a pool cue, and a set of binoculars at the same time. If a card doesn't have a number, it is special and so are you. Look on the card to see what it does. NOTE: The original author suggested that the players vote on whether the task played is successful. We instead use a D20 die and vote on the odds the action will be successful. If the task fails, we then vote on a consequence. [b]5. Everyone passes their hand to the person on their left.[/b] You now know what that person can play, but the person to your right also knows what you have, so play accordingly. [b]6. Everyone continues playing[/b], drawing up to six cards, playing a card, flipping a card, and passing their hand. This continues until one of two things happens: a. Someone completes the scenario (that person wins!) b. The scenario is physically impossible to complete (everyone loses!) Extra Notes: - As mentioned, the legacy rules have the players vote on the outcomes of actions. We suggest including a D20 die or similar object to allow for a level of randomness to occur in your game. You can be creative with failures as well such as if someone fails a task with a critical 1 then you can all decide what horrible thing happens instead. - Though the game is just a deck of cards, you also could draw maps and use tokens as characters if you want more visuals in the game. - The rules of the scenario are entirely up to you. Is death permanent? Is it a free-for-all? Teams? PvE? - After every player has played a card and done their turn, it is recommended the players summarize what happened that round to keep it fresh in everybody's mind. You can also roll a die and see whether a random event will occur before the next turn which everyone can brainstorm and vote on. [h3]Action descriptions[/h3] [b]Grab:[/b] You pick something up, pull something down, restrain something, etc. Anything having to do with grabbing. [b]Position:[/b] Anything related to movement: yourself, a shopping cart, your laser pistol, etc. You can only position something you already have in your possession or grabbed earlier in the game. [b]Use:[/b] Activating something, whether or not it is the item's primary intention. Turning on a stove, throwing a grenade, pushing that shiny red button. [b]Plan:[/b] Just like a wild card, you can use a Plan to pull any card out of the draw pile and immediately use it. The card you drew keeps the number from the “Plan” card for action order. [b]Rest:[/b] This card does not have numbers. Leave this card in front of you, sit back, and relax this turn while the others blunder away. On any later turn, you may discard this card to play two from your hand (be sure to draw back up to six cards). These two additional cards still adhere to the action order based on their numbers. [b]Delay:[/b] These cards also do not have numbers. If you play one, you can pick someone to delay their action until they are last in the action order after they have stated their action. You may also play another action card. You cannot Delay a Rest and you cannot play another Delay card as your additional action card. [h3]Example Scenarios[/h3] [b]Scenario:[/b] Build a raft. [b]Limitation:[/b] No available tools. [b]Winning condition:[/b] 2 players floating in the water. [b]Scenario:[/b] Buy beer from the store. [b]Limitation:[/b] The floor (and ground) is lava. [b]Winning condition:[/b] Be first to successfully purchase a beer. [b]Scenario:[/b] Rescue the princess. [b]Limitation:[/b] She’s locked in a tower. [b]Winning condition:[/b] Player who “grabs” princess. [b]Scenario:[/b] Escape the airport. [b]Limitation:[/b] The airport is a cognitohazard full of progressively more decay and monsters. [b]Winning condition:[/b] First player to leave the airport. [b]Scenario:[/b] Wrangle a T-Rex. [b]Limitation:[/b] Keeps moving until roped. [b]Winning condition:[/b] First to sit on its back. [b]Scenario:[/b] Get over the wall. [b]Limitation:[/b] The wall is patrolled by an army and you are but a peasant. [b]Winning condition:[/b] First one over the wall. [b]Scenario:[/b] Fight the oncoming horde. [b]Limitation:[/b] 30 enemies, 1 hit kills. [b]Winning condition:[/b] All 30 are dead. [b]Scenario:[/b] Escape the town. [b]Limitation:[/b] Zombie apocalypse. [b]Winning condition:[/b] Get out of the town without being bitten.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/12405238276420008879/9392CF6213D5911F7D21221C7B2807A46313CEC5/",
+      "preview": "https://images.steamusercontent.com/ugc/12405238276420008879/9392CF6213D5911F7D21221C7B2807A46313CEC5/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "Origin Story",
+        "Red Rising",
+        "Rolling Realms"
+      ],
+      "created_at": "2026-12-13T18:42:20+00:00",
+      "found_at": "2026-12-14T05:06:59.757075+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3855840033",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3855840033",
+      "title": "Disney Villainous: Charles Muntz",
+      "creator": "",
+      "description": "Charles Muntz has spent a lifetime hunting the bird that cost him his reputation, and he isn't going home empty-handed. Lure The Bird out of the Labyrinth, run her down with your pack of dogs, and bring her aboard the Spirit of Adventure. Includes a custom board, Villain and Fate decks, The Bird, the Spirit of Adventure, an Alpha mover, a lock tile, Feather token, and a full Villain Guide. How to Play Charles Muntz • Start your turn with Muntz, The Bird, and the Spirit of Adventure at the same location, with The Bird Captured, and you win. • Play Smoke It Out early. It unlocks the Labyrinth and brings The Bird into play. • She takes two Vanquishes. The first knocks off her Feather, and she flees back toward the Labyrinth one location per turn, disarming your Traps as she goes. Catch her again before she gets there to Capture her. • Traps are armed when played and weaken The Bird when she starts your turn at their location. Rearm them for 1 Power after she passes through. • Keep Carl away from her. The Bird can't be Vanquished while he's at her location. • A Captured Bird stays where she was caught. Fly the Spirit of Adventure to her, then bring Muntz there to win. Enjoyed the adventure? If you've enjoyed playing Charles Muntz, please consider leaving a thumbs-up rating and adding this Workshop item to your favorites. Be sure to check out my other Disney Villainous deck: The Ghost Host, from Disney's The Haunted Mansion. Feedback, balance suggestions, and playtesting experiences are always welcome. After all, adventure is out there!",
+      "thumbnail": "https://images.steamusercontent.com/ugc/16624741259780997131/73D7CDA8731ECF07EF5D00660BA734BE86439200/",
+      "preview": "https://images.steamusercontent.com/ugc/16624741259780997131/73D7CDA8731ECF07EF5D00660BA734BE86439200/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-13T21:19:26+00:00",
+      "found_at": "2026-12-14T05:06:59.757075+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3855983218",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3855983218",
+      "title": "Marvel Champions Roguelike",
+      "creator": "",
+      "description": "Build a deck between fights and see how far your hero can get in this fan-made Marvel Champions roguelike for Tabletop Simulator 2.0. - Play a two-act **Quick run** or a three-act **Full run**, or try the weekly seed. - Pick your way through fights, Elites, events, shops and rests. Your deck, HP and relics carry into the next fight. - Earn rewards, add Tech Mods, manage Heat, and unlock heroes, cards and relics across runs. - Save mid-run and resume later. Export your results for the playtest. ## How to play Load the table in single-player and open **Run**. Choose a hero and **Quick run** or **Full run**, then pick an Origin Story reward. Use the S.H.I.E.L.D. Briefing Room map to choose stops. At a fight, press **Set up fight** and read the setup checklist near the villain. Use **How to play** from the first screen for the full guide. Solo play is available now. Multiplayer is coming later. The table automates setup and bookkeeping. Resolve card effects by hand and follow the on-table checklist where a scenario requires manual choices. ## Credits - Unicorn’s Marvel Champions High-Resolution Scans (Workshop 2665262903). - Additional card images and card references from MarvelCDB. - The S.H.I.E.L.D. mat is based on Lumix’s Immersive Table template (Workshop 2091974899), used with permission. - Icons from game-icons.net (CC BY 3.0). Individual authors are listed in the in-game credits. Fan-made; not affiliated with Fantasy Flight Games or Marvel.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/15865323464061290426/E363A949B1477A74B3A36D401C9A75856320C023/",
+      "preview": "https://images.steamusercontent.com/ugc/15865323464061290426/E363A949B1477A74B3A36D401C9A75856320C023/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "Origin Story"
+      ],
+      "created_at": "2026-12-14T03:49:39+00:00",
+      "found_at": "2026-12-14T05:06:59.757075+00:00",
+      "is_new": true
+    },
+    {
       "id": "3854808080",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3854808080",
       "title": "GOT: Risk Modified",
@@ -127,7 +246,7 @@
       ],
       "created_at": "2026-12-12T09:01:28+00:00",
       "found_at": "2026-12-13T05:38:28.782497+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3854870165",
@@ -143,7 +262,7 @@
       ],
       "created_at": "2026-12-12T11:37:40+00:00",
       "found_at": "2026-12-13T05:38:28.782497+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3855012870",
@@ -161,7 +280,7 @@
       ],
       "created_at": "2026-12-12T16:10:21+00:00",
       "found_at": "2026-12-13T05:38:28.782497+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3855148332",
@@ -176,7 +295,7 @@
       ],
       "created_at": "2026-12-12T20:10:06+00:00",
       "found_at": "2026-12-13T05:38:28.782497+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3855168771",
@@ -193,7 +312,7 @@
       ],
       "created_at": "2026-12-12T20:45:51+00:00",
       "found_at": "2026-12-13T05:38:28.782497+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3855230770",
@@ -208,7 +327,7 @@
       ],
       "created_at": "2026-12-12T22:42:51+00:00",
       "found_at": "2026-12-13T05:38:28.782497+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3855281509",
@@ -223,7 +342,7 @@
       ],
       "created_at": "2026-12-13T00:42:44+00:00",
       "found_at": "2026-12-13T05:38:28.782497+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3853327711",
