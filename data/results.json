@@ -1,6 +1,6 @@
 {
   "scan": {
-    "completed_at": "2026-12-14T05:07:04.866389+00:00",
+    "completed_at": "2026-12-15T11:30:08.784265+00:00",
     "initialized": true,
     "baseline_keywords": [
       "Apiary",
@@ -68,15 +68,15 @@
     },
     "historical_pages_checked": 1,
     "sort": "mostrecent",
-    "started_at": "2026-12-14T05:06:59.757075+00:00",
+    "started_at": "2026-12-15T11:30:03.868325+00:00",
     "window_days": 7,
-    "created_after": 1796967515,
-    "created_before": 1797224819,
+    "created_after": 1797052024,
+    "created_before": 1797334203,
     "keywords_scanned": 29,
     "results_per_page": 50,
     "baseline_at": "2026-10-16T23:00:04.157499+00:00",
-    "last_successful_scan": "2026-12-14T05:07:04.866389+00:00",
-    "new_items_added": 7,
+    "last_successful_scan": "2026-12-15T11:30:08.784265+00:00",
+    "new_items_added": 14,
     "older_unseen_items_rejected": 0,
     "unavailable_items_rejected": 0
   },
@@ -113,6 +113,226 @@
   ],
   "items": [
     {
+      "id": "3855906415",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3855906415",
+      "title": "Dead Men Tell No Tales [Improved Layout]",
+      "creator": "",
+      "description": "Dead Men Tell No Tales is a cooperative game for 2-5 players. You play as pirates attempting to loot a ship before it burns and sinks into the ocean. And if that wasn't enough, the ship is protected by a crew of undead skeletons. Manage the fire, manage the undead crew, manage your fatigue, and push your luck to see how much treasure you can escape with! [i]Skelit's Revenge....the most feared ship on the high seas....and you've finally taken it. Captain Fromm and his skeleton crew have amassed a massive treasure, and now is your chance to take it all. Players take on the role of Pirates who are boarding Skelit's Revenge for one purpose....to take the loot. They must battle the flames, the skeleton crew, and their own fatigue if they hope to make it out alive. Do you and your crew have what it takes to make off with all of the treasure and live to tell the story? Or are you going down with the ship in Dead Men Tell No Tales?[/i] [url=https://boardgamegeek.com/boardgame/141423/dead-men-tell-no-tales]Dead Men Tell No Tales at BoardGameGeek[/url] There are already a few TTS mods for Dead Men Tell No Tales but I don't like any of them. None of them had snap points, the layout was awkward, and the room tiles were too small. So I made this mod where I tweaked everything to my liking. I started with Rioden's [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2098383936]Dead Men Tell No Tales with scripted cannon dice roller[/url] and then made a bunch of changes. Such as: - Moved all cards and bags to the bottom of the board (closer to the players) - Removed the old deckhands tokens (they were blurry and unnecessary) - Added reminder text for the phases of a turn (I tend to focus on my next player actions and forget steps) - Added Snap Points for the dice location on every room tile, the fatigue tracker, and the strength tracker - Fixed the table image - Added a location to track explosion cards - Added some scripting for after the third explosion card is found (moves explosion cards to the discard pile, shuffles the discard, places it on top of the Revenge Cards) - Added some scripting to lock tiles in place after 10 seconds (so you don't accidentally pick up a tile when trying to pick up pieces on that tile) - MADE EVERYTHING BIGGER. I scaled up the Room Tiles and all tokens 20x from what the base mod was using. Yes, this means you can only place 6 tiles in any direction rather than 10 tiles like in the original mod but there are only 20 total room tiles so I don't know why you would need so much space. It's much easier to look at now. Known Issues: - I keep having this weird issue where placing a colored die on a room tile would slightly rotate the die (even though the snap points are set correctly). If I pick up the die and drop it back down, it straightens out. I feel like this is a defect in TTS but I have no idea how to fix it. This doesn't affect gameplay in any way, it's just irritating to have dice slightly askew. - When a room explodes, you need to flip over the tile. But I lock every tile in place so you don't accidentally pick it up. This means you'll need to unlock the tile first (right-click -> Toggles -> Lock, or hit 'L') in order to flip it. I don't think there's anything I can do about this since locking the tile in place is extremely useful.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/11531059881728023230/13289C69A4D5E027760D0DE69C56B644E1787AC3/",
+      "preview": "https://images.steamusercontent.com/ugc/11531059881728023230/13289C69A4D5E027760D0DE69C56B644E1787AC3/",
+      "keywords": [
+        "My Little Scythe",
+        "Origin Story"
+      ],
+      "created_at": "2026-12-13T23:46:16+00:00",
+      "found_at": "2026-12-15T11:30:03.868325+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3856098067",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856098067",
+      "title": "Mobilis in Mobili - Captain Nemo: A Journey Within",
+      "creator": "",
+      "description": "Official Tabletop Simulator table of Mobilis in Mobili - Captain Nemo: A Journey Within, by Gallinello Games (game design: Giovanni Colombi). SETUP buttons (solo, 2, 3, 4 players) shuffle the Memory cards, deal the Rivers of Memory and place the starting pieces. REDISTRIBUTE on each Nautilus chamber sows the Sailors clockwise; RIVER > slides a River and refills it from its stack. Warship tokens are two-sided: flip with F for the Wreck. Everything else is moved by hand, as on the real table.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/12066309498444552560/404E3D726D824E6F14A81032AE9BBDB6AB9FAC1A/",
+      "preview": "https://images.steamusercontent.com/ugc/12066309498444552560/404E3D726D824E6F14A81032AE9BBDB6AB9FAC1A/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities"
+      ],
+      "created_at": "2026-12-14T11:27:01+00:00",
+      "found_at": "2026-12-15T11:30:03.868325+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3856119073",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856119073",
+      "title": "Nauctis: The Sunken Realm - 4 Commander Decks - NAC [leak-based proxies]",
+      "creator": "",
+      "description": "[h1]Four Nauctis Commander precons[/h1] Unofficial, leak-based proxies for casual Commander in Tabletop Simulator. The set releases on [url=https://magic.wizards.com/en/products/nauctis-the-sunken-realm]February 5, 2027[/url]. Rules text, stats, and decklists may change. [h2]How to play[/h2] [list] [*]Each bag holds the face commander and a 99-card deck. The alternate commander is in the 99. [*]Right-click supported cards and choose [i]Criar ficha[/i] (Create token) to spawn tokens. [/list] [h2]Artwork[/h2] [list] [*][b]Deck-box art[/b] Shredmouth, Captain's Shark | Gallorte, Hard Bargainer | Captain Hanno Corolean [*][b]Published card art[/b] The Noble Serpent | Xeketh, Revenist Faithful [*][b]AI placeholder art[/b] The other preview cards and four custom tokens. The proxies use transcribed rules text for play before release. [*][b]Reprints and basics[/b] Existing card images. Spawn of Kalekao is the in-universe version of Jaws, Relentless Predator and uses AI placeholder art here. [/list] [h1]Decklists[/h1] One copy of each card unless a quantity is shown. [h2]Blood in the Water (Blue/Red)[/h2] [b]Face commander[/b] Shredmouth, Captain's Shark [b]Alternate commander[/b] Carcha, War-Blooded [b]Other new cards[/b] Apex Extortionist | Captain of the Onslaught | Chordatan Shallows | Chum Casters | Deepwater Prowler | Feastmount Arbiter | Harnessed Typhoon | Restrained Brute | Riptide Rider | Shark Pup | Ship in a Bottle | Thrashing Triad | Unflinching Shark | Wobbegong [b]Reprints[/b] Aetherspouts | Anger | Arcane Denial | Arcane Signet | Arterial Alchemy | Bitter Reunion | Blasphemous Act | Captain Howler, Sea Scourge | Cascade Bluffs | Change of Fortune | Chaos Warp | Chasm Skulker | Chrome Host Seedshark | Coastal Peak | Command Tower | Cursed Mirror | Deep Analysis | Exotic Orchard | Faithless Looting | Fellwar Stone | Fomori Vault | Forgotten Cave | Frostboil Snarl | Geier Reach Sanitarium | Hammerhead Shark | Ill-Timed Explosion | Impulsive Pilferer | Inti, Seneschal of the Sun | Ivora, Insatiable Heir | Izzet Signet | Kindred Charge | Lightning Greaves | Lonely Sandbar | Malcolm, Alluring Scoundrel | Marauding Mako | Molten Echoes | Mutavault | Omni-Changeling | Patchwork Banner | Path of Ancestry | Prismari Command | Pyretic Charge | Reforge the Soul | Scorched Geyser | Shapesharer | Shark Typhoon | Shivan Reef | Shoreline Looter | Sizzling Changeling | Sol Ring | Spawn of Kalekao | Sulfur Falls | Talisman of Creativity | Taurean Mauler | Temple of Epiphany | Think Twice | Thought Vessel | Titan of Littjara | Voracious Greatshark | Wonder [b]Basic lands[/b] 12 Island | 12 Mountain [h2]Seal the Deal (Red/White)[/h2] [b]Face commander[/b] Gallorte, Hard Bargainer [b]Alternate commander[/b] The Cephaloporium [b]Other new cards[/b] Acolyte of Cambra | Anthrozoan | Careful Crafter | Catamarine Covenant | Hulldown Artisan | Lure of Riches | Mobile Emporium | Pinneon Negotiators | Ral, Charting a Course | Ruptra, the Righteous Fury [b]Reprints[/b] Academy Manufactor | Agitator Ant | Alchemist's Talent | Angel of Indemnity | Angel of the Ruins | Anzrag's Rampage | Arcane Signet | Battlefield Forge | Big Score | Clifftop Retreat | Collector's Cage | Combustible Gearhulk | Command Tower | Crime Novelist | Cursed Mirror | Cut a Deal | Demolition Field | Excavation Technique | Exotic Orchard | Field of Ruin | Fiendish Duo | Furycalm Snarl | Generous Gift | Generous Plunderer | Ghirapur Aether Grid | Gisela, Blade of Goldnight | Glittering Massif | Guildmages' Forum | Hellkite Tyrant | Highcliff Felidar | Inspiring Statuary | Loran of the Third Path | Noble Heritage | Noble's Purse | Opal Palace | Orthion, Hero of Lavabrink | Orzhov Advokist | Pain Distributor | Perch Protection | Promise of Loyalty | Radiant Summit | Rain of Riches | Reckless Fireweaver | Rogue's Passage | Rugged Prairie | Sardian Avenger | Secret Rendezvous | Seize the Spoils | Shiny Impetus | Showdown of the Skalds | Smuggler's Share | Sol Ring | Spiteful Banditry | Starfall Invocation | Sunscorched Divide | Tarrian's Soulcleaver | Temple of Triumph | Tempt with Bunnies | Tempting Contract | The Reaver Cleaver | Thought Vessel | Trading Post | Turbulent Steppe | Zetalpa, Primal Dawn [b]Basic lands[/b] 12 Mountain | 12 Plains [h2]Merfolk Regiment (Green/White/Blue)[/h2] [b]Face commander[/b] Captain Hanno Corolean [b]Alternate commander[/b] Bala, Hammer of Halsia [b]Other new cards[/b] Commander's Rally | Diluvian Gyreblade | Maratheon Spectacle | Pelagic Standard | Reven's Strategist | Sea's Tithe | Seasoned Swordsmer | Synchronized Swim | Tideturner Lyrist | Turbulent Fields | Wildwater Druid [b]Reprints[/b] Arcane Signet | Austere Command | Benefactor's Draught | Canopy Vista | Chart a Course | Cleansing Nova | Cold-Eyed Selkie | Command Tower | Deepchannel Duelist | Deeproot Elite | Deeproot Historian | Deeproot Pilgrimage | Deeproot Waters | Eclipsed Merrow | Eclipsed Realms | Emperor Mihail II | Exotic Orchard | Farseek | Floodpits Drowner | Hakbal of the Surging Soul | Herald's Horn | Irrigated Farmland | Kumena, Tyrant of Orazca | Masked Vandal | Master of the Pearl Trident | Meanders Guide | Meeting of Minds | Merfolk Mistbinder | Merfolk Sovereign | Merrow Commerce | Merrow Reejerey | Mirror Entity | Mist Dancer | Nature's Lore | Omni-Changeling | Patchwork Banner | Path to Exile | Prairie Stream | Prime Speaker Zegana | Rain-Slicked Copse | Realmwalker | Scattered Groves | Seafloor Oracle | Secluded Courtyard | Singer of Swift Rivers | Sodden Verdure | Sol Ring | Stonybrook Banneret | Svyelun of Sea and Sky | Swords to Plowshares | Sygg, River Guide | Tatyova, Benthic Druid | Thieving Skydiver | Three Visits | Tishana's Tidebinder | Tishana, Voice of Thunder | True-Name Nemesis | Unclaimed Territory | Vanquisher's Banner | Vodalian Hexcatcher | Vodalian Wave-Knight | Wanderwine Hub [b]Basic lands[/b] 8 Forest | 9 Island | 8 Plains [h2]Terrors of the Abyss (Black/Green/Blue)[/h2] [b]Face commander[/b] The Noble Serpent [b]Alternate commander[/b] Xeketh, Revenist Faithful [b]Other new cards[/b] Beckoned Monstrosity | Call Forth the Deep | Deepdrinker | Disciple of Scales | Drown in Ink | Envelop in Darkness | Hulking Kelpshell | Kraken Sentinel | Lodea, the Storied Grave | Relic of Dominance | Rise from Below | Spiny Shipwrecker | Vengeful Monstrosity | Vivien, Stranders' Hope [b]Reprints[/b] Aftermath Analyst | Arcane Signet | Arixmethes, Slumbering Isle | Benthic Anomaly | Bitter Triumph | Bojuka Bog | Bramble Familiar // Fetch Quest | Brinelin, the Moon Kraken | Cemetery Tampering | Charnel Serenade | Choked Estuary | Command Tower | Darkwater Catacombs | Dig Through Time | Dredger's Insight | Drowned Catacomb | Ethereal Forager | Exotic Orchard | Far Wanderings | Farseek | Feed the Swarm | Festering Thicket | Fetid Pools | Flotsam // Jetsam | Glarb, Calamity's Augur | Gyruda, Doom of Depths | Hedron Crab | Hinterland Harbor | Hullbreaker Horror | Incarnation Technique | Inkwell Leviathan | Kiora, Sovereign of the Deep | Kiora, the Rising Tide | Koma, World-Eater | Marvo, Deep Operative | Masked Vandal | Painful Truths | Perpetual Timepiece | Persist | Port of Karfell | Quest for Ula's Temple | Rain-Slicked Copse | Restless Reef | Return of the Wildspeaker | Ripples of Undeath | Sakura-Tribe Elder | Serpent of Yawning Depths | Sodden Verdure | Sol Ring | Spawning Kraken | Springbloom Druid | Stitcher's Supplier | Stormtide Leviathan | Sunken Hollow | Tasigur, the Golden Fang | Temple of the False God | Treasure Cruise | Vernal Fen | Victimize | Whelming Wave | Wrexial, the Risen Deep [b]Basic lands[/b] 9 Forest | 7 Island | 7 Swamp [hr][/hr] [i]Independent fan project. No affiliation with or endorsement by Wizards of the Coast. Magic: The Gathering is a trademark of Wizards of the Coast LLC.[/i]",
+      "thumbnail": "https://images.steamusercontent.com/ugc/9306960710224107195/06FD2B1D8994B305AC801FE291FDAEFCE4CDCBAF/",
+      "preview": "https://images.steamusercontent.com/ugc/9306960710224107195/06FD2B1D8994B305AC801FE291FDAEFCE4CDCBAF/",
+      "keywords": [
+        "Braided Skies",
+        "Origin Story",
+        "Red Rising",
+        "Rolling Realms"
+      ],
+      "created_at": "2026-12-14T12:30:15+00:00",
+      "found_at": "2026-12-15T11:30:03.868325+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3856141351",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856141351",
+      "title": "[KR] 버건디의 성 스페셜 에디션",
+      "creator": "",
+      "description": "부르고뉴의 성(Castles of Burgundy)은 스테판 펠트(Stefan Feld)가 디자인한 전설적인 보드 게임입니다. 1~4인용 테이블탑 게임인 이 게임에서 플레이어는 작은 공국을 다스리는 귀족이 되어 강력한 성을 건설하고, 무역을 하고, 은광을 개발하고, 여행자의 지식을 활용해야 합니다. 부르고뉴의 성은 중세 프랑스 전성기 부르고뉴 지역을 배경으로 합니다. 각 플레이어는 작은 공국을 다스리는 귀족 역할을 맡게 됩니다. 게임을 진행하면서 플레이어는 정착지와 강력한 성을 건설하고, 강을 따라 무역을 하고, 은광을 개발하고, 여행자의 지식을 활용해야 합니다. 게임은 플레이어가 게임 보드에서 정착지 타일을 가져와 자신의 공국(플레이어 보드에 놓인 공국 보드)에 배치하는 방식으로 진행됩니다. ------------------------ 출처 : https://steamcommunity.com/sharedfiles/filedetails/?id=3281151120 제작자 : Edivor 번역 : 와푸룽 한글룰북 출처 : https://boardlife.co.kr/bbs_detail.php?tb=info_files&bbs_num=12660",
+      "thumbnail": "https://images.steamusercontent.com/ugc/10482438178077301370/B89AA94F10B7D7613C911F45640E545DBF45E9B0/",
+      "preview": "https://images.steamusercontent.com/ugc/10482438178077301370/B89AA94F10B7D7613C911F45640E545DBF45E9B0/",
+      "keywords": [
+        "Between Two Castles"
+      ],
+      "created_at": "2026-12-14T13:27:19+00:00",
+      "found_at": "2026-12-15T11:30:03.868325+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3856282005",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856282005",
+      "title": "Universal Terrain System — Natural Terrain Collection",
+      "creator": "",
+      "description": "[b]Build an encounter, an adventure, or an entire battlefield.[/b] This modular terrain collection gives GMs and wargamers a reusable landscape toolkit for Tabletop Simulator. Combine realistic textures, three-dimensional terrain and compatible tile connections to create your own locations. The master bag is organized by biome and terrain type: [list] [*][b]Grasslands:[/b] open ground, woodland, hills, roads, rivers, lakes and crossings. [*][b]Jungle:[/b] tropical vegetation, clearings, trails, waterways and clear or wooded hills. [*][b]Snow:[/b] snowy ground, snow-covered conifers, hills and winter waterways. [*][b]Desert:[/b] sand, stony desert, scrubland and dry earth, with cacti and desert trees. [*][b]Ocean:[/b] deep and shallow water, depth transitions, islands, reefs and exposed rocks. [*][b]Swamp:[/b] wet ground, reeds, cattails, flooded woodland, pools, islands, connected channels and natural crossings. [*][b]Mountains and alpine:[/b] foothills, slopes, cliffs, ridges, plateaus, passes, peaks, gorges, waterfalls, snowfields and glaciers. [/list] [b]Made for flexible adventure layouts[/b] Use compact [b]4×4[/b] and [b]4×8 tile locations[/b] to prepare several encounters on one table, letting the party move through an adventure without rebuilding the scenery between scenes. For larger battles or exploration, combine the tiles into a continuous [b]16×16 battlefield containing 256 tiles[/b]. Modular tiles use a [b]12-inch footprint[/b]. Independent features, including hills and islands, retain their own dimensions. Clear and vegetated variants are available where appropriate, and compatible waterways let you extend rivers into new environments. [b]Recommended table[/b] For the large battlefields and multiple-location adventure layouts shown in the screenshots, I recommend the [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3846855058]Gorgons Grimoire Universal Table Square with GM Staging[/url]. [b]Using the collection[/b] Spawn the master bag, choose a biome, and pull out the terrain you need. Rotate and combine pieces to build your layout. Where available, use object States or context menus to change vegetation. Buildings and urban scenery are to be organized as a separate collection.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/16276635306873749494/7B6F8D2CE13DED2146ABB9085912270863BAC56F/",
+      "preview": "https://images.steamusercontent.com/ugc/16276635306873749494/7B6F8D2CE13DED2146ABB9085912270863BAC56F/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities"
+      ],
+      "created_at": "2026-12-14T18:12:39+00:00",
+      "found_at": "2026-12-15T11:30:03.868325+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3856330818",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856330818",
+      "title": "Massive Darkness 2 - Upgraded",
+      "creator": "",
+      "description": "A complete, standalone [b]Massive Darkness 2[/b] table for 1-5 players (5 seats, one hero each) with every expansion, plus the [b]Massive Darkness 1 campaigns converted to MD2 rules[/b] (the official Upgrade Pack conversion), a hero picker, a campaign tracker, a rules guide with FAQ and table tools that do the bookkeeping for you. No other Workshop mods needed. English. Fan-made table for owners of the game. Massive Darkness 2 and its expansions are by CMON. [h2]How to start[/h2] [olist] [*]Sit at a seat: click a [b]SIT HERE[/b] emblem on the table. [*]Click [b]Choose hero[/b] (buttons on the right edge of the screen), pick a class and a hero, or a random one. [*]For a single quest, click [b]Load quest[/b] and pick it. For a campaign, click [b]Campaign[/b] first to set up the campaign table, then load the first quest with [b]Load quest[/b]. [*]After the quest: click [b]End Quest[/b] on the right rail, then click it again to confirm. [/olist] [b]First load:[/b] the table downloads many images and models and can take a few minutes. Wait until everything has loaded before pressing buttons. [b]Saving:[/b] TTS's normal Save & Load keeps everything: heroes, campaign tracker, Treasure bag, added expansions. [h2]Included[/h2] Hellscape and Heavenfall, plus 12 expansions you switch on in the Expansions window: Rainbow Crossing, Feyfolk, Darkbringer, Gates of Hell, War of Souls, Demon Dragon, Four Horsemen, Metal Angel (Bards & Tinkerers), The Paragon (Monks & Necromancers), Beelzebub (Druids), Zombicide Crossover and the MD1 Upgrade Pack. All hero classes are always in Choose hero. [h3]MD1 campaigns and enemies[/h3] [list] [*][b]Massive Darkness[/b] (quests 00-10, plus bonus quests 11 [b]Double Trouble[/b] and 12 [b]The Desolation of the Hellephant[/b]) and [b]Crystal & Lava[/b] (6 quests), laid out exactly as in the Upgrade Pack conversion book. Every quest bag also holds its page of the book. [*]The Zombicide Crossover quest [b]Necromantic Dragon[/b]. [*]All MD1 enemies (12 Mobs, 41 Roaming Monsters) and the Zombicide Crossover enemies come out as 3D miniatures from the Monster Spawn Tool on the table. Hellephant and Cyclopes Duo boss dashboards included. [/list] [h3]Buttons on the right edge of the screen[/h3] [list] [*][b]Choose hero:[/b] class, then hero; the hero's bag is laid out at your seat. [b]Return my hero[/b] in the same window puts everything back. [*][b]Load quest:[/b] 63 quests from every box. Only the chosen quest is laid out. Loot tokens follow the number of heroes (Auto / 1-2 / 3-4 / 5-6). [*][b]Campaign:[/b] Hellscape, Heavenfall, Rainbow Crossing, Demon Dragon, Four Horsemen and the 2 MD1 campaigns, each set up in one click. [b]Undo[/b] there takes the whole campaign setup back off the table. [*][b]Campaign tracker:[/b] mark won and lost quests; it follows the book's quest order and branches and keeps the Treasure bag at the right mix. [*][b]Expansions:[/b] Add shuffles an expansion's enemies and Mob Items into the right level decks; Remove takes them back out. Four Horsemen: choose which Horsemen roam; their Punishment decks and tokens are laid out for you. [*][b]Rules:[/b] a rules guide for new and returning players: the round, actions, combat, enemies, leveling, Darkness, bosses, the game's dice and symbols, rules people often miss, and an FAQ from CMON's official FAQ. Each section opens the core rulebook at the right page by your seat. [*][b]Hide buttons:[/b] hides these buttons for your seat only. [/list] [h3]Table tools on the right rail[/h3] [list] [*][b]Kill Pad:[/b] drop a killed miniature on it for XP: a minion gives +1 to the player who drops it, a Mob Leader +2 to every hero, a Roaming Monster +4 to every hero. Drop an Enemy card on it to defeat the whole enemy: its miniatures leave the table, its Treasure goes to your hand and the card is discarded. [b]Undo last kill[/b] puts it all back. [*][b]Forge:[/b] put 3 item cards on it and press FORGE: you draw 1 item one tier above the lowest of the three. [*][b]End Quest[/b] (click twice to confirm): the map goes back into its bag, enemies leave the table, cards are shuffled back into their decks and Treasure tokens return to the bag. Heroes keep their items, XP and Loot. [/list] [h3]Quality of life and fixes[/h3] [list] [*][b]Card levels:[/b] hover a ranked skill or Construct card and press 1, 2 or 3, or click the small badge in its corner. Tinkerer Constructs are 3 cards with levels I-III. [*][b]Druid Animal Forms:[/b] hover a Druid's miniature and press 1 (Druid), 2 (Bear), 3 (Eagle) or 4 (Raccoon); it turns back into the Druid when a quest is loaded or ended. [*][b]Start here:[/b] the first Notebook tab is a short how-to for this table. [*][b]Class reminders:[/b] taking a Necromancer, Bard, Tinkerer or Druid prints the class's setup rules in the chat. [*][b]Fixes over the base table:[/b] dead image links repaired, quest bags that could not load (duplicate IDs) fixed, the missing Hellscape tile 8 added. [/list] [h2]Known limitations[/h2] [list] [*]Hellephant, Spearmaiden Cyclops and Necromantic Dragon use tinted stand-in miniatures: their original 3D models are no longer online. The 4 MD1 Elementals use the Storm Elemental figure. [*]Summons and companions (Druid animals, Skeletons, Spirits, Constructs) are 2D standees. 3D miniatures for them are planned for an update. [/list] [h2]Credits[/h2] Game: Massive Darkness 2 and its expansions by CMON. Built on these Steam Workshop mods, thank you to their authors: [list] [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3740171322]Massive Darkness 2[/url]: the base table [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2280699575]Massive Darkness 1 Ultimate Set Up[/url]: MD1 enemies, tiles and models [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=1781847243]Zombicide Black Plague Fixed[/url]: Zombicide Crossover models [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3415447936]Massive Darkness 2 SUPER FULL[/url]: hero skill cards [*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3518698553]Massive Darkness 2 - COMPLETE WITH ZWD HEROES[/url]: photos of the Hellephant and Cyclopes boss dashboards [/list] Class icons by Lorc, Delapouite and Sbed, from [url=https://game-icons.net]game-icons.net[/url], CC BY 3.0. Boss dashboard text set in Alegreya, Alegreya SC and Libre Baskerville (SIL Open Font License). Found a bug? Leave a comment with the quest and what happened.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/11870286542847382486/B70837CF66BEBC6B37D0A4E86A47E84129D399AC/",
+      "preview": "https://images.steamusercontent.com/ugc/11870286542847382486/B70837CF66BEBC6B37D0A4E86A47E84129D399AC/",
+      "keywords": [
+        "My Little Scythe",
+        "Origin Story"
+      ],
+      "created_at": "2026-12-14T19:53:52+00:00",
+      "found_at": "2026-12-15T11:30:03.868325+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3856461002",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856461002",
+      "title": "Syllabonk",
+      "creator": "",
+      "description": "[h1]Syllabonk[/h1] Your voice chip is broken: it can only manage one beat per word. Get your team to guess the secret word anyway. Slip up and say a long word, and the other side hits BONK. For 3 to 6 players with voice chat (Discord or similar). Everything loads with the table. Bonkbot, the table's tin robot, keeps watch from the middle of the table. Every BONK, he smacks his own dome with his mallet. [h2]How it plays[/h2] [list] [*][b]The Talker[/b] sees a secret word, presses GO and has 60 seconds (45 or 90 if you like). [*][b]One-beat words only.[/b] \"Big. Grey. Lives in mud. Has a huge mouth.\" Not \"enormous\". [*][b]GOT IT[/b] scores a streak: +1, +2, then +3 for every one after. [b]PASS[/b] starts the streak over. [*][b]BONK![/b] A long word, a piece of the secret word, or acting it out costs a point and the streak. Bonked by mistake? Take it back within 5 seconds. [/list] [h2]Modes[/h2] [list] [*][b]Teams[/b] (4 to 6): ▲ Pointy against ● Round. The other team sees the word and has the BONK button. Five players? 3 against 2: the three take turns sitting out as Ref. [*][b]Everyone[/b] (3 or more): only the Talker sees the word, everyone guesses, anyone can BONK. Guesser and Talker both score. [/list] [h2]Words[/h2] [list] [*][b]Clean[/b]: 330 words and phrases for any table. [*][b]Uncensored[/b]: 279 rude, silly and raunchy ones. Adults only; off unless the host turns it on. [*][b]Your own[/b]: anyone can add words at the table; they stay with your saved table. [/list] [h2]Good to know[/h2] [list] [*]Sit at a colour to play; Grey watches and doesn't see the word. [*]The host sets up the lobby and presses START. [*]Seat check: two host buttons in the lobby show that the secret word really goes only to the right seats. [*]Want to try it alone first? The host can add practice players (bots) and use See as to play from any seat. [/list]",
+      "thumbnail": "https://images.steamusercontent.com/ugc/15573979246770354283/1BF18486105F3C8F8D477971620FD4ADFC075051/",
+      "preview": "https://images.steamusercontent.com/ugc/15573979246770354283/1BF18486105F3C8F8D477971620FD4ADFC075051/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities"
+      ],
+      "created_at": "2026-12-15T01:29:22+00:00",
+      "found_at": "2026-12-15T11:30:03.868325+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3856472176",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856472176",
+      "title": "Ashfall",
+      "creator": "",
+      "description": "Mount Kalu is erupting on Tamaru Island. Over 10 rounds, 2-4 players claim land, build Camps, upgrade them to Shelters and wall off the lava. When the 10th Eruption card is played, the most points wins. An original strategy board game made for a game design class.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/17996065074964065470/9F62E6DBA4D6C82C22A890EE891E4FEAB7076C73/",
+      "preview": "https://images.steamusercontent.com/ugc/17996065074964065470/9F62E6DBA4D6C82C22A890EE891E4FEAB7076C73/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-12-15T02:05:58+00:00",
+      "found_at": "2026-12-15T11:30:03.868325+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3856536104",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856536104",
+      "title": "20 Strong: Solar Sentinel [Scripted]",
+      "creator": "",
+      "description": "[h1]20 Strong: Solar Sentinel[/h1] This is a scripted-setup and QoL update for 20 Strong: Solar Sentinel in [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3130594157]an exsisting mod by Exp[/url]. [img]https://i.imgur.com/tE28cZ7.gif[/img] Please consider to [b]Like[/b] and [b]Favorite[/b] if you appreciate this work! [h2]Features[/h2] [list] [*]Scripted mission setup. [*]QoL buttons to quickly discard, exhaust dice,... [*]Organized snap points for orangized play. [/list] [h2]Need help making your TTS mod?[/h2] If you need help making your own TTS mod, you can contact me on [url=https://steamcommunity.com/profiles/76561198989221463/]my Steam profile[/url].",
+      "thumbnail": "https://images.steamusercontent.com/ugc/9287346489970954371/A7CE200880990031F2C133EF5AA90E7AF3B9DCC7/",
+      "preview": "https://images.steamusercontent.com/ugc/9287346489970954371/A7CE200880990031F2C133EF5AA90E7AF3B9DCC7/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-15T06:00:38+00:00",
+      "found_at": "2026-12-15T11:30:03.868325+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3856539003",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856539003",
+      "title": "Torch - Custom Character for the Space King Boardgame",
+      "creator": "",
+      "description": "Fun self sabatage type character. Not too much but a little, manageable enough that it's pretty hard to die to yourself. Still a WIP, he's not too strong without upgrades, and i believe theres a couple of ways to play him. But I want feedback, so please try him out. Wanted to focus on a system that also affected fun. Its pretty simple, further explanation will be with the set of objects.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/14226256456720492671/C5F42123707B9BF4088BC5C856CAF50E5FB9CEEF/",
+      "preview": "https://images.steamusercontent.com/ugc/14226256456720492671/C5F42123707B9BF4088BC5C856CAF50E5FB9CEEF/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-15T06:15:38+00:00",
+      "found_at": "2026-12-15T11:30:03.868325+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3856555849",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856555849",
+      "title": "ForceOrg TTS 2.0",
+      "creator": "",
+      "description": "[h1]⚠ IMPORTANT – ALLOW YELLOWSCRIBE ACCESS ⚠[/h1] [b]TTS 2.0 blocks scripts from using the internet until the host approves them.[/b] After clicking [b]Submit[/b] on Yellowscribe, the [b]HOST[/b] must: [list] [*]Open the [b]Permissions[/b] tab (next to [b]Game[/b], above the chat). [*]Under [b]Network access[/b], find [b]yellowscribe.link[/b]. [*]Click [b]Allow for This Mod[/b] (or [b]Allow Always[/b] so it never asks again). [/list] [u]If you click Deny or ignore it, your army will never load.[/u] [h2]Already clicked Deny?[/h2] [list] [*]Open [b]Settings > Network Access[/b]. [*]Click the [b]Denied[/b] filter and find [b]yellowscribe.link[/b]. [*]Change [b]Access[/b] from [b]Deny[/b] to [b]Allow[/b]. [*]If it isn't listed, click [b]Add Permission[/b] and add [b]yellowscribe.link[/b] with [b]Allow[/b]. [/list] Then click [b]Submit[/b] on Yellowscribe again. [hr][/hr] [h1]ForceOrg TTS 2.0.2 – fixed for the TTS 2.0 update[/h1] Fixed copy of the ForceOrg table so it works again after the Tabletop Simulator 2.0 update. [h2]How to use Yellowscribe[/h2] [list] [*]Click [b]Launch Yellowscribe[/b]. [*]Paste your 8-character code and click [b]Submit[/b]. [*][b]Host: allow yellowscribe.link in the Permissions tab.[/b] [*]Select models, pick up the miniatures that represent them, then click [b]CREATE ARMY[/b]. [/list] [h2]Known limitations[/h2] A feature in the Yellowscribe datasheet script that relied on setLuaScript is turned off. If something on a spawned unit's datasheet throws an error, please report it in the comments. [h2]Credits[/h2] All credit for the original table goes to [b]ForceOrg[/b] – [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3753014527]ForceOrg on the Steam Workshop[/url] Yellowscribe – [url=https://yellowscribe.link/]yellowscribe.link[/url] This is an unofficial fix only. If the original authors update their mod, use theirs.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/16230826465080482556/F4122BFA38976C640BE3DA21E6E4FBE978942FEA/",
+      "preview": "https://images.steamusercontent.com/ugc/16230826465080482556/F4122BFA38976C640BE3DA21E6E4FBE978942FEA/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-12-15T07:36:58+00:00",
+      "found_at": "2026-12-15T11:30:03.868325+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3856563864",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856563864",
+      "title": "快乐小恐龙｜完整汉化",
+      "creator": "",
+      "description": "本模组基于 https://steamcommunity.com/sharedfiles/filedetails/?id=3832290185 (Happy Little Dinosaurs: Full Edition) 汉化而成,如有侵权问题请留言或联系,我将配合删改 1.将游戏内所有的英文都汉化成中文了 (欢迎加好友玩桌游😜)",
+      "thumbnail": "https://images.steamusercontent.com/ugc/10314365618533495624/DDC895FFA08A1266736A419EAAF3986A1B4C2E5F/",
+      "preview": "https://images.steamusercontent.com/ugc/10314365618533495624/DDC895FFA08A1266736A419EAAF3986A1B4C2E5F/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-15T08:18:03+00:00",
+      "found_at": "2026-12-15T11:30:03.868325+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3856565166",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856565166",
+      "title": "LCT (TTS 2.0)",
+      "creator": "",
+      "description": "[h1]LCT TTS 2.0 – fixed for the TTS 2.0 update[/h1] Fixed copy of the LCT table so it works again after the Tabletop Simulator 2.0 update. [h2]What was fixed[/h2] [list] [*][b]Dice rolling[/b] – Roll All, Ordered Roll and the per-number Roll/Del buttons work again. Dice in the top rows (the 1s) were invisible to the mat and never re-rolled; dice sent to the roller were sometimes ejected as \"unexpected\". [*][b]Dice results[/b] – rolled dice no longer get wrong or duplicated values, and D3 and other non-D6 dice are recognised again. [*][b]Dice counter[/b] – the per-value counter on the mat updates again. [*][b]Mat buttons[/b] – the top bar buttons are no longer paper-thin and have proper spacing. [*][b]Show Weapon Stats[/b] – table text is centred. [*][b]Score sheet[/b] – player colours: red and blue cells, gold Primary, white Secondary, coloured totals. [*][b]Objects that stopped loading[/b] – score sheet, tokens, counters and mission cards updated to the current TTS load event. [*][b]Extract terrain[/b] (map makers) – now marks terrain with a tag instead of rewriting every object's script, which TTS 2.0 blocks. [/list] [h2]If something still breaks[/h2] If TTS asks you to approve scripts when loading the table or a mission, allow them. Please report anything else in the comments with a screenshot of the error in chat. [h2]Credits[/h2] All credit for the original table goes to [b]Lasombra[/b] and the LCT contributors – [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3710681747]LCT on the Steam Workshop[/url] This is an unofficial fix only. If the original authors update their mod, use theirs.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/16230564188076019383/645C5E528852BBA3C5843C86B956EE837E0E8B16/",
+      "preview": "https://images.steamusercontent.com/ugc/16230564188076019383/645C5E528852BBA3C5843C86B956EE837E0E8B16/",
+      "keywords": [
+        "Origin Story",
+        "Red Rising",
+        "Rolling Realms"
+      ],
+      "created_at": "2026-12-15T08:24:34+00:00",
+      "found_at": "2026-12-15T11:30:03.868325+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3856584953",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856584953",
+      "title": "hornet joker cards",
+      "creator": "",
+      "description": "hornet from hollow knight! woaw also, keep in mind back of the card is a little messed up, so if you pay close attention you can tell its a little different from the other cards i may make a custom back art later too art by: Mike616369 on bluesky",
+      "thumbnail": "https://images.steamusercontent.com/ugc/11008136873666009538/E6D111A926B7282C464CBD97A405C41257A72FA5/",
+      "preview": "https://images.steamusercontent.com/ugc/11008136873666009538/E6D111A926B7282C464CBD97A405C41257A72FA5/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-15T09:42:43+00:00",
+      "found_at": "2026-12-15T11:30:03.868325+00:00",
+      "is_new": true
+    },
+    {
       "id": "3855339206",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3855339206",
       "title": "STASH / Ничка — Official Edition",
@@ -126,7 +346,7 @@
       ],
       "created_at": "2026-12-13T03:32:15+00:00",
       "found_at": "2026-12-14T05:06:59.757075+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3855537346",
@@ -142,7 +362,7 @@
       ],
       "created_at": "2026-12-13T12:25:33+00:00",
       "found_at": "2026-12-14T05:06:59.757075+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3855603225",
@@ -158,7 +378,7 @@
       ],
       "created_at": "2026-12-13T14:29:00+00:00",
       "found_at": "2026-12-14T05:06:59.757075+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3855721987",
@@ -176,7 +396,7 @@
       ],
       "created_at": "2026-12-13T17:45:29+00:00",
       "found_at": "2026-12-14T05:06:59.757075+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3855755939",
@@ -195,7 +415,7 @@
       ],
       "created_at": "2026-12-13T18:42:20+00:00",
       "found_at": "2026-12-14T05:06:59.757075+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3855840033",
@@ -212,7 +432,7 @@
       ],
       "created_at": "2026-12-13T21:19:26+00:00",
       "found_at": "2026-12-14T05:06:59.757075+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3855983218",
@@ -229,7 +449,7 @@
       ],
       "created_at": "2026-12-14T03:49:39+00:00",
       "found_at": "2026-12-14T05:06:59.757075+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3854808080",
