@@ -1,6 +1,6 @@
 {
   "scan": {
-    "completed_at": "2026-12-15T11:30:08.784265+00:00",
+    "completed_at": "2026-12-16T06:59:18.490048+00:00",
     "initialized": true,
     "baseline_keywords": [
       "Apiary",
@@ -68,15 +68,15 @@
     },
     "historical_pages_checked": 1,
     "sort": "mostrecent",
-    "started_at": "2026-12-15T11:30:03.868325+00:00",
+    "started_at": "2026-12-16T06:59:11.478625+00:00",
     "window_days": 7,
-    "created_after": 1797052024,
-    "created_before": 1797334203,
+    "created_after": 1797161408,
+    "created_before": 1797404351,
     "keywords_scanned": 29,
     "results_per_page": 50,
     "baseline_at": "2026-10-16T23:00:04.157499+00:00",
-    "last_successful_scan": "2026-12-15T11:30:08.784265+00:00",
-    "new_items_added": 14,
+    "last_successful_scan": "2026-12-16T06:59:18.490048+00:00",
+    "new_items_added": 15,
     "older_unseen_items_rejected": 0,
     "unavailable_items_rejected": 0
   },
@@ -113,6 +113,242 @@
   ],
   "items": [
     {
+      "id": "3856470640",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856470640",
+      "title": "BrewNo",
+      "creator": "",
+      "description": "An original game based UNO. Gather ingredients, play, steal, and gift cards, and be the first to gather all ingredients and empty your hand to win!",
+      "thumbnail": "https://images.steamusercontent.com/ugc/17654115654535324837/5D930D203FFD80E324780334C5F46307AC3D1C31/",
+      "preview": "https://images.steamusercontent.com/ugc/17654115654535324837/5D930D203FFD80E324780334C5F46307AC3D1C31/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-12-15T02:00:15+00:00",
+      "found_at": "2026-12-16T06:59:11.478625+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3856693494",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856693494",
+      "title": "40k Horde Mode Spawn Brackets",
+      "creator": "",
+      "description": "Spawn tables for Warhammer 40,000 Horde Mode, 11th edition (v0.9). Pick a faction, press the bracket you rolled, and a random enemy unit appears on the table. Every model gets its own name, with its datasheet in the description. [h2]What's inside[/h2] ・30 spawn tables: 24 factions, with Space Marines split into Ultramarines, Core, and five chapters (Black Templars, Blood Angels, Dark Angels, Deathwatch, Space Wolves). ・A faction board. Click a faction to bring out its table; click 收回生成表 (put table back) to return it to the bag. Keep the bag \"Horde 生成表收納袋\" on the table with the board. ・Each table has one button per bracket: Roll [3-4], [5-6], [7-9], [10+], [13+]. A button picks a random unit from that bracket and spawns its models to the right of the board. ・Clear last spawn removes the models from the last roll. List all (chat) lists every unit in every bracket in chat. ・Each model type in a unit has its own name, stats and weapons, so a sergeant, a vox-caster and the troopers each get their own datasheet. ・\"+ Leader\" and \"+ Support\" entries add a random Leader or Support unit that can join the rolled unit. When you have to choose one yourself (such as \"+ Transported Unit\"), chat tells you what to place. ・Units with no 3D model get a base of the right size instead, and chat lists which ones. The table buttons are in English. Datasheets, model names and chat messages are in Traditional Chinese. [h2]How to use it[/h2] 1. Load this item. To add it to a Horde Mode table you're already using, right-click it and choose Additive Load. 2. Click a faction on the board. 3. Press the Roll button for the bracket your Horde Mode spawn roll gave you. 4. Move the models onto the battlefield. [h2]Sources and links[/h2] ・Horde Mode rules and cards: The Poorhammer Podcast. ・Spawn brackets: DigitalBeef's spreadsheets. Main sheet: https://docs.google.com/spreadsheets/d/1LXfBsLU7fAgLwlA4bTLZSH1JyBc4K_8yqoL77HHGuw4 Space Marines chapters: https://docs.google.com/spreadsheets/d/1bPqW9SitppGzvbRBO9wVvi4r61O0Py9dZce50XLua6Y ・Original English table: Warhammer 40k table (PVE): Horde Mode, by Pamelz https://steamcommunity.com/sharedfiles/filedetails/?id=3154620531 ・Chinese table: Warhammer 40k table (PVE): Horde Mode｜中文化 https://steamcommunity.com/sharedfiles/filedetails/?id=3851357383 ・Models: the ForceOrg Workshop mod (3137407072); a few units use the FOmodel index. ・Datasheet stats: 40k.aiinpocket.com, an 11th edition database in Traditional Chinese. [h2]Disclaimer[/h2] An unofficial, fan-made tool. Not affiliated with or endorsed by Games Workshop. Warhammer 40,000 and related names are trademarks of Games Workshop. The rules, spreadsheets and models belong to their creators; this item gathers them in one place and links to the originals. The datasheet stats come from a third-party database and may be out of date or wrong. When it matters, go by the official datasheets. This Workshop item will be taken down immediately upon receipt of any copyright complaint or takedown notice. [h2]AI use[/h2] AI built most of this tool with me. Claude Code (Anthropic) and Codex (OpenAI) wrote most of the Lua scripts and the build scripts that read the spreadsheets, match units to models and write the datasheets. Codex translated the model names the database leaves in English; about 95 of them have no official Chinese name, so their translations are our own. AI also helped write this description. I decided how the tool should work, tried it in TTS and reported problems for the AI to fix. AI makes mistakes, and with almost 1,500 units I can't check every datasheet by hand. If you find a wrong stat, model or name, leave a comment with the faction and unit name.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/18047251667701611360/A730A53117F9674D12406494E695EBFBAEFA2B21/",
+      "preview": "https://images.steamusercontent.com/ugc/18047251667701611360/A730A53117F9674D12406494E695EBFBAEFA2B21/",
+      "keywords": [
+        "Origin Story",
+        "Rolling Realms"
+      ],
+      "created_at": "2026-12-15T15:00:15+00:00",
+      "found_at": "2026-12-16T06:59:11.478625+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3856698236",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856698236",
+      "title": "Super Voxel Raiders",
+      "creator": "",
+      "description": "Two player dueling card game",
+      "thumbnail": "https://images.steamusercontent.com/ugc/9811343518091627038/89E1EC5A96703C1DCB64D15C6741901493FE7DC8/",
+      "preview": "https://images.steamusercontent.com/ugc/9811343518091627038/89E1EC5A96703C1DCB64D15C6741901493FE7DC8/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "Duel of Meloch"
+      ],
+      "created_at": "2026-12-15T15:10:57+00:00",
+      "found_at": "2026-12-16T06:59:11.478625+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3856700422",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856700422",
+      "title": "Mundane Importer (N26) Legacy Version",
+      "creator": "",
+      "description": "This is a Loadout Importer and sophisticated Fighter Interface for Necromunda gangers with 98% of the rules functionality patched in (no rules text, no images, get the official books!). This Legacy Version is compatible with the latest TTS version before the shift to 2.0. Journal content for the first 3 journals is included, but this version will not be updated further! If you want to include this project in your mod, provide appropriate credit. You can automatically update it by writing *\"!update\"* in the chat and then uploading your workshop mod again. Features to expect: - Easy import of information from MundaManager into descriptions and UI - Automatic dice rolls respecting weapon traits, skills and wargear - Action, status and conditions management - Special actions, wyrd powers, auras, checks, tests, modifiers supported - Full suite for weapon profiles and attacks, including modifiers, rerolls and traits interaction - Homebrew rules support - Appearance editor for the UI A list of the supported abilities, skills, wargear and traits can be found on this page (it also has a search function): https://antaresx101.github.io/TTS_tools/mundane-ui-reference/ If you want to support this project, then just upvote it here :)",
+      "thumbnail": "https://images.steamusercontent.com/ugc/17282278766130458394/3BE75ADB4EBB9CC058F253850D7EEECC0C332636/",
+      "preview": "https://images.steamusercontent.com/ugc/17282278766130458394/3BE75ADB4EBB9CC058F253850D7EEECC0C332636/",
+      "keywords": [
+        "Rolling Realms"
+      ],
+      "created_at": "2026-12-15T15:15:41+00:00",
+      "found_at": "2026-12-16T06:59:11.478625+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3856729700",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856729700",
+      "title": "One World Recycled (V2.0)",
+      "creator": "",
+      "description": "Important Notice – New Script Version The scripting system for One World Recycled has been completely reworked to support the new functionality. To ensure that all scripts load and run correctly, please remember to press the \"Play\" button at the bottom of the Scripting Editor after loading the mod. This step is required for the new script architecture to initialize properly. Credits & Original Art The original One World concept and art were created by TattleTale. This \"Recycled\" edition builds upon that foundation with an updated script and new features. Original One World Workshop page: https://steamcommunity.com/sharedfiles/filedetails/?id=871566286 Previous Works & Source Borbold's GitHub repository (source for the recycled scripts and assets): https://github.com/Borbold One World Recycled is a community-driven continuation; please report any script-related issues or feedback through the appropriate channels. Thank you for using One World Recycled. Enjoy your games!",
+      "thumbnail": "https://images.steamusercontent.com/ugc/11628024458964526585/18478FC6CC5726FD616DDA827D9367722EFF7E04/",
+      "preview": "https://images.steamusercontent.com/ugc/11628024458964526585/18478FC6CC5726FD616DDA827D9367722EFF7E04/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-12-15T16:18:17+00:00",
+      "found_at": "2026-12-16T06:59:11.478625+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3856735773",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856735773",
+      "title": "God's Replacement",
+      "creator": "",
+      "description": "The God of your realm has decided to retire. One of you will be chosen to be God’s replacement. However, not just anyone can be God, after all its not an easy job to ensure the world is plentiful and kept in perfect balance. God proposes a game to test the lot of you. Whoever is the first to get a plentiful and perfectly balance world OR remains the last one standing will be God’s Replacement. Welcome to God's Replacement! The card game where you and your friends battle it out to see who will achieve the powers of god. This game is all about maintaining balance while disrupting the balance of your opponents. You and your fellow players will take turns drawing from a shared deck of cards, playing creation and prayer cards until one player grasps victory. This game is designed to be played with a minimum of two players up to a maximum of eight, although feel free to play with more if you really want to. Each round can take around 15 to 45 minutes depending on the number of players. Please share any thoughts and feedback! This game was initially made for Global Game Jam 2022. After having a lot of fun playing this game, we decided to try and make this a full card game. You can find the original version with the link below, it has a zip file for all the rules and a printable version of the game. https://globalgamejam.org/2022/games/battle-creation-4 If you enjoyed the game, there is a print and play version up on itch.io if that is your thing or you would just like to support the project and our future creative endeavors. The hope is to soon run a kickstarter campaign to get an initial printing made and then go from there. https://signtoastgames.itch.io/gods-replacement",
+      "thumbnail": "https://images.steamusercontent.com/ugc/12445982828194548231/1BC395AC167C6C29FC80D7DAB2BE413508F6BFB7/",
+      "preview": "https://images.steamusercontent.com/ugc/12445982828194548231/1BC395AC167C6C29FC80D7DAB2BE413508F6BFB7/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "Origin Story",
+        "Rolling Realms"
+      ],
+      "created_at": "2026-12-15T16:31:35+00:00",
+      "found_at": "2026-12-16T06:59:11.478625+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3856760214",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856760214",
+      "title": "PUM Companion",
+      "creator": "",
+      "description": "Play tabletop RPGs solo with PUM Companion in Tabletop Simulator. Bring the characters, maps and sheets from your open story to the table. Requires the PUM Companion app running on the same computer. How to use: 1. In PUM Companion, open Settings > Integrations and turn on Tabletop Simulator. 2. Open your story. 3. In Tabletop Simulator, click the PUM Companion block and choose what to place. Pictures come from your own computer, so this is meant for solo play: other players at your table won't see them.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/17778453468505745632/7B76D9D3AE4B16F80315BF748CEEB2628021B36D/",
+      "preview": "https://images.steamusercontent.com/ugc/17778453468505745632/7B76D9D3AE4B16F80315BF748CEEB2628021B36D/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-12-15T17:21:04+00:00",
+      "found_at": "2026-12-16T06:59:11.478625+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3856780979",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856780979",
+      "title": "LCT - TTS 2.0 Community Test (Unofficial)",
+      "creator": "",
+      "description": "Unofficial community test of LCT for Tabletop Simulator 2.0. Includes a fix for dice omitted from rolls and adjusted dice-mat button sizes. Based on LCT by Las0mbra and contributors. Further compatibility testing is ongoing; please share feedback with the LCT community.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/10842452802824329280/E57A4EE9EC23CBA3A7769530C041C2B6478FBC50/",
+      "preview": "https://images.steamusercontent.com/ugc/10842452802824329280/E57A4EE9EC23CBA3A7769530C041C2B6478FBC50/",
+      "keywords": [
+        "Rolling Realms"
+      ],
+      "created_at": "2026-12-15T18:06:54+00:00",
+      "found_at": "2026-12-16T06:59:11.478625+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3856794801",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856794801",
+      "title": "World of Warcraft – Hearthstone Edition [PT-BR]",
+      "creator": "",
+      "description": "WORLD OF WARCRAFT – HEARTHSTONE EDITION [PT-BR] Tradução não oficial para Português do Brasil. Escolha sua facção, desenvolva seu personagem, complete missões, explore masmorras e enfrente os grandes chefes do universo de Warcraft. CONTEÚDO TRADUZIDO • Cartas de missões da Aliança e da Horda • Cartas de eventos e destino • Poderes e talentos das nove classes • Equipamentos, itens e consumíveis • Fichas de personagens • Masmorras e chefes • Monstros e habilidades • Guias de referência e combate • Elementos do tabuleiro INFORMAÇÕES Jogadores: 2 a 6 Duração estimada: 3 a 4 horas Idioma: Português Brasileiro Versão da tradução: 1.0 CRÉDITOS Tradução e adaptação PT-BR: PegaManga Autor do mod original: raultiberiu Mod original: https://steamcommunity.com/sharedfiles/filedetails/?id=3128028926 Projeto de tradução feito por fãs, sem fins lucrativos. Todos os direitos pertencem aos seus respectivos proprietários. Sugestões e correções são bem-vindas!",
+      "thumbnail": "https://images.steamusercontent.com/ugc/11598212768873306464/A845AAA80C0FFA1E5B7DD07DDBC3F858C6C5F51B/",
+      "preview": "https://images.steamusercontent.com/ugc/11598212768873306464/A845AAA80C0FFA1E5B7DD07DDBC3F858C6C5F51B/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-12-15T18:37:48+00:00",
+      "found_at": "2026-12-16T06:59:11.478625+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3856858323",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856858323",
+      "title": "Assassins Creed: Brotherhood of Venice",
+      "creator": "",
+      "description": "Authors Note: Requires TTS 2.0 as it uses functionality only available in that version of the game, Legacy build is untested and may not work. Assassin's Creed: Brotherhood of Venice is a co-operative miniature board game taking place in the heart of the Italian Renaissance through a story-driven campaign of 26 \"memories\" in Venice, in 1509. Choose your assassins according to their unique abilities, level up during the campaign, and unlock new skills for each of them. Fight or stay incognito thanks to the equipment found in chests or manufactured by Leonardo Da Vinci. Evade your pursuers by climbing on roofs and towers, then synchronize to reveal new game elements. Bribe your enemies, use secret hideouts to escape patrols, and flip mechanisms to change the level layout. After each memory, fall back to your headquarters to heal your wounds, grow your brotherhood's fame, and craft special equipment. The game features a save system that allows the number of players to vary between each campaign and the level of play adjusts according to the number of players. The retail edition of Assassin's Creed: Brotherhood of Venice features the same scenarios as the original Kickstarter release and therefore the same gameplay experience. What has changed is that all of the miniatures other than the five detailed assassin figurines have been replaced with standees, so the game includes 5 miniatures, 139 standees, 6 secret envelopes, 41 tiles, and more than 400 cards. Many surprises await in the sealed envelopes. Meet the many famous personalities you've encountered in the Assassin's Creed video games as well as four unique ones created especially for this game.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/13833243880682414772/E46FA6E1BA53139CF34F75F798350D7290898776/",
+      "preview": "https://images.steamusercontent.com/ugc/13833243880682414772/E46FA6E1BA53139CF34F75F798350D7290898776/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "Origin Story"
+      ],
+      "created_at": "2026-12-15T20:52:54+00:00",
+      "found_at": "2026-12-16T06:59:11.478625+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3856970211",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856970211",
+      "title": "[LEGACY] Necromunda Map Builder",
+      "creator": "",
+      "description": "This mod is no longer being updated. It exists for those using TTS Legacy 1.0 and have not migrated to TTS Overhaul 2.0. The TTS Overhaul 2.0 version of this mod is: https://steamcommunity.com/sharedfiles/filedetails/?id=3800447213 ================================================================ 99.99% of all the work here goes to Raikoh and friends as this is a slightly modified version of their Warhammer Map Builder: https://steamcommunity.com/sharedfiles/filedetails/?id=3372253478 If you make a map and want me to add it to my other mod for the community to use, let me know! This version: - adds 36x36 and 48x48 map sizes - adds 3 or 4 Necromunda mats (and 1 transparent mat for existing maps with a floor we want to see) - adds a new card back image / URL for Necromunda - adds the Hive Exploration kit (kudos Thammut!) to pull terrain from (https://steamcommunity.com/sharedfiles/filedetails/?id=3085439574) The work Raikoh and folks did is amazing, such that this card system basically replaces additive loading period. I simply modified it to fit me and my groups needs for Necromunda and am sharing with the community. As always feedback welcome! My Necromunda game mod: https://steamcommunity.com/sharedfiles/filedetails/?id=3726597948 My Necromunda Model mod: https://steamcommunity.com/sharedfiles/filedetails/?id=3567809591 ============================================================= Here is the OG mod Description: This is a map building and saving system that is intended to support all sizes of Warhammer 40k, Combat Patrol, Kill Team, and even Age of Sigmar. Gone are the days of Additive Loading, and of needing a separate mod for each individual map! The saver tool creates a card that stores the map on it. You can then store these cards on the game table of choice, stack these cards in a deck for randomized selection, and save them all as a single object for easy transportation between mods. This also allows you to only need a single mod to upload all of your maps! The way this works is it saves the same save data that the game uses for a saved game/object, directly into the card itself. Clicking \"Load Map\" does the exact same thing as additive loading. There are a lot of details that are good to know about this map builder and the saving tool/map cards, so please be sure to read all of the note on the table before diving in! If you find any terrain or mat images you would like added, let me know on Discord! https://discord.com/invite/tts40k If you get an error when you try to save your map, and you brought terrain in from an outside source, it's most likely because a piece of terrain has scripting on it! The Map Builder cannot save anything with scripting on it.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/13988688328570639290/4B40A3016A921FFE8D785E9120A6E92AB322F5D3/",
+      "preview": "https://images.steamusercontent.com/ugc/13988688328570639290/4B40A3016A921FFE8D785E9120A6E92AB322F5D3/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-16T01:55:19+00:00",
+      "found_at": "2026-12-16T06:59:11.478625+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3857013318",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857013318",
+      "title": "[LEGACY] Blood Bowl Table 2025",
+      "creator": "",
+      "description": "This mod is no longer being updated. It exists for those using TTS Legacy 1.0 and have not migrated to TTS Overhaul 2.0. The TTS Overhaul 2.0 version of this mod is: https://steamcommunity.com/sharedfiles/filedetails/?id=3732494982 ================================================================ This is Vergond's original masterpiece, I just added the 2025 ruleset, current as of the Q2 2026 FAQ. Original here: https://steamcommunity.com/sharedfiles/filedetails/?id=2336528367) Still use his existing models (team mods), and update them using the newly updated prep table - https://steamcommunity.com/sharedfiles/filedetails/?id=3732491843 Cheers!",
+      "thumbnail": "https://images.steamusercontent.com/ugc/16905400980204217986/8F8AF6AC2A83B49D84D522DC5AD00BA14117CEBD/",
+      "preview": "https://images.steamusercontent.com/ugc/16905400980204217986/8F8AF6AC2A83B49D84D522DC5AD00BA14117CEBD/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-12-16T04:15:01+00:00",
+      "found_at": "2026-12-16T06:59:11.478625+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3857020349",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857020349",
+      "title": "[LEGACY] Necromunda N26 Table",
+      "creator": "",
+      "description": "This mod is no longer being updated. It exists for those using TTS Legacy 1.0 and have not migrated to TTS Overhaul 2.0. The TTS Overhaul 2.0 version of this mod is: https://steamcommunity.com/sharedfiles/filedetails/?id=3726597948 ================================================================ Everything you need to play Necromunda in Tabletop Simulator — from campaign roster import and fighter cards to one-click maps, tactics cards, tokens, and gameplay tools. _________________________________________________________________ After Learning how to bind maps to cards, I decided it was time to break away from the NECORMUNDA XXI mod, as great as it still is. So, I welcome you to the NECROMUNDA *NEW* QUICK SETUP (as of May 2026)! Best intro on how to use stuff will be a YouTube video I made, granted a bit dated now, but core functionality is the same. It's on my todo list to record a new video using some of the tools from Antares as well. Original YouTube Tutorial using NECROMUNDA XXI - https://youtu.be/ZnUetcKeZtw?si=YEeK_AIXfT8ggnLU Antares mod - https://steamcommunity.com/sharedfiles/filedetails/?id=3740363149 Similar functionality as previous mod, but I converted all the existing maps I found with working links to cards for quick loading. This enabled me to remove all of the excess map building material in NECROMUNDA XXI to speed up processing time for those of us with potatoes and toasters (or that live in Australia - you know who you are!). You can find a dedicated mod of all said maps here: https://steamcommunity.com/sharedfiles/filedetails/?id=3721266460 To make gang creation and injection easier, I made a Necromunda Mini mod, I strongly recommend using this prior to getting a game going: https://steamcommunity.com/sharedfiles/filedetails/?id=3567809591 It goes without saying that none of this is possible without the many other mods I sifted through and pulled assets from (too many to list out and thank) so I want to be clear all I did was organize stuff others already did. Thank you original uploaders!",
+      "thumbnail": "https://images.steamusercontent.com/ugc/13163781395356372087/A88AC67BE2E4394745363BB069458190B89DAE47/",
+      "preview": "https://images.steamusercontent.com/ugc/13163781395356372087/A88AC67BE2E4394745363BB069458190B89DAE47/",
+      "keywords": [
+        "My Little Scythe",
+        "Origin Story"
+      ],
+      "created_at": "2026-12-16T04:41:13+00:00",
+      "found_at": "2026-12-16T06:59:11.478625+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3857024316",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857024316",
+      "title": "[LEGACY] Battletech Alpha Strike",
+      "creator": "",
+      "description": "This mod is no longer being updated. It exists for those using TTS Legacy 1.0 and have not migrated to TTS Overhaul 2.0. The TTS Overhaul 2.0 version of this mod is: https://steamcommunity.com/sharedfiles/filedetails/?id=2955681094 ================================================================ Goal here is to speed up the setup of Battletech Alpha Strike (AS). I recently (April 2026) swapped out tables to make the playing space massive for any map you may find. Personally I still love playing with Citiu5 custom maps, however Foehammer has put in a ton of work creating all official maps so I put them in a bag in the top corner. Shout out to Breaktime! I mostly organize things to make adoption easier, but don't really know how to code without AI support and trial and error. You want to see the master at work, check the automation and effort put in here by them! https://steamcommunity.com/sharedfiles/filedetails/?id=2975576746",
+      "thumbnail": "https://images.steamusercontent.com/ugc/16918009667351657752/B8A75E2D7811E7ADD02285F7F24FEB2EB6C4DAD4/",
+      "preview": "https://images.steamusercontent.com/ugc/16918009667351657752/B8A75E2D7811E7ADD02285F7F24FEB2EB6C4DAD4/",
+      "keywords": [
+        "Stamp Swap"
+      ],
+      "created_at": "2026-12-16T04:55:15+00:00",
+      "found_at": "2026-12-16T06:59:11.478625+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3857034201",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857034201",
+      "title": "Genshin Tarot - Final Fantasy retheme & rule changes",
+      "creator": "",
+      "description": "A Final Fantasy retheme of the MingYang Lu's \"Genshin Tarot\" boss battler card game. All credit to MingYang Lu. Please note that many rules and cards were changed from the original game, so it's more than just a simple retheme with new art. Furthermore, the bosses are not balanced at all, so use the difficulty modifiers to find a sweet spot that you like for them.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/15513777002074627549/6D6B6403F095455F281C72C88F77AD3265844E2E/",
+      "preview": "https://images.steamusercontent.com/ugc/15513777002074627549/6D6B6403F095455F281C72C88F77AD3265844E2E/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-12-16T05:32:16+00:00",
+      "found_at": "2026-12-16T06:59:11.478625+00:00",
+      "is_new": true
+    },
+    {
       "id": "3855906415",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3855906415",
       "title": "Dead Men Tell No Tales [Improved Layout]",
@@ -126,7 +362,7 @@
       ],
       "created_at": "2026-12-13T23:46:16+00:00",
       "found_at": "2026-12-15T11:30:03.868325+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3856098067",
@@ -142,7 +378,7 @@
       ],
       "created_at": "2026-12-14T11:27:01+00:00",
       "found_at": "2026-12-15T11:30:03.868325+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3856119073",
@@ -160,7 +396,7 @@
       ],
       "created_at": "2026-12-14T12:30:15+00:00",
       "found_at": "2026-12-15T11:30:03.868325+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3856141351",
@@ -175,7 +411,7 @@
       ],
       "created_at": "2026-12-14T13:27:19+00:00",
       "found_at": "2026-12-15T11:30:03.868325+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3856282005",
@@ -191,7 +427,7 @@
       ],
       "created_at": "2026-12-14T18:12:39+00:00",
       "found_at": "2026-12-15T11:30:03.868325+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3856330818",
@@ -207,7 +443,7 @@
       ],
       "created_at": "2026-12-14T19:53:52+00:00",
       "found_at": "2026-12-15T11:30:03.868325+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3856461002",
@@ -223,7 +459,7 @@
       ],
       "created_at": "2026-12-15T01:29:22+00:00",
       "found_at": "2026-12-15T11:30:03.868325+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3856472176",
@@ -238,7 +474,7 @@
       ],
       "created_at": "2026-12-15T02:05:58+00:00",
       "found_at": "2026-12-15T11:30:03.868325+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3856536104",
@@ -253,7 +489,7 @@
       ],
       "created_at": "2026-12-15T06:00:38+00:00",
       "found_at": "2026-12-15T11:30:03.868325+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3856539003",
@@ -268,7 +504,7 @@
       ],
       "created_at": "2026-12-15T06:15:38+00:00",
       "found_at": "2026-12-15T11:30:03.868325+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3856555849",
@@ -283,7 +519,7 @@
       ],
       "created_at": "2026-12-15T07:36:58+00:00",
       "found_at": "2026-12-15T11:30:03.868325+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3856563864",
@@ -298,7 +534,7 @@
       ],
       "created_at": "2026-12-15T08:18:03+00:00",
       "found_at": "2026-12-15T11:30:03.868325+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3856565166",
@@ -315,7 +551,7 @@
       ],
       "created_at": "2026-12-15T08:24:34+00:00",
       "found_at": "2026-12-15T11:30:03.868325+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3856584953",
@@ -330,7 +566,7 @@
       ],
       "created_at": "2026-12-15T09:42:43+00:00",
       "found_at": "2026-12-15T11:30:03.868325+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3855339206",
