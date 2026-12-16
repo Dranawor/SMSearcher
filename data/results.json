@@ -1,6 +1,6 @@
 {
   "scan": {
-    "completed_at": "2026-12-16T06:59:18.490048+00:00",
+    "completed_at": "2026-12-16T22:13:33.543696+00:00",
     "initialized": true,
     "baseline_keywords": [
       "Apiary",
@@ -68,15 +68,15 @@
     },
     "historical_pages_checked": 1,
     "sort": "mostrecent",
-    "started_at": "2026-12-16T06:59:11.478625+00:00",
+    "started_at": "2026-12-16T22:13:25.228534+00:00",
     "window_days": 7,
-    "created_after": 1797161408,
-    "created_before": 1797404351,
+    "created_after": 1797231558,
+    "created_before": 1797459205,
     "keywords_scanned": 29,
     "results_per_page": 50,
     "baseline_at": "2026-10-16T23:00:04.157499+00:00",
-    "last_successful_scan": "2026-12-16T06:59:18.490048+00:00",
-    "new_items_added": 15,
+    "last_successful_scan": "2026-12-16T22:13:33.543696+00:00",
+    "new_items_added": 4,
     "older_unseen_items_rejected": 0,
     "unavailable_items_rejected": 0
   },
@@ -113,6 +113,68 @@
   ],
   "items": [
     {
+      "id": "3857113712",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857113712",
+      "title": "Fractured Oath By Retro Monki",
+      "creator": "",
+      "description": "It is a rouge-lite deck-building Board Game. Traverse a map built as the game progresses. A set deck size built as the game progresses, with specialized cards based on playable characters. Win by beating the opponent in a duel in the endgame. (This is a demo of the game we have more characters and we are doing playtesting irl) Please follow us on instagram:@retromonkicreations Please join Our Discord for more news",
+      "thumbnail": "https://images.steamusercontent.com/ugc/13605798443630368615/99A3BBD711E0C577A00AE0C0A2E1453F219D1AB7/",
+      "preview": "https://images.steamusercontent.com/ugc/13605798443630368615/99A3BBD711E0C577A00AE0C0A2E1453F219D1AB7/",
+      "keywords": [
+        "Duel of Meloch"
+      ],
+      "created_at": "2026-12-16T10:29:36+00:00",
+      "found_at": "2026-12-16T22:13:25.228534+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3857278260",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857278260",
+      "title": "2008 Spider-Man Heroes & Villains",
+      "creator": "",
+      "description": "Since the other upload of this card game (afaik there was no game, just collecting, but to the point) used slop on the cards for no reason whatsoever, I've decided that I'm going to get some scans from the web and upload it myself. I barely remember these cards, but I do remember having them in my childhood, which is why I have even taken up the interest of them here in the first place. Got the cards' scans from https://spiderfan.org/title/cards/2008_heroes_villains.html Uploaded from the last working depot of ttsim, that I got via: download_depot 286160 286161 7369335255803394753 in the Steam console",
+      "thumbnail": "https://images.steamusercontent.com/ugc/17461951385624071235/54DFB14599B4413A0579549EBD78E85731BD4460/",
+      "preview": "https://images.steamusercontent.com/ugc/17461951385624071235/54DFB14599B4413A0579549EBD78E85731BD4460/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-16T16:50:11+00:00",
+      "found_at": "2026-12-16T22:13:25.228534+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3857379814",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857379814",
+      "title": "Hubworld: Aidalon — Prime Collective",
+      "creator": "",
+      "description": "Hubworld: Aidalon — Prime Collective (complete set, unscripted) The full Prime Collective set box for 2–4 players: all 300 cards. CONTENTS • 4 affiliation deckboxes (The Collective, Old Aidalon, Omniworks, The Remnants), each with: – the official 37-card starter deck (Seeker kept separate) – the affiliation's second Seeker – the rest of the affiliation's cards, for deckbuilding and draft – a reminder card • A 4-seat playmat with snap points on every grid slot, pile, Seeker slot and score area • Infinite supply of action tokens (flip between ready and spent), shards (1/3) and heat (1/3) • First-player tokens and player markers • The official Rulebook and Quickstart as in-game PDFs QUICK SETUP Put your Seeker face-up in its slot, shuffle the 36-card deck into your Network, and draw 5 cards into your Council (hand). You may mulligan once. Take 3 action tokens and 5 shards. One player takes a first-player token. Living rules, glossary and FAQ: https://rules.hubworldaidalon.com CREDITS Hubworld: Aidalon is © 2026 Earthborne Games (earthbornegames.com). This is an unofficial fan port and is not affiliated with Earthborne Games. Please support the publisher by buying the game. Card data and images: aidalon-db.com. Starter decklists: aidalononline.com. Playmat, card back and token art: adapted from cqrbon's Hubworld: Aidalon mod. If you are the rights holder and want this removed, comment here and it will be taken down.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/15263425453066381286/3AF90CC1C77FCACA39608977C0A52205A5A490A2/",
+      "preview": "https://images.steamusercontent.com/ugc/15263425453066381286/3AF90CC1C77FCACA39608977C0A52205A5A490A2/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities"
+      ],
+      "created_at": "2026-12-16T20:20:13+00:00",
+      "found_at": "2026-12-16T22:13:25.228534+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3857418657",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857418657",
+      "title": "DarcyBits' Dominion CCG Duel",
+      "creator": "",
+      "description": "The result of a 2 day long game jam to create a CCG based on Dominion. I participated in this challenge alongside my girlfriend, who made her own game with the same restrictions. You can see my game, and hers on youtube, here: https://youtu.be/8Aze97Cag0c",
+      "thumbnail": "https://images.steamusercontent.com/ugc/15475448835882680005/98B8AD7C80C2CBC53AB45C7AE1B548F47C941920/",
+      "preview": "https://images.steamusercontent.com/ugc/15475448835882680005/98B8AD7C80C2CBC53AB45C7AE1B548F47C941920/",
+      "keywords": [
+        "Duel of Meloch",
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-16T21:53:37+00:00",
+      "found_at": "2026-12-16T22:13:25.228534+00:00",
+      "is_new": true
+    },
+    {
       "id": "3856470640",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3856470640",
       "title": "BrewNo",
@@ -125,7 +187,7 @@
       ],
       "created_at": "2026-12-15T02:00:15+00:00",
       "found_at": "2026-12-16T06:59:11.478625+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3856693494",
@@ -141,7 +203,7 @@
       ],
       "created_at": "2026-12-15T15:00:15+00:00",
       "found_at": "2026-12-16T06:59:11.478625+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3856698236",
@@ -158,7 +220,7 @@
       ],
       "created_at": "2026-12-15T15:10:57+00:00",
       "found_at": "2026-12-16T06:59:11.478625+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3856700422",
@@ -173,7 +235,7 @@
       ],
       "created_at": "2026-12-15T15:15:41+00:00",
       "found_at": "2026-12-16T06:59:11.478625+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3856729700",
@@ -188,7 +250,7 @@
       ],
       "created_at": "2026-12-15T16:18:17+00:00",
       "found_at": "2026-12-16T06:59:11.478625+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3856735773",
@@ -206,7 +268,7 @@
       ],
       "created_at": "2026-12-15T16:31:35+00:00",
       "found_at": "2026-12-16T06:59:11.478625+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3856760214",
@@ -221,7 +283,7 @@
       ],
       "created_at": "2026-12-15T17:21:04+00:00",
       "found_at": "2026-12-16T06:59:11.478625+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3856780979",
@@ -236,7 +298,7 @@
       ],
       "created_at": "2026-12-15T18:06:54+00:00",
       "found_at": "2026-12-16T06:59:11.478625+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3856794801",
@@ -251,7 +313,7 @@
       ],
       "created_at": "2026-12-15T18:37:48+00:00",
       "found_at": "2026-12-16T06:59:11.478625+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3856858323",
@@ -268,7 +330,7 @@
       ],
       "created_at": "2026-12-15T20:52:54+00:00",
       "found_at": "2026-12-16T06:59:11.478625+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3856970211",
@@ -285,7 +347,7 @@
       ],
       "created_at": "2026-12-16T01:55:19+00:00",
       "found_at": "2026-12-16T06:59:11.478625+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3857013318",
@@ -300,7 +362,7 @@
       ],
       "created_at": "2026-12-16T04:15:01+00:00",
       "found_at": "2026-12-16T06:59:11.478625+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3857020349",
@@ -316,7 +378,7 @@
       ],
       "created_at": "2026-12-16T04:41:13+00:00",
       "found_at": "2026-12-16T06:59:11.478625+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3857024316",
@@ -331,7 +393,7 @@
       ],
       "created_at": "2026-12-16T04:55:15+00:00",
       "found_at": "2026-12-16T06:59:11.478625+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3857034201",
@@ -346,7 +408,7 @@
       ],
       "created_at": "2026-12-16T05:32:16+00:00",
       "found_at": "2026-12-16T06:59:11.478625+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3855906415",
