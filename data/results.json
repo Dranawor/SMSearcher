@@ -1,6 +1,6 @@
 {
   "scan": {
-    "completed_at": "2026-12-16T22:13:33.543696+00:00",
+    "completed_at": "2026-12-17T19:03:22.240850+00:00",
     "initialized": true,
     "baseline_keywords": [
       "Apiary",
@@ -68,15 +68,15 @@
     },
     "historical_pages_checked": 1,
     "sort": "mostrecent",
-    "started_at": "2026-12-16T22:13:25.228534+00:00",
+    "started_at": "2026-12-17T19:03:16.384465+00:00",
     "window_days": 7,
-    "created_after": 1797231558,
-    "created_before": 1797459205,
+    "created_after": 1797286413,
+    "created_before": 1797534196,
     "keywords_scanned": 29,
     "results_per_page": 50,
     "baseline_at": "2026-10-16T23:00:04.157499+00:00",
-    "last_successful_scan": "2026-12-16T22:13:33.543696+00:00",
-    "new_items_added": 4,
+    "last_successful_scan": "2026-12-17T19:03:22.240850+00:00",
+    "new_items_added": 5,
     "older_unseen_items_rejected": 0,
     "unavailable_items_rejected": 0
   },
@@ -113,6 +113,85 @@
   ],
   "items": [
     {
+      "id": "3857476024",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857476024",
+      "title": "Shadows of Brimstone COTA Revised 2.0 Compatible",
+      "creator": "",
+      "description": "Currently only City of the Ancients. This is my personal mod and thanks ot all who contributed previously to this game. Feel free to take the new stuff for your own mods or add your own stuff here to your saved game. Feel free to add scripting and make a new mod, I personally do not do scripted setups. Swamps of Death Revised to come soon. Note: I only added and updated things that were changed, the rest that did not change in revised I left them as is. V1.01 Added New FAQ and Token Notes PDF V1.02 Widen the table slightly to have more room per player. Locked dice roll mats. V1.03 Added Travel Hazard Chart",
+      "thumbnail": "https://images.steamusercontent.com/ugc/17885146805097966054/574C2B51B4E3AB9BA8F36369403198F8EF881BE0/",
+      "preview": "https://images.steamusercontent.com/ugc/17885146805097966054/574C2B51B4E3AB9BA8F36369403198F8EF881BE0/",
+      "keywords": [
+        "Between Two Cities",
+        "My Little Scythe",
+        "Rolling Realms"
+      ],
+      "created_at": "2026-12-17T00:33:38+00:00",
+      "found_at": "2026-12-17T19:03:16.384465+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3857566075",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857566075",
+      "title": "Mundus Subterraneus",
+      "creator": "",
+      "description": "An original in thought for a long time, come to life finally. Delve the dungeons as a party, gain honor, hone your job, but get greedy for more and spoil the adventure for all. Mundus Subterraneus is a RPG-style gameboard that takes dungeon delving and your favorite animes to a new level. Play with up to 3 friends or by yourself with computer ran players. From building your own skills, custom builds, class questing, primary jobs, and more. Enjoy the delve and remember, don't get greedy for honor.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/12839749007893115354/6FDB4570ACBCE463942338883BCD6A5B4BC79883/",
+      "preview": "https://images.steamusercontent.com/ugc/12839749007893115354/6FDB4570ACBCE463942338883BCD6A5B4BC79883/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-12-17T06:01:06+00:00",
+      "found_at": "2026-12-17T19:03:16.384465+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3857618384",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857618384",
+      "title": "MTG Commander",
+      "creator": "",
+      "description": "A 4-player Commander table for Magic: The Gathering. It started as MTG 4 Player Cozy & Lean, the fork phatMike and I made of π's scripted table. I improved the performance of its scripts for lower latency and hopefully Quinn more consistently loading the table, and I added some other nonsense. Other nonsense: - My deck importer (the pink thing). - Your commander is set in your library for you. - Reveal X Cards, Cascade, and Reveal Until a card type, added Basic Land as a reveal until card type. - Graveyard context menu item to put every land in it onto the battlefield, tapped or untapped - Cards in your hand have a context menu option to turn a double-faced card to its other face, or to put it face down first (Morph / Disguise) - A mulligan counter that will publicly shame you past 3 mulligans - Not one, not two, but THREE shuffle algorithms. Fisher-Yates is the textbook random shuffle that shuffles randomly, a reimplementation of MTG Arena's shuffle which results in your starting hand more frequently having the land-to-nonland ratio of your deck, or the Tabletop Simulator default shuffle which is an enigma. - Type utilities in chat for some other doodads I added like picking a random player or opponent, revealing your hand to everyone, and keeping everyone's top card revealed (lantern of insight, I am looking at you). The last feature is not extensively tested. Credits This table is built on a lot of other people's work. • Oops I baked a pie (π) for MTG 4 player table - scripted, the table this all comes from, and πMenu, πCounter and πKeywords. • phatMike, for MTG 4 Player Cozy & Lean (scripted fork), which we made together. • Tipsy Hobbit for the Card Encoder and its modules. • TyrantNomad for Easy Modules. • Amuzet for Card Importer, Life Tracker and Deck Lister, and Vokerr for their changes to the importer. • rikrassen for the Deck, Draft and Cube Importer. • DXHHH101 for Morphin' Time, and zachstover for the sticker module. • Quickle for Auto Player Promoter, stella and Lilith for moon-mtg-equip, and Idan for the notecards and counters. • Anile8er, ulia, Izzet and schoob, whose tables and room π credits. • Andrew Gioia for the Mana font (SIL Open Font License), which the counter and mana icons come from. • rxi for json.lua (MIT). • Scryfall for card data and images. Not affiliated with this table. The full list is in the in-game Notebook under Credits. Magic: The Gathering is a trademark of Wizards of the Coast LLC. This is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC. Haha.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/15991714976578282096/205D66151D29105C1B6F837C48DFBD837FD77356/",
+      "preview": "https://images.steamusercontent.com/ugc/15991714976578282096/205D66151D29105C1B6F837C48DFBD837FD77356/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-17T09:37:00+00:00",
+      "found_at": "2026-12-17T19:03:16.384465+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3857803164",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857803164",
+      "title": "FÁBRICAS FANTÁSTICAS (ESP) + Expansiones",
+      "creator": "",
+      "description": "Compite contra otros jugadores para construir la red de fábricas más eficiente en el menor número de rondas. ¡Gestiona con cuidado tus edificios, entrena a tus trabajadores y fabrica tantos productos como sea posible! Con más de 30 edificios únicos, ¡descubrirás nuevas combinaciones de fábricas fantásticas cada vez que juegues! CONSTRUYE Construye fábricas y monumentos para expandir tus capacidades y aumentar tu prestigio. ENTRENA Usa las instalaciones de entrenamiento para manipular tus tiradas de dados de diversas formas. FÁBRICA Asigna tus dados como trabajadores a tus fábricas para generar productos y recursos. RECLUTA Paga a contratistas para conseguir efectos especiales como lanzar dados adicionales o robar cartas.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/12381332194910973675/20A5A0A48E937EB9A709F8E8DEFE7F4641A6DEBD/",
+      "preview": "https://images.steamusercontent.com/ugc/12381332194910973675/20A5A0A48E937EB9A709F8E8DEFE7F4641A6DEBD/",
+      "keywords": [
+        "Red Rising"
+      ],
+      "created_at": "2026-12-17T17:45:47+00:00",
+      "found_at": "2026-12-17T19:03:16.384465+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3857827780",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857827780",
+      "title": "Marvel Champions - Vax's Table",
+      "creator": "",
+      "description": "Marvel Champions - Vax's Table An updated version of Marvel Champions: Hitch's Table, working with the latest Tabletop Simulator update and current through the Elektra and Iron Fist hero packs (November 2026). This is a fan mod for Marvel Champions: The Card Game by Fantasy Flight Games. Please support the official release! What's new compared to Hitch's Table • Seating works again. Since the Tabletop Simulator update, spectators can't click objects on the table, so the coloured seat blocks stopped working for new players. A \"Choose your seat\" bar now appears at the top of the screen for spectators. It greys out taken seats and hides once you're seated. The original seat blocks still work for switching colours. • Shadowland Scenario Pack: Krahllak, Shadow Labyrinth and Shadows in the Night, set up like every other villain. Black Flower, Deadly Contraptions and Ninja Swarm are also available as modular sets. • Elektra and Iron Fist hero packs, including Elektra's Ninja deck, with their own HP counters. • Card browser and deck importer updated with Elektra and Iron Fist's player cards. • Rulebooks bag now includes the Shadowland insert and the Age of Apocalypse rulebook and campaign log. • Heroes, Villains and Modulars bags sorted in release order, oldest first. • Clean scripts. The Shadowland content was rebuilt from scratch, without a known TTS script worm that was circulating in some uploads. How to play Everything else works the same as Hitch's Table: • Have all players pick a colour before setting up, so villain HP and threat are set for the right number of players. • Pick your hero from the selector on the back of your playmat, or import a deck from MarvelCDB with Cerebro. • Use the Scenario Handler to set up a villain, and the Place button on any modular bag to add it to the encounter deck. • The card browser toggle next to each playmat lays out player cards by aspect and type for deckbuilding. Credits • Hitch, for Hitch's Table, which this is built on. Nearly all of this table is their work. • Champion Mel, for the card images in the Shadowland Scenario Pack mod. • Hall of Heroes, for release info and the Shadowland rules insert. • MarvelCDB, for card data. Marvel Champions: The Card Game is © Fantasy Flight Games. Marvel characters and art are © Marvel. This mod is not affiliated with or endorsed by either.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/11958603807836909420/AE8CCC1235D837E402BAAAB72B14DFC491E9B56D/",
+      "preview": "https://images.steamusercontent.com/ugc/11958603807836909420/AE8CCC1235D837E402BAAAB72B14DFC491E9B56D/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-12-17T18:36:42+00:00",
+      "found_at": "2026-12-17T19:03:16.384465+00:00",
+      "is_new": true
+    },
+    {
       "id": "3857113712",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857113712",
       "title": "Fractured Oath By Retro Monki",
@@ -125,7 +204,7 @@
       ],
       "created_at": "2026-12-16T10:29:36+00:00",
       "found_at": "2026-12-16T22:13:25.228534+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3857278260",
@@ -140,7 +219,7 @@
       ],
       "created_at": "2026-12-16T16:50:11+00:00",
       "found_at": "2026-12-16T22:13:25.228534+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3857379814",
@@ -156,7 +235,7 @@
       ],
       "created_at": "2026-12-16T20:20:13+00:00",
       "found_at": "2026-12-16T22:13:25.228534+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3857418657",
@@ -172,7 +251,7 @@
       ],
       "created_at": "2026-12-16T21:53:37+00:00",
       "found_at": "2026-12-16T22:13:25.228534+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3856470640",
