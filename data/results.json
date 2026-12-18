@@ -1,6 +1,6 @@
 {
   "scan": {
-    "completed_at": "2026-12-17T19:03:22.240850+00:00",
+    "completed_at": "2026-12-18T18:58:16.057554+00:00",
     "initialized": true,
     "baseline_keywords": [
       "Apiary",
@@ -68,15 +68,15 @@
     },
     "historical_pages_checked": 1,
     "sort": "mostrecent",
-    "started_at": "2026-12-17T19:03:16.384465+00:00",
+    "started_at": "2026-12-18T18:58:08.758691+00:00",
     "window_days": 7,
-    "created_after": 1797286413,
-    "created_before": 1797534196,
+    "created_after": 1797361402,
+    "created_before": 1797620288,
     "keywords_scanned": 29,
     "results_per_page": 50,
     "baseline_at": "2026-10-16T23:00:04.157499+00:00",
-    "last_successful_scan": "2026-12-17T19:03:22.240850+00:00",
-    "new_items_added": 5,
+    "last_successful_scan": "2026-12-18T18:58:16.057554+00:00",
+    "new_items_added": 9,
     "older_unseen_items_rejected": 0,
     "unavailable_items_rejected": 0
   },
@@ -113,6 +113,148 @@
   ],
   "items": [
     {
+      "id": "3857106104",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857106104",
+      "title": "Turf Tumble: Kingpin City",
+      "creator": "",
+      "description": "Vier Schurken, ein Detektiv, und eine Stadt im Chaos. In diesem asymmetrischen Strategiespiel für drei bis zu fünf Spieler kämpft ihr um die Herrschaft in Kingpin City. Erobert Reviere, durchkreuzt die Pläne eurer Rivalen und sichert euch bis zum Morgengrauen die Kontrolle über möglichst viele Reviere. Ob Verbrechen oder Gesetz – am Ende kann nur einer die Stadt beherrschen!",
+      "thumbnail": "https://images.steamusercontent.com/ugc/12901844675761337214/4B044B429E6DA12E8FA5C52A8A83615568E2FC7E/",
+      "preview": "https://images.steamusercontent.com/ugc/12901844675761337214/4B044B429E6DA12E8FA5C52A8A83615568E2FC7E/",
+      "keywords": [
+        "Between Two Cities"
+      ],
+      "created_at": "2026-12-16T10:03:50+00:00",
+      "found_at": "2026-12-18T18:58:08.758691+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3857174602",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857174602",
+      "title": "Beer Run",
+      "creator": "",
+      "description": "Bier ist dieses Spiel, an welchem du als Kind im Supermarkt vorbeiläufst und unbedingt haben willst. Es sorgt für (Maß)enhaft Spaß und das perfekte Spiel für einen tollen Familienabend, solang eure Eltern crazy genug sind. Das Spiel hat sogar Story (unfassbar oder?), denn euer bester Freund Sam hat sich entschieden, auf einem Berg zu chillen, doch leider hat er sein Bier vergessen und hat seine Freundesgruppe, die gerade am Partymachen war, gefragt, ob die ihm ein Bier bringen könnten. 10er an den, der es als Erstes schafft. Es ist ein an sich simples dice-rolling Game, mit unfassbar vielen und guten Ereignissen. Denn es gibt über 100 spezielle Karten, die euch die Socken vom Kopf schießt. Es gibt 80 Ereigniskarten, über 20 Handkarten, aufregende Chaosfelder, 8 besondere Maps, mehr als 40 besondere Items und Bier. Jede Menge Bier. Fülle dein Inventar mit den Items und erreiche Sam vor deinen Freunden, vielleicht bekommst du ja ein Bier ausgegeben!",
+      "thumbnail": "https://images.steamusercontent.com/ugc/15434921544349907124/22C2AB5C68365DA3297BE53A86B83AE26B6E9342/",
+      "preview": "https://images.steamusercontent.com/ugc/15434921544349907124/22C2AB5C68365DA3297BE53A86B83AE26B6E9342/",
+      "keywords": [
+        "Origin Story",
+        "Rolling Realms"
+      ],
+      "created_at": "2026-12-16T13:13:07+00:00",
+      "found_at": "2026-12-18T18:58:08.758691+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3857800249",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857800249",
+      "title": "Napoleon’s Last Battle — Waterloo | Demo",
+      "creator": "",
+      "description": "Napoleon’s Last Battle — Waterloo | Demo Это демоверсия моего авторского настольного варгейма о сражении при Ватерлоо 18 июня 1815 года. При разработке я вдохновлялся серией La Bataille, игрой Winter’s Victory и Battles of Napoleon Vol. I — Eylau 1807 от Sound of Drums Games. В демо уже есть карта с начальной расстановкой, планшеты трёх армий, фишки подразделений и командиров, маркеры и игровые таблицы. Один гекс соответствует 100 метрам, один раунд — 20 минутам игрового времени. Материалы на русском языке. Модуль также можно адаптировать под правила Marie-Louise для La Bataille. Карта и стартовая расстановка могут послужить основой, а характеристики фишек и игровые таблицы потребуется привести в соответствие с этой системой. Если проект вас заинтересовал, напишите в комментариях. Если будет интерес, я выложу полные авторские правила с примерами боя, добавлю сценарии и продолжу обновлять мод. Буду рад отзывам после пробной партии и предложениям по адаптации под Marie-Louise. This is a demo of my original tabletop wargame about the Battle of Waterloo, fought on 18 June 1815. The game was inspired by the La Bataille series, Winter’s Victory, and Battles of Napoleon Vol. I — Eylau 1807 by Sound of Drums Games. The demo includes a map with the starting positions already set up, displays for all three armies, unit and commander counters, markers, and reference tables. Each hex represents 100 meters, and each round represents 20 minutes of battle time. The game materials are in Russian. The module can also be adapted for the Marie-Louise rules for La Bataille. The map and starting setup can serve as a basis, with the unit ratings and reference tables adjusted to fit that system. If you’re interested in the project, please leave a comment. If there’s enough interest, I’ll share the full rules with combat examples, add scenarios, and keep updating the module. I’d love to hear how your playtest went and what you’d suggest for a Marie-Louise adaptation.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/9756430562504785228/985697FAD95B8D3E1474D2E08711482B4F586BF9/",
+      "preview": "https://images.steamusercontent.com/ugc/9756430562504785228/985697FAD95B8D3E1474D2E08711482B4F586BF9/",
+      "keywords": [
+        "My Little Scythe",
+        "Origin Story"
+      ],
+      "created_at": "2026-12-17T17:40:01+00:00",
+      "found_at": "2026-12-18T18:58:08.758691+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3857904985",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857904985",
+      "title": "table for russel",
+      "creator": "",
+      "description": "Sharing this for my good friend",
+      "thumbnail": "https://images.steamusercontent.com/ugc/10484477897671462680/CDACA7627F6F3927263C77A2BD5F3B80BE6AB378/",
+      "preview": "https://images.steamusercontent.com/ugc/10484477897671462680/CDACA7627F6F3927263C77A2BD5F3B80BE6AB378/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-17T21:28:23+00:00",
+      "found_at": "2026-12-18T18:58:08.758691+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3857915403",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857915403",
+      "title": "Dice Poker",
+      "creator": "",
+      "description": "A simple game of Dice Poker for two players. Includes Dice and Chips. INSTRUCTIONS: Each player rolls 5 of their dice. They may keep any dice or re-roll any of them, up to three times. Once finished, both players compare their dice combination, and the winning player places a chip on a space that corresponds with their final combination. (For example, Two Pair, Four of a Kind, etc. Ties are broken by the highest face value of the dice. If there is an unsolvable tie, reroll again.) The process continues until a player forms two rows of five chips. This can be done in an horizontal, vertical, or diagonal fashion. The first to achieve this, wins the game.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/16290108062530172953/DC38448B34063FF4B650C99D46C47E923E5DE891/",
+      "preview": "https://images.steamusercontent.com/ugc/16290108062530172953/DC38448B34063FF4B650C99D46C47E923E5DE891/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "Rolling Realms"
+      ],
+      "created_at": "2026-12-17T21:53:56+00:00",
+      "found_at": "2026-12-18T18:58:08.758691+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3858010202",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858010202",
+      "title": "Magical Athlete: Second Wind (Both Games)",
+      "creator": "",
+      "description": "I stole this from Malixx and very roughly added two more player slots (8 Players) so I can play with more friends. All credit to Malixx, please go support their version. Credit: Designer: Richard Garfield, Takashi Ishida Artist: Angela Kirkwood Publisher: CMYK Modder: Malixx",
+      "thumbnail": "https://images.steamusercontent.com/ugc/15279464624325108020/D57A465C350C3C8221F0466A2741C833CAF89995/",
+      "preview": "https://images.steamusercontent.com/ugc/15279464624325108020/D57A465C350C3C8221F0466A2741C833CAF89995/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities"
+      ],
+      "created_at": "2026-12-18T02:16:11+00:00",
+      "found_at": "2026-12-18T18:58:08.758691+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3858023708",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858023708",
+      "title": "Despicable Monopoly (Unofficial)",
+      "creator": "",
+      "description": "Gru and his Minions have been working on taking over the world again with the govermnent agency AVL by creating an innovating board game! What's New? 1. A couple of home rules that will be applied 2. All new 5k graphics and assests 3. Wacky new cards with funny images and text 4. All new pieces! (All pieces are no owned by me and are found via the workshop) 5. An all new gaming experience How to play! It's just Monopoly but me & a few friends made it look waaayyyy cooler with a couple new cards. Featuring stars such as -Saul Goodman -Estrogeon Pill -The Grinch -Hat Kid -The TF2 Crew (all red team and pyro is missing currently :( -Neko Arc -AND MANY MORE!!!! (Un)commonly asked questions Q. Have you play tested this? A. Yes! I have actually printed this and physically played it with multiple people (up to 6) and it works well. It's very funny to play with friends, until endgame when everyone except 3 people are dead :( Q. Most of the things in this game aren't even Despicable Me! Why is it called Despicable Monopoly? A. F**k you it's funny and that's the main theme of the game, I don't care if it's not Despicable Me themed, everyone who play tested this agrees it's epik so the name stays!!! All assests listed below are owned and created by me and my friends who are credited with this project, but I (and any person or entity that helped in the creation) do not own any IPs featured in this game! -Board -Cards (Property, Chance, & Community Chest) -Money",
+      "thumbnail": "https://images.steamusercontent.com/ugc/10489026642173916146/28B4DE2B56B6620D6446C0AAC23815154D8CCF56/",
+      "preview": "https://images.steamusercontent.com/ugc/10489026642173916146/28B4DE2B56B6620D6446C0AAC23815154D8CCF56/",
+      "keywords": [
+        "My Little Scythe",
+        "Red Rising"
+      ],
+      "created_at": "2026-12-18T03:00:31+00:00",
+      "found_at": "2026-12-18T18:58:08.758691+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3858284545",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858284545",
+      "title": "SAGA: Vikings vs Anglo-Saxon",
+      "creator": "",
+      "description": "Saga: Vikings vs Anglo-Saxons is a quick-playing area control and tile activation game for two players. Dive into the vicious era of Viking invasions of England (8th to 11th century AD) and command either the ruthless raiders from across the sea, or the resilient Anglo-Saxon warriors!",
+      "thumbnail": "https://images.steamusercontent.com/ugc/9506546274090524330/17509F1A47D238C94FCD1D0F77E1B810D4BC91C9/",
+      "preview": "https://images.steamusercontent.com/ugc/9506546274090524330/17509F1A47D238C94FCD1D0F77E1B810D4BC91C9/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities"
+      ],
+      "created_at": "2026-12-18T16:03:17+00:00",
+      "found_at": "2026-12-18T18:58:08.758691+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3858336679",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858336679",
+      "title": "Pandemic: O Reino de Cthulhu [PT-BR]",
+      "creator": "",
+      "description": "Localização em português do Brasil de Pandemic: Reign of Cthulhu para Tabletop Simulator. Jogo cooperativo para 2 a 4 pessoas. Inclui tabuleiro, cartas e fichas de referência em PT-BR, menu de preparação automática e botão Comprar do fundo para o baralho de Invocação. Escolha o número de jogadores e a dificuldade e clique em Preparar partida. Depois, escolha os investigadores e coloque as miniaturas na Estação de Trem de Arkham. Créditos Jogo de Matt Leacock e Chuck D. Yager, publicado pela Z-Man Games. Mod automatizado original de mosquete: https://steamcommunity.com/sharedfiles/filedetails/?id=2175754135 Mesa-base do mod: https://steamcommunity.com/sharedfiles/filedetails/?id=2108618353 Localização para Tabletop Simulator por Veegon, com terminologia da edição brasileira da Galápagos.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/14288367739183432934/48220E46B86530F8BE8F580055DFCC1277019F28/",
+      "preview": "https://images.steamusercontent.com/ugc/14288367739183432934/48220E46B86530F8BE8F580055DFCC1277019F28/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-12-18T17:45:04+00:00",
+      "found_at": "2026-12-18T18:58:08.758691+00:00",
+      "is_new": true
+    },
+    {
       "id": "3857476024",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857476024",
       "title": "Shadows of Brimstone COTA Revised 2.0 Compatible",
@@ -127,7 +269,7 @@
       ],
       "created_at": "2026-12-17T00:33:38+00:00",
       "found_at": "2026-12-17T19:03:16.384465+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3857566075",
@@ -142,7 +284,7 @@
       ],
       "created_at": "2026-12-17T06:01:06+00:00",
       "found_at": "2026-12-17T19:03:16.384465+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3857618384",
@@ -159,7 +301,7 @@
       ],
       "created_at": "2026-12-17T09:37:00+00:00",
       "found_at": "2026-12-17T19:03:16.384465+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3857803164",
@@ -174,7 +316,7 @@
       ],
       "created_at": "2026-12-17T17:45:47+00:00",
       "found_at": "2026-12-17T19:03:16.384465+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3857827780",
@@ -189,7 +331,7 @@
       ],
       "created_at": "2026-12-17T18:36:42+00:00",
       "found_at": "2026-12-17T19:03:16.384465+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3857113712",
