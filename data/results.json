@@ -1,6 +1,6 @@
 {
   "scan": {
-    "completed_at": "2026-12-18T18:58:16.057554+00:00",
+    "completed_at": "2026-12-19T18:29:09.358872+00:00",
     "initialized": true,
     "baseline_keywords": [
       "Apiary",
@@ -68,15 +68,15 @@
     },
     "historical_pages_checked": 1,
     "sort": "mostrecent",
-    "started_at": "2026-12-18T18:58:08.758691+00:00",
+    "started_at": "2026-12-19T18:29:01.710171+00:00",
     "window_days": 7,
-    "created_after": 1797361402,
-    "created_before": 1797620288,
+    "created_after": 1797447496,
+    "created_before": 1797704941,
     "keywords_scanned": 29,
     "results_per_page": 50,
     "baseline_at": "2026-10-16T23:00:04.157499+00:00",
-    "last_successful_scan": "2026-12-18T18:58:16.057554+00:00",
-    "new_items_added": 9,
+    "last_successful_scan": "2026-12-19T18:29:09.358872+00:00",
+    "new_items_added": 5,
     "older_unseen_items_rejected": 0,
     "unavailable_items_rejected": 0
   },
@@ -113,6 +113,83 @@
   ],
   "items": [
     {
+      "id": "3858530907",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858530907",
+      "title": "Marvel Champions - Pink's Stuff",
+      "creator": "",
+      "description": "This is a mod for Marvel Champions: LCG by Fantasy Flight Games. https://www.fantasyflightgames.com/en/products/marvel-champions-the-card-game/ Please support the official release! This is my custom hero Blade, and where I will house future customs I create. The base table, is Hitch's Table.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/14554168018026363010/AD78CD482B481CCB1B76A85B920FFAE223C349D1/",
+      "preview": "https://images.steamusercontent.com/ugc/14554168018026363010/AD78CD482B481CCB1B76A85B920FFAE223C349D1/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-18T23:43:04+00:00",
+      "found_at": "2026-12-19T18:29:01.710171+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3858658304",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858658304",
+      "title": "Dawnhail Cadre",
+      "creator": "",
+      "description": "Le reupload. A large collection of tau models, including commanders, crisis, tanks, aux, and more. You can also build your own suits in a lego style. Special thanks to Good person and hunterwolf upon discord for the build-a-crisis idea and assistance. Ask if you wanna use stuff please. Looking for something more special? Visit my crusade offload: https://steamcommunity.com/sharedfiles/filedetails/?id=3135340796",
+      "thumbnail": "https://images.steamusercontent.com/ugc/17640746568471733983/BDDBF406F26FF8BE4E235DD67309DA727CECF46F/",
+      "preview": "https://images.steamusercontent.com/ugc/17640746568471733983/BDDBF406F26FF8BE4E235DD67309DA727CECF46F/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-19T05:00:48+00:00",
+      "found_at": "2026-12-19T18:29:01.710171+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3858696129",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858696129",
+      "title": "Stellaris biogensis ship set",
+      "creator": "",
+      "description": "Ported over some of the stellaris ships for my friends and as usual thought some of yall might get some use out of them! If you request a ship subset I might do so in the future as honestly it was a waaaaay easier process than I thought thanks to some already existing blender tools! Updated for the 2.0 lighting stuff. Should look a bit nicer now! Lmk if it made them look too bright (Space stations and habitats are out of reach for now because I cant figure out how the game combines and stores thoes modular assets)",
+      "thumbnail": "https://images.steamusercontent.com/ugc/11574849395583094752/B4E46C2BA0E93A3C54236CFB5FA023D5F54613C3/",
+      "preview": "https://images.steamusercontent.com/ugc/11574849395583094752/B4E46C2BA0E93A3C54236CFB5FA023D5F54613C3/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-19T06:47:24+00:00",
+      "found_at": "2026-12-19T18:29:01.710171+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3858843769",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858843769",
+      "title": "Dune Conquest (Solo mode against IA)",
+      "creator": "",
+      "description": "DUNE CONQUEST – SOLO MODE VS AI · MODO SOLITARIO Español más abajo. Play the 2021 Dune board game (5 turns, 7 phases) on your own against a scripted opponent. Choose Atreides or Harkonnen; the AI plays the other faction from setup to the final turn. This is a solo version of Dune Conquest (Discord Mod) (https://steamcommunity.com/sharedfiles/filedetails/?id=2634188403) by Krell, published with their permission. All components, art and setup come from the original mod; this version adds the solo engine and the AI in Lua. FEATURES • Choose your faction: Atreides (green) or Harkonnen (red). 2-player rules: one of the 5 strongholds is covered by sand. • Full turn engine: storm, spice blow and worms, gaining cards, revival, shipping & movement, battles, collection, bank charity and victory check (3 strongholds at the end of turns 3–5, or points after turn 5). • A real opponent: the AI plans its shipping and movement, values strongholds and spice, avoids the storm, buys Market cards and plays them at the right moment. • Battles: a step-by-step panel for your plan (leader, dial, weapon and defense). The AI builds its own plan by expected value against a model of what you might hold. • Faction abilities for both sides: Atreides Prescience (when the AI has it, it tells you which part of your plan it will see) and Harkonnen traitors (2 traitors, plus drawing a traitor and returning one to the bottom before each battle). • All 24 Market cards, with timing windows, the Nexus before any loss, and replies. • A «Continue» pause after every AI action and after plans are revealed, so you can read what happened. • Help built in: Help, My cards and Read table buttons, plus card texts shown on hover. • English or Spanish, chosen when you open the mod, and switchable at any time from the panel. HOW TO PLAY 1. Load the mod as host and choose your language. 2. Click PLAY AS ATREIDES or PLAY AS HARKONNEN. You are moved to that seat and the original setup runs automatically. 3. Choose your traitor(s) from your hand when the panel asks. 4. Follow the panel phase by phase. Move your own pieces by hand and press Done; the script charges spice and moves the AI's pieces, leaders, cards and spice. 5. In battle, build your plan in the panel and press Reveal the plans. This version only includes what solo mode needs. For multiplayer games, the Fremen and Imperium factions or the allied variant, download Krell's original mod. NOTES • Single player, 2-player game only (Atreides vs Harkonnen). Other factions and 3–4 player games are not supported yet. • The game state is saved with the table: you can save and continue later. • Bugs and suggestions are welcome in the comments. Unofficial fan-made content. Dune and its board game belong to their respective rights holders. Please support the official game. ──────────────────────── ESPAÑOL Dune Conquest – Modo solitario contra la IA Juega en solitario al juego de mesa Dune de 2021 (5 turnos, 7 fases) contra un rival programado. Elige Atreides o Harkonnen; la IA lleva la otra facción desde la preparación hasta el último turno. Es una versión en solitario de Dune Conquest (Discord Mod) (https://steamcommunity.com/sharedfiles/filedetails/?id=2634188403), de Krell, publicada con su permiso. Todos los componentes, el arte y la preparación vienen del mod original; esta versión añade el motor en solitario y la IA en Lua. QUÉ INCLUYE • Elige tu facción: Atreides (verde) o Harkonnen (rojo). Reglas a 2 jugadores: uno de los 5 bastiones queda cubierto de arena. • Motor de turno completo: tormenta, explosión de especia y gusanos, ganar cartas, revivir, envío y movimiento, batallas, recolección, caridad del banco y comprobación de victoria (3 bastiones al final de los turnos 3 a 5, o puntos tras el turno 5). • Un rival de verdad: la IA planifica sus envíos y movimientos, valora bastiones y especia, evita la tormenta, compra cartas de Mercado y las juega en el momento oportuno. • Batallas: un panel paso a paso para tu plan (líder, rueda, arma y defensa). La IA forma su plan por valor esperado frente a un modelo de lo que puedes tener. • Habilidades de facción en los dos bandos: la Presciencia Atreides (si la tiene la IA, te dice qué parte de tu plan verá) y los traidores Harkonnen (2 traidores, y robar uno y devolver otro al fondo del mazo antes de cada batalla). • Las 24 cartas de Mercado, con sus momentos de juego, el Nexo antes de cualquier pérdida y las respuestas. • Una pausa «Seguir» tras cada acción de la IA y tras revelar los planes, para que puedas leer lo que ha pasado. • Ayuda integrada: botones Ayuda, Mis cartas y Leer mesa, y el texto de cada carta al pasar el ratón por encima. • Español o inglés, a elegir al abrir el mod, y se puede cambiar en cualquier momento desde el panel. CÓMO SE JUEGA 1. Carga el mod como anfitrión y elige el idioma. 2. Pulsa JUGAR CON ATREIDES o JUGAR CON HARKONNEN. Pasas a ese asiento y la preparación original se hace sola. 3. Elige tu traidor o traidores de la mano cuando te lo pida el panel. 4. Sigue el panel fase a fase. Mueve tus piezas a mano y pulsa Hecho; el script cobra la especia y mueve las piezas, líderes, cartas y especia de la IA. 5. En batalla, forma tu plan en el panel y pulsa Revelar los planes. Esta versión solo incluye lo que necesita el modo solitario. Para partidas entre varios jugadores, las facciones Fremen e Imperio o la variante de alianzas, descarga el mod original de Krell. NOTAS • Un jugador, partida a 2 (Atreides contra Harkonnen). Aún no hay otras facciones ni partidas a 3 o 4. • La partida se guarda con la mesa: puedes guardar y seguir más tarde. • Los errores y sugerencias son bienvenidos en los comentarios. Contenido no oficial hecho por aficionados. Dune y su juego de mesa pertenecen a sus respectivos titulares. Apoya el juego oficial.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/13240112431019738238/F91FA95646EDD46ADED81F46B65344F8CAEEABD9/",
+      "preview": "https://images.steamusercontent.com/ugc/13240112431019738238/F91FA95646EDD46ADED81F46B65344F8CAEEABD9/",
+      "keywords": [
+        "My Little Scythe",
+        "Origin Story",
+        "Red Rising"
+      ],
+      "created_at": "2026-12-19T12:20:56+00:00",
+      "found_at": "2026-12-19T18:29:01.710171+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3858947646",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858947646",
+      "title": "Nylons Modding Corner",
+      "creator": "",
+      "description": "I uploaded a vast array of scans from helpful youtube videos and artist on Instagram (credits in the mod, check them out). As you can see in the thumbnails the focus is on Drukhari, emperors children and Death Guard, but I am always open to scan amazing looking models, if I can find them! All the models can of course be used in any way shape or form, thats what they are there for, but it would be appreciated if you gave me and the artist who provided the original model some form of recognition ;). If you have questions or want to comission models, hit me up on discord Nylon#3790. Have fun with the mod! :D",
+      "thumbnail": "https://images.steamusercontent.com/ugc/16892242671648709835/3F9BBFBDAB475E659325A3CAD09E191CB9628AD4/",
+      "preview": "https://images.steamusercontent.com/ugc/16892242671648709835/3F9BBFBDAB475E659325A3CAD09E191CB9628AD4/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-12-19T14:58:23+00:00",
+      "found_at": "2026-12-19T18:29:01.710171+00:00",
+      "is_new": true
+    },
+    {
       "id": "3857106104",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3857106104",
       "title": "Turf Tumble: Kingpin City",
@@ -125,7 +202,7 @@
       ],
       "created_at": "2026-12-16T10:03:50+00:00",
       "found_at": "2026-12-18T18:58:08.758691+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3857174602",
@@ -141,7 +218,7 @@
       ],
       "created_at": "2026-12-16T13:13:07+00:00",
       "found_at": "2026-12-18T18:58:08.758691+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3857800249",
@@ -157,7 +234,7 @@
       ],
       "created_at": "2026-12-17T17:40:01+00:00",
       "found_at": "2026-12-18T18:58:08.758691+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3857904985",
@@ -172,7 +249,7 @@
       ],
       "created_at": "2026-12-17T21:28:23+00:00",
       "found_at": "2026-12-18T18:58:08.758691+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3857915403",
@@ -189,7 +266,7 @@
       ],
       "created_at": "2026-12-17T21:53:56+00:00",
       "found_at": "2026-12-18T18:58:08.758691+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3858010202",
@@ -205,7 +282,7 @@
       ],
       "created_at": "2026-12-18T02:16:11+00:00",
       "found_at": "2026-12-18T18:58:08.758691+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3858023708",
@@ -221,7 +298,7 @@
       ],
       "created_at": "2026-12-18T03:00:31+00:00",
       "found_at": "2026-12-18T18:58:08.758691+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3858284545",
@@ -237,7 +314,7 @@
       ],
       "created_at": "2026-12-18T16:03:17+00:00",
       "found_at": "2026-12-18T18:58:08.758691+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3858336679",
@@ -252,7 +329,7 @@
       ],
       "created_at": "2026-12-18T17:45:04+00:00",
       "found_at": "2026-12-18T18:58:08.758691+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3857476024",
