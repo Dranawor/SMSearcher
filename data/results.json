@@ -1,6 +1,6 @@
 {
   "scan": {
-    "completed_at": "2026-12-19T18:29:09.358872+00:00",
+    "completed_at": "2026-12-20T18:29:29.960137+00:00",
     "initialized": true,
     "baseline_keywords": [
       "Apiary",
@@ -68,15 +68,15 @@
     },
     "historical_pages_checked": 1,
     "sort": "mostrecent",
-    "started_at": "2026-12-19T18:29:01.710171+00:00",
+    "started_at": "2026-12-20T18:29:23.668961+00:00",
     "window_days": 7,
-    "created_after": 1797447496,
-    "created_before": 1797704941,
+    "created_after": 1797532149,
+    "created_before": 1797791363,
     "keywords_scanned": 29,
     "results_per_page": 50,
     "baseline_at": "2026-10-16T23:00:04.157499+00:00",
-    "last_successful_scan": "2026-12-19T18:29:09.358872+00:00",
-    "new_items_added": 5,
+    "last_successful_scan": "2026-12-20T18:29:29.960137+00:00",
+    "new_items_added": 12,
     "older_unseen_items_rejected": 0,
     "unavailable_items_rejected": 0
   },
@@ -113,6 +113,193 @@
   ],
   "items": [
     {
+      "id": "3858684098",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858684098",
+      "title": "XeroX501 | Pocket Player XL & Cartridge Builder",
+      "creator": "",
+      "description": "Bring your favorite music to Tabletop Simulator! Create custom music cartridges, build playlists and personalize your music player with custom colors, wallpapers and casing artwork. Using the Music Player - Drop a cartridge onto the player to begin playback. - Use the interactive controls to play, pause, skip, shuffle or repeat songs. - Press MENU to customize your player's appearance. - Press EJECT to remove your cartridge. Creating a Cartridge - Enter your cartridge name and optional front and back image URLs. - Add up to 15 songs using direct audio URLs. - Enter song titles and optional artist names. - Press CREATE to generate your cartridge. Editing a Cartridge Drop an existing cartridge onto the builder to load its playlist and artwork. Make your desired changes and press CREATE. Left: Original cartridge. Right: Newly created cartridge. Your original cartridge will remain unchanged. Important Information Music requires direct audio file links. YouTube and Spotify links are not supported. Right-click either object and select Save Object to use it on other tables. Created by XeroX501 Inspired by the original Music Box and Music Box Tweaks by Shkaf. Your Music. Your Style. Your Table.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/10216973759431111138/29E05B16AD6F5F9BA34B6D4C1023F6523799C0AF/",
+      "preview": "https://images.steamusercontent.com/ugc/10216973759431111138/29E05B16AD6F5F9BA34B6D4C1023F6523799C0AF/",
+      "keywords": [
+        "Origin Story",
+        "Wingspan Pocket"
+      ],
+      "created_at": "2026-12-19T06:13:25+00:00",
+      "found_at": "2026-12-20T18:29:23.668961+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3858734769",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858734769",
+      "title": "MtG EDH 4-player(S) - QoL upgrades",
+      "creator": "",
+      "description": "MTG EDH 4-Player – Enhanced Edition I modified the original mod for my friends and myself, posting it here for them to download. All credits to original creators as stated below. It is far from perfect but has some features we wanted added in. An enhanced four-player Magic: The Gathering Commander table for Tabletop Simulator, with automated mana tracking, turn statistics, and quality-of-life improvements. Features []Basic Land Fetch – Right-click your deck to fetch a specific basic land type available in your library. Your deck automatically shuffles afterward. If this stops working, enter \"restore basic land menus\" into the chat []Automatic Mana Tracking – Mana counters update based on untapped lands in your land area. []Multicolor Mana Indicators – Combined symbols display the colors available from multicolored lands. []Quick Mana Tapping – Right-click a mana symbol to tap a matching land automatically, prioritizing basic lands. []Turn Statistics – Track lands played, cards drawn, and nonland spells played each turn. []Game Timer – A persistent white timer tracks the overall game duration alongside the active player's turn timer. []Improved Layout – Readable counters positioned around the table for all four player colors. []Token Improvements – Tokens enter the token area upright. • Context Menu Protection – Restoring basic land menus prevents duplicate options. Credits This is a community-modified version of an existing Tabletop Simulator mod. Full credit belongs to the creators and contributors whose work made this possible. []Overman – MTG EDH 4-player (S), the base mod used for this edition. []Oops I Baked a Pie – Original MTG 4 player table - scripted. []Kai / klrmngr – MTG EDH 4-player development and scripting contributions. []All previous contributors – Additional scripts, assets, improvements, and community maintenance. Original Projects Original MTG 4 player table - scripted MTG EDH 4-player GitHub Project Notes This table is designed to make Commander games smoother and easier to manage. Automated counters are intended as gameplay aids. Some unusual card effects may require manual adjustment. Magic: The Gathering is the property of Wizards of the Coast. This is an unofficial fan-made mod. Enjoy your games!",
+      "thumbnail": "https://images.steamusercontent.com/ugc/14120064025788663528/9070A1178DB42D7E538BAB615B680A835EA39C80/",
+      "preview": "https://images.steamusercontent.com/ugc/14120064025788663528/9070A1178DB42D7E538BAB615B680A835EA39C80/",
+      "keywords": [
+        "My Little Scythe",
+        "Origin Story"
+      ],
+      "created_at": "2026-12-19T08:36:38+00:00",
+      "found_at": "2026-12-20T18:29:23.668961+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3859106110",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859106110",
+      "title": "创世发明：终极版｜简体中文全扩｜Innovation Ultimate",
+      "creator": "",
+      "description": "《创世发明：终极版》Innovation Ultimate 简体中文全扩展 · 半自动化模组 支持 2–6 人游玩，包含基础游戏及全部五个扩展，共 735 张卡牌，所有卡牌均为中文牌面。 【包含扩展】 ◆ 往日回声 Echoes ◆ 文明巨擘 Figures ◆ 命运之城 Cities ◆ 岁月遗珍 Artifacts ◆ 藏形匿影 Unseen 【自动化功能】 ◆ 一键开局，自动洗牌、发放初始手牌及标准成就。 ◆ 一键抽牌，根据场上最高时代自动抽取，支持回声与匿影的特殊抽牌规则。 ◆ 自动统计场上可见图标、分数及加分。 ◆ 支持部分伟人持续效果的自动计算。 ◆ 一键收拢、左展、右展、上展及斜展。 ◆ 自由打牌区，无须按照固定颜色区域摆放。 ◆ 全桌玩家图标与分数实时对照。 ◆ 支持右键快捷操作及自定义快捷键。 【快捷键说明】 数字小键盘 0 — 归还至对应扩展和时代的牌堆底部 1 — 融合手牌 2 — 置底 3 — 计分 4 — 回手 5 — 收拢 6 — 左展 7 — 右展 8 — 上展 9 — 斜展 鼠标悬停在目标卡牌上即可使用快捷键，无需拿起卡牌。 没有数字小键盘的玩家可以通过右键菜单操作，或在「选项 → 游戏按键」中自定义快捷键。 【游玩说明】 所有玩家入座后，由房主点击「开始游戏」。 回声与匿影的抽牌规则可以独立开关。 支持原生回合制，未开启时请在换回合时点击「新回合」。 本模组为半自动化，卡牌效果、条例执行、成就宣称及胜负判定仍需玩家自行处理。 【版本信息】 v1.0 测试版 欢迎留言反馈问题及改进建议。 【制作与致谢】 原作设计：Carl Chudyk 原作出版：Asmadi Games 中文卡牌素材来源：Yucata 本模组为非官方玩家制作，游戏及美术版权归各自权利人所有。",
+      "thumbnail": "https://images.steamusercontent.com/ugc/16448824666370126611/BACC911049802065EA8C42A084F359014196A9ED/",
+      "preview": "https://images.steamusercontent.com/ugc/16448824666370126611/BACC911049802065EA8C42A084F359014196A9ED/",
+      "keywords": [
+        "Between Two Cities"
+      ],
+      "created_at": "2026-12-19T18:34:55+00:00",
+      "found_at": "2026-12-20T18:29:23.668961+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3859137470",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859137470",
+      "title": "Femme's Challenge",
+      "creator": "",
+      "description": "Femme’s Challenge is a 2-player drinking game based on the video game Drunken Goddess Reflux by WHO YOU and Alliance Arts. The gameplay loop is very similar, but almost everything has been overhauled to be balanced around drinking actual alcohol. One player takes control of The Darling, and the other becomes Femme Soule herself, each with their own unique playstyles. Employ dirty tricks to get the edge over your opponent and be the last one to reach the limit in an all-out drunken duel; That is Femme’s Challenge! If you plan on drinking, please do so under the law and responsibly. If you want to, you can play the game just fine without drinking. Please report any bugs or balance issues in the comments!",
+      "thumbnail": "https://images.steamusercontent.com/ugc/12588545266871123892/12DFAB41350943D43136415B79A213744DFC7862/",
+      "preview": "https://images.steamusercontent.com/ugc/12588545266871123892/12DFAB41350943D43136415B79A213744DFC7862/",
+      "keywords": [
+        "Duel of Meloch"
+      ],
+      "created_at": "2026-12-19T19:20:50+00:00",
+      "found_at": "2026-12-20T18:29:23.668961+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3859140317",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859140317",
+      "title": "ME AND MY SHADOW",
+      "creator": "",
+      "description": "A cooperative game of deduction and communication through I cut you choose! 2 players 20' 8+ 54 cards 16 cubes 2 stands",
+      "thumbnail": "https://images.steamusercontent.com/ugc/15720329477262890795/F77C317952210E5FA29DEB7E583483DAB1DAE910/",
+      "preview": "https://images.steamusercontent.com/ugc/15720329477262890795/F77C317952210E5FA29DEB7E583483DAB1DAE910/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-19T19:24:47+00:00",
+      "found_at": "2026-12-20T18:29:23.668961+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3859271209",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859271209",
+      "title": "MIDDARA · Acto I en español | Valyria Color Studio",
+      "creator": "",
+      "description": "Disfruta de Middara: Unintentional Malum — Acto I en español. Esta adaptación es el resultado de un gran trabajo de traducción, revisión, maquetación y personalización realizado por VALYRIA COLOR STUDIO para acercar la experiencia de Middara a los jugadores de habla hispana. Se han adaptado los libros, las cartas, las ayudas y los controles de la mesa, cuidando las referencias, los mapas y los textos ocultos para jugar en nuestro idioma. QUÉ INCLUYE • Los cinco capítulos de aventuras del Acto I: 482 páginas en español. • Reglamento completo de 102 páginas. • Modo Exploración: 44 páginas y cinco escenarios independientes. • Resumen narrativo de 105 páginas, para consultar únicamente lo que ya hayas jugado. • Diagramas, cacería adicional, variantes de aventureros y documento de nuevas reglas de los Actos II y III. • Personajes, criaturas, equipo, disciplinas, acciones y ayudas adaptados al español. • Mesa y entorno panorámico 360° personalizados por Valyria. • Navegación de aventuras por capítulos y número de página impreso. APOYA EL TRABAJO DE VALYRIA Si disfrutas de esta mesa, te agradecería muchísimo que me siguieras en Instagram. Es una forma sencilla de apoyar las horas dedicadas a esta adaptación y conocer mis proyectos de impresión 3D y pintura de miniaturas. Instagram: @valyriacolorstudio https://www.instagram.com/valyriacolorstudio/ En Valyria Color Studio realizo miniaturas y escenografía 3D en filamento y resina para juegos de mesa y wargames, accesorios, trofeos y servicio de pintura con diferentes niveles de acabado. Si tienes una idea, escríbeme y vemos cómo hacerla realidad. CRÉDITOS Y ALCANCE Middara es una creación de Succubus Publishing. Esta traducción y personalización no es una edición oficial. Se conservan los créditos, recursos y automatizaciones de los autores del módulo original. Esta mesa incluye la campaña del Acto I. Las campañas completas de los Actos II y III no están incluidas. El documento adicional de nuevas reglas corresponde a su versión provisional original. Las grabaciones originales mantienen el audio en inglés. El resumen narrativo contiene revelaciones de toda la campaña: consulta solo las partes que ya hayas jugado.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/9372762747039005353/67873CD3B82DACFEF9CE18BEE4139169FB5FC555/",
+      "preview": "https://images.steamusercontent.com/ugc/9372762747039005353/67873CD3B82DACFEF9CE18BEE4139169FB5FC555/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-12-19T22:40:07+00:00",
+      "found_at": "2026-12-20T18:29:23.668961+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3859288411",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859288411",
+      "title": "20 Strong: Etherfields [Scripted]",
+      "creator": "",
+      "description": "[h1]About the Game[/h1] In [b]Etherfields[/b], your hero moves through an ever-changing dreamscape, exploring mysterious locations, managing resources, and facing hidden bosses. Cards flip during gameplay and retain their orientation across future sessions, creating a unique deck shaped by your decisions. Influence cards determine what is possible in the dream, while spending resources augments your dice pool and unlocks special actions. Players are free to use their actions whenever they wish, allowing for creative and flexible strategies. Explore the dream, uncover its secrets, and discover and defeat every hidden boss Etherfields has to offer. [h1]Get the Game[/h1] [url=https://chiptheorygames.com/products/20-strong-etherfields-deck]20 Strong: Etherfields – Chip Theory Games[/url] [h1]How to Play (Game Flow)[/h1] [b]1. Set Up the Game[/b] Choose your Hero, Boss, and difficulty level, then click [b]Prepare Game[/b]. The script prepares the board, shuffles the decks, sets your starting stats, and draws your starting hand. [b]2. Play Your Turn[/b] Manage your Health, Strategy, and Recovery using the provided controls. Draw Influence and Item cards when needed, place enemies, and resolve game actions according to the rulebook. [b]3. Explore[/b] Move your Health die across the current location card. The script identifies the exploration direction and provides a [b]+[/b] button to draw and place the next location card. [b]4. Manage the Ether Track[/b] Use the UI buttons to update the Ether marker whenever required by the game. [b]5. Continue Playing[/b] The script handles routine card management and enemy placement. You remain responsible for combat, card effects, and all gameplay decisions. [b]6. Start a New Game[/b] Select [b]Start Next Game[/b] from the context menu (by clicking the right mouse button on the empty table) to collect the components, reset the setup, and prepare for another run. [h1]Script Features[/h1] [b]Game Setup[/b] [list] [*]Choose your Hero, Boss, and one of five difficulty levels. [*]Automatically prepares the game area and places starting components. [*]Shuffles decks and bags. [*]Sets initial player stats and draws up to five Influence cards. [/list] [b]Player Stats[/b] [list] [*]Dedicated controls for Health, Strategy, and Recovery. [*]Automatically updates the corresponding dice. [*]Announces defeat if Health drops below 1. [/list] [b]Card Management[/b] [list] [*]Draw Influence and Item cards using dedicated buttons. [*]Enforces the five-card Influence hand limit. [*]Automatically reshuffles the Influence discard pile when the deck runs out. [*]Prompts the player to choose between losing 2 Health or banishing 2 random Influence cards. [*]Automatically replenishes other decks when they run out. [/list] [b]Enemy Placement[/b] [list] [*]Automatically places enemies into available board slots. [/list] [b]Exploration[/b] [list] [*]Tracks the Health die on the current location card to determine the exploration direction. [*]Automatically adds a [b]+[/b] button to the next available space. [*]Pressing the button draws and places a random location card. [*]Displays a warning when no location cards remain. [/list] [b]Ether Track[/b] [list] [*]Dedicated buttons for switching between the five Ether colors. [*]Automatically updates the corresponding Ether marker. [/list] [b]Card Sorting and Orientation[/b] [list] [*]Tracks which side of a card (A or B) is facing up. [*]Preserves card orientation when moving cards between bags and discard piles. [*]Includes a dedicated sorter bag for automatic card sorting. [/list] [b]Save and Load[/b] [list] [*]Saves and restores the script's internal state. [*]Preserves selected characters, difficulty, player stats, card orientations, banished cards, and other relevant settings. [/list] [b]Start a New Game[/b] [list] [*]Use [b]Start Next Game[/b] in the context menu. [*]Automatically collects cards and components from the play area and player hands. [*]Returns components to their designated bags. [*]Resets the setup and displays the setup menu again. [/list] [h1]What the Script Does NOT Do[/h1] This is a scripted helper, not a fully automated version of the game. [list] [*]It does not resolve combat or calculate battle results. [*]It does not execute card effects. [*]It does not check game objectives, conditions, or victory requirements. [*]It does not automate every game rule or prevent all player mistakes. [/list] [b]Important – Exploration is only partially automated.[/b] The script determines the exploration direction based on the Health die's position and places a random location card when you press the [b]+[/b] button. You are still responsible for deciding when to explore and moving the Health die according to the rules. [h1]Important Notes[/h1] [list] [*]Based on the latest 2026 version of the game, including all content available in that version. [*]Automates selected setup procedures and repetitive tasks only. [*]Gameplay decisions and resolution of game mechanics remain the player's responsibility. [*]Please refer to the original rulebook for the official rules. [*]This is a fan-made Tabletop Simulator adaptation and is not an official digital release. [/list] [h1]Credits[/h1] [b]Original Game Designers[/b]: [url=https://boardgamegeek.com/boardgamedesigner/60315/josh-j-carlson]Josh J. Carlson[/url], [url=https://boardgamegeek.com/boardgamedesigner/143463/salem-scott]Salem Scott[/url] [b]Publisher[/b]: [url=https://boardgamegeek.com/boardgamepublisher/22593/chip-theory-games]Chip Theory Games[/url] [b]Tabletop Simulator Mod[/b]: Cook All credit for the original game, its artwork, and its design belongs to their respective creators. Enjoy the dream!",
+      "thumbnail": "https://images.steamusercontent.com/ugc/14223579916932606345/46BB1EA68DE4D27E8CAD574981E816B2DA416E21/",
+      "preview": "https://images.steamusercontent.com/ugc/14223579916932606345/46BB1EA68DE4D27E8CAD574981E816B2DA416E21/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "Origin Story"
+      ],
+      "created_at": "2026-12-19T23:09:13+00:00",
+      "found_at": "2026-12-20T18:29:23.668961+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3859288800",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859288800",
+      "title": "Importador y Traductor YuGiOh Español",
+      "creator": "",
+      "description": "Traductor e Importador de cartas Yu-Gi-Oh! ES Versión 1.0 Importa decks de Yu-Gi-Oh! a Tabletop Simulator con los nombres y textos oficiales en español, y traduce al español decks que ya tengas en la mesa de otro mod que posea nombres de cartas. Importar un deck Pega en el cuadro grande del importador cualquiera de estos formatos y pulsa Importar: • Lista de cartas con nombres en español, inglés o japonés: 3x \"C\" Maxx, Ceniza Floreciente y Alegre Primavera x2, 1 Nombre… • El contenido de un archivo .ydk (EDOPro, YGOPRO…) • Un enlace ydke:// (EDOPro, DuelingBook…) como por ejemplo los obtenidos en: https://ygoprodeck.com/deck-search/ (más cómodo) El Main, el Extra y el Side aparecen al lado del importador. Si la lista no separa el Extra Deck, lo separa solo según el tipo de carta. No importan las tildes ni las mayúsculas, y corrige erratas pequeñas avisando en el chat de los cambios o adaptaciones. Traducir un deck de otro mod • Suelta el deck en la zona de traducción (el recuadro gris bajo el importador). • Pulsa Confirmar traducción. • Aparece al lado una copia traducida con las mismas imágenes del mod. El original no se toca. Reconoce las cartas por su nombre en inglés, en español o en japonés. Ver la traducción durante la partida • Panel en pantalla: al pasar el ratón por una carta aparece un panel con nombre, Nivel/Rango/LINK, atributo, tipo, efecto y ATK/DEF en español. • Cada jugador ve solo su panel, y puede moverlo con clic derecho en el importador → Mover mi panel de traducción (derecha, izquierda o arriba). • No aparece con cartas boca abajo ni con las de la mano de otros jugadores. • Peek (Alt+Shift): si miras una carta boca abajo, verás su panel. Al girarla se mantiene la vista de datos con hover. • En mazos boca arriba (cementerio, pilas de Xyz…) muestra la carta de arriba. • Clic derecho en una carta → Texto en español abre un panel junto a la carta. • Si una carta todavía no tiene traducción oficial, el texto sale en inglés y en cursiva. Opciones del importador • Panel al hacer zoom: activa o desactiva el panel en pantalla. • Zona de traducción: abre o cierra la zona para soltar decks. • Actualizar lista: descarga solo los nombres y textos nuevos o corregidos. • Auto: busca novedades al cargar la partida (desactivado por defecto). • Reverso: pega la URL de una imagen para usar tu propio reverso (opcional). Importante • El importador tiene que estar en la mesa para que funcione el panel en pantalla. Puedes bloquearlo en un lado. • Las listas de nombres y los textos se descargan la primera vez y se guardan dentro del importador. Para conservarlos, guarda el importador después de usarlo (clic derecho → Save Object) o guarda la partida. • Las imágenes de las cartas están en inglés: faltan escaneos en español en bases de datos pública. • Para traducir un deck de otro mod, sus cartas tienen que tener el nombre escrito (el que se ve al pasar el ratón). Créditos • Nombres y textos oficiales: YGOResources (datos de la base de datos oficial de Konami). • Códigos de carta e imágenes: YGOPRODeck. Yu-Gi-Oh! y todos los textos e imágenes de las cartas son propiedad de Konami. Mod sin ánimo de lucro, hecho por fans.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/14572843663073246849/C678F89E73843E997DE270BD7105637CB920D8E0/",
+      "preview": "https://images.steamusercontent.com/ugc/14572843663073246849/C678F89E73843E997DE270BD7105637CB920D8E0/",
+      "keywords": [
+        "Duel of Meloch",
+        "Origin Story"
+      ],
+      "created_at": "2026-12-19T23:09:56+00:00",
+      "found_at": "2026-12-20T18:29:23.668961+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3859401427",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859401427",
+      "title": "Name Me... Halloween Edition",
+      "creator": "",
+      "description": "Name me... Halloween edition is a guessing card game where players can name me things by rolling the die, pick a card, and name a number of things related to Halloween theming.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/14787159084219679971/3B494CEFB827C93DE3FA9265AA85F77B24147842/",
+      "preview": "https://images.steamusercontent.com/ugc/14787159084219679971/3B494CEFB827C93DE3FA9265AA85F77B24147842/",
+      "keywords": [
+        "Rolling Realms"
+      ],
+      "created_at": "2026-12-20T03:20:11+00:00",
+      "found_at": "2026-12-20T18:29:23.668961+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3859467887",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859467887",
+      "title": "The Game Of REAL LIFE",
+      "creator": "",
+      "description": "The Game of REAL LIFE is a parody of The Game of LIFE by Milton Bradley. In this Game of REAL LIFE – HAPPINESS WINS THE GAME! The Game of REAL LIFE is also a role-playing game. Each player flips a coin to determine if they are going to be born male or female (you are not born yet–you are in utero). This is the character you are playing in the game. Your character will Get and Lose HEALTH POINTS (HP) throughout the game. HP are important because when your character runs out of HP you are – OUT OF THE GAME. Created and self published by Chris Pender. This is a board game created in Eugene, OR USA. Appropriate for ages 14+. Two to six players. Please support this game by buying a copy for yourself here: https://gameofreallife.com/buy-a-game.html",
+      "thumbnail": "https://images.steamusercontent.com/ugc/12585233940718341097/6893F83E8393CF4BCF2E814787CAC3DB74066AA1/",
+      "preview": "https://images.steamusercontent.com/ugc/12585233940718341097/6893F83E8393CF4BCF2E814787CAC3DB74066AA1/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities"
+      ],
+      "created_at": "2026-12-20T06:06:49+00:00",
+      "found_at": "2026-12-20T18:29:23.668961+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3859584931",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859584931",
+      "title": "Mazansi Monopoly (Original) -HD Version-",
+      "creator": "",
+      "description": "The South African version of Monopoly",
+      "thumbnail": "https://images.steamusercontent.com/ugc/15005748228795277997/1980A592C38C9DF0DF58007744DCF6A2F83FAA2A/",
+      "preview": "https://images.steamusercontent.com/ugc/15005748228795277997/1980A592C38C9DF0DF58007744DCF6A2F83FAA2A/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-12-20T10:34:50+00:00",
+      "found_at": "2026-12-20T18:29:23.668961+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3859664270",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859664270",
+      "title": "Space Grapes",
+      "creator": "",
+      "description": "A two player game made for FIT CTU Christmas GameJam 2026. More info at https://honzamatousek.itch.io/space-grapes",
+      "thumbnail": "https://images.steamusercontent.com/ugc/12770703394224185006/2DD75922B821C72D89C8D65F02C835EACADD16B2/",
+      "preview": "https://images.steamusercontent.com/ugc/12770703394224185006/2DD75922B821C72D89C8D65F02C835EACADD16B2/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities"
+      ],
+      "created_at": "2026-12-20T12:58:37+00:00",
+      "found_at": "2026-12-20T18:29:23.668961+00:00",
+      "is_new": true
+    },
+    {
       "id": "3858530907",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858530907",
       "title": "Marvel Champions - Pink's Stuff",
@@ -125,7 +312,7 @@
       ],
       "created_at": "2026-12-18T23:43:04+00:00",
       "found_at": "2026-12-19T18:29:01.710171+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3858658304",
@@ -140,7 +327,7 @@
       ],
       "created_at": "2026-12-19T05:00:48+00:00",
       "found_at": "2026-12-19T18:29:01.710171+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3858696129",
@@ -155,7 +342,7 @@
       ],
       "created_at": "2026-12-19T06:47:24+00:00",
       "found_at": "2026-12-19T18:29:01.710171+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3858843769",
@@ -172,7 +359,7 @@
       ],
       "created_at": "2026-12-19T12:20:56+00:00",
       "found_at": "2026-12-19T18:29:01.710171+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3858947646",
@@ -187,7 +374,7 @@
       ],
       "created_at": "2026-12-19T14:58:23+00:00",
       "found_at": "2026-12-19T18:29:01.710171+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3857106104",
