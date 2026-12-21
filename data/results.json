@@ -1,6 +1,6 @@
 {
   "scan": {
-    "completed_at": "2026-12-20T18:29:29.960137+00:00",
+    "completed_at": "2026-12-21T22:06:42.974338+00:00",
     "initialized": true,
     "baseline_keywords": [
       "Apiary",
@@ -68,15 +68,15 @@
     },
     "historical_pages_checked": 1,
     "sort": "mostrecent",
-    "started_at": "2026-12-20T18:29:23.668961+00:00",
+    "started_at": "2026-12-21T22:06:33.940879+00:00",
     "window_days": 7,
-    "created_after": 1797532149,
-    "created_before": 1797791363,
+    "created_after": 1797618569,
+    "created_before": 1797890793,
     "keywords_scanned": 29,
     "results_per_page": 50,
     "baseline_at": "2026-10-16T23:00:04.157499+00:00",
-    "last_successful_scan": "2026-12-20T18:29:29.960137+00:00",
-    "new_items_added": 12,
+    "last_successful_scan": "2026-12-21T22:06:42.974338+00:00",
+    "new_items_added": 11,
     "older_unseen_items_rejected": 0,
     "unavailable_items_rejected": 0
   },
@@ -113,6 +113,184 @@
   ],
   "items": [
     {
+      "id": "3858407990",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858407990",
+      "title": "Battle for Giardinia",
+      "creator": "",
+      "description": "In Battle for Giardinia, players command the armies of two great empires – the Red Ants and the Black Ants – and vie for control of three strategic territories at the heart of the latest war between the two powers. Players fight battles by secretly deploying their soldiers in a secret auction, and the winner may claim territories, lay siege to enemy ones or raid the enemy directly. At the end of each round, players may spe<nd any soldiers they have not used in battle to hire powerful mercenaries, obtain valuable Command tokens or fortify their positions. By controlling territories and raiding, the enemy will lose Morale points, and the player who manages to reduce their opponent’s Morale to 0 will win the game.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/11176039437151138597/4D0EF1F7780F10A2F4E770E9CC6727418E15E045/",
+      "preview": "https://images.steamusercontent.com/ugc/11176039437151138597/4D0EF1F7780F10A2F4E770E9CC6727418E15E045/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "Red Rising"
+      ],
+      "created_at": "2026-12-18T19:49:21+00:00",
+      "found_at": "2026-12-21T22:06:33.940879+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3859573684",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859573684",
+      "title": "One World 3.0 [AI]",
+      "creator": "",
+      "description": "[h1]Many maps. One table.[/h1] [i]One World lets you keep dozens of maps on a single table. Each map remembers its own art, size and every object on it. Build the map you need, play, pack it away, and walk through a door into the next one.[/i] [i]Version 3.0 is a full rework for Tabletop Simulator 2.0: faster, safer, and no more objects flying around the table.[/i] [hr] [h1]What's new in 3.0[/h1] [list] [*][b]Pack, Export and Delete without physics.[/b] Objects no longer fly through the air, get stuck, or freeze the game. [*][b]Faster Build.[/b] Maps appear directly in place, locked, then unlock like you left them. Built for big maps (900+ objects). [*][b]Safe for TTS 2.0.[/b] No code written on objects and no Global script needed. Importing a map from someone else can't run their scripts. [*][b]Your table is safe.[/b] Objects are packed by position, so the table and its extensions never end up in a map bag. [*][b]Copy[/b] (art + size + all objects) and [b]Copy art[/b] (art + size, empty map). [*][b]DO NOT PACK list:[/b] drop any object on the small plate to keep it out of your maps. [*][b]Clear labels[/b] and tooltips in the menu instead of mystery letters. [/list] [hr] [h1]Usage[/h1] [olist] [*]Press [b]Init[/b] on the hub. The first time, give the two bags that appear the [b]same name[/b] and press Init again. [*]Menu → [b]New[/b]. Rename the token (keep [b]SBx_[/b] in front), give it your map image and drop it on the [b]small plate[/b]. [*]Put your terrain and props on the big plate, then press [b]Pack[/b]. [*]Press [b]BUILD[/b] to bring everything back exactly where it was. [/olist] [list] [*][b]Link[/b] maps together: drop a link token on another map's small plate to make a door, stair or portal. [*][b]Export[/b] a map into an [b]OWx_[/b] bag and take it to another table. Drop the bag on the small plate to import it. [/list] A full illustrated guide (PDF) is included on the table. [b]Please read the change notes for updates and tweaks.[/b] [hr] [h1]Before you update[/h1] [list] [*][b]Save a backup[/b] of your game first. [*]Maps from older versions are upgraded automatically the first time you open them. [*]If a map was left [i]built[/i] in an old save, press [b]CLR[/b] or [b]Pack[/b] once to finish the upgrade. [*]Maps exported from 3.0 import only into One World 3.0. [*]Requires [b]Tabletop Simulator 2.0[/b] or newer. [/list] [hr] [h1]Credits[/h1] One World has passed through many hands. This version would not exist without them: [list] [*][b]TattleTale[/b] - the original creator of One World. Without TattleTale this tool would not exist. [*][b]Саппортиец[/b] - for [i]One World Recycled[/i] and [i]2.0[/i]. Version 3.0 is built on his code. [*][b]ColColonCleaner[/b] - for [i]One World Revived[/i]. We tested against it and compared with what already worked. [*][b]Lily[/b] - for [i]The Kraken Table[/i], the table One World 3.0 was built and tested on. [/list] [i]One World 3.0 was coded with AI assistance and tested in game by raultiberiu.[/i] [hr] [h1]Feedback[/h1] Found a bug? Leave a comment with what you pressed and the last chat messages. One World always tells you in chat what it just did. [b]Have fun, and may your dungeons always pack cleanly.[/b]",
+      "thumbnail": "https://images.steamusercontent.com/ugc/11812048756205332611/A285ACCA9135BB19E63B72B5D0294469D3483A09/",
+      "preview": "https://images.steamusercontent.com/ugc/11812048756205332611/A285ACCA9135BB19E63B72B5D0294469D3483A09/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "Origin Story"
+      ],
+      "created_at": "2026-12-20T10:12:53+00:00",
+      "found_at": "2026-12-21T22:06:33.940879+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3859990643",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3859990643",
+      "title": "Starry Arcane - 6 Player MTG Commander Table",
+      "creator": "",
+      "description": "STARRY ARCANE by C-Mon A 6-seat Commander table for Magic: The Gathering. 8-Player version coming soon.... More animations will be dropped as well as a more sleek play matt styles. First load will be heavy and after that should load in fast each time. **Why I made this** Starry Arcane turned into a passion project. After I moved away from my best friend, I wanted something we could still do together, and Magic became our thing. This table is how we play. Now he and the rest of our friends can sit down together from anywhere, and the distance doesn't feel so far. I hope it brings your group together too. If it does, I'd love to hear about it in the comments. HOW TO START 1. Click a free seat 2. Press MENU on your rail 3. Pick how you want to play THREE WAYS TO PLAY - Free mode: the table only does what you press - Mentor: a guide explains each step - Mentor + Judge: the table also checks the rules ABOUT THE JUDGE - Still being fully tested - Most of it works well - If it stops something your card allows, press \"A card allows it\" - Want no rule checks? Use Free mode FEATURES - 13 hand-built scenes - Dice towers, deck boxes and a rising centerpiece - Import decks from Moxfield - Mini games between turns -Clean scripts: the table removes known self-copying TTS scripts from objects you bring in, so your saves stay clean. Made by C-Mon. Please don't reupload. - Starry Arcane is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC. - Card images and data from Scryfall. Card art belongs to its artists. - Not affiliated with Scryfall, Moxfield or Berserk Games. - Free, always. Provided as is, with no warranty.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/15518576295332093054/5C4BBEEF19BB2EF50DF4CA47B61997FE2BBAAD36/",
+      "preview": "https://images.steamusercontent.com/ugc/15518576295332093054/5C4BBEEF19BB2EF50DF4CA47B61997FE2BBAAD36/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "My Little Scythe",
+        "Red Rising"
+      ],
+      "created_at": "2026-12-20T21:00:59+00:00",
+      "found_at": "2026-12-21T22:06:33.940879+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3860083499",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3860083499",
+      "title": "Pink's Customs - Marvel Champions",
+      "creator": "",
+      "description": "Home for my custom heroes for Marvel Champions: The Card Game",
+      "thumbnail": "https://images.steamusercontent.com/ugc/15421137244828726392/B9FE9D63A3618421CDBACC3F5480DE31C88847A8/",
+      "preview": "https://images.steamusercontent.com/ugc/15421137244828726392/B9FE9D63A3618421CDBACC3F5480DE31C88847A8/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-20T23:51:49+00:00",
+      "found_at": "2026-12-21T22:06:33.940879+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3860224786",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3860224786",
+      "title": "Cuerda Rota: La Cisterna",
+      "creator": "",
+      "description": "Un juego de mesa cooperativo para 2 a 4 personas. Ustedes son autómatas de cuerda que bajan a un reloj gigante inundado para sacar a los bichos que se metieron. Al final los espera el jefe. Qué trae • 12 autómatas de 6 clases. Cada uno tiene su rasgo y una habilidad definitiva • 24 habilidades que se combinan entre sí con enlaces • 6 tipos de bicho y 2 jefes, con su propio mazo de cartas de furia • 12 planos del mapa: cada partida empieza distinta • Un reglamento rápido de 12 páginas y un manual completo, los dos sobre la mesa Cómo empezar Siéntense en un color y toquen ELEGIR debajo de un autómata. La mesa arma el mapa, reparte los bichos y dice a quién le toca. En su primera partida, cambien el botón «Plano: al azar» al plano 1: no tiene rejas. También se puede jugar a solas, controlando 2 autómatas. Está en pruebas (versión 0.7). Si algo no se entiende o se siente injusto, dejen su comentario: sirve mucho. Juego original, gratuito y sin fines de lucro.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/13620332100986963260/CE308F57C54C8420E2A53318FB78C6AEDB63A42C/",
+      "preview": "https://images.steamusercontent.com/ugc/13620332100986963260/CE308F57C54C8420E2A53318FB78C6AEDB63A42C/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-12-21T06:10:27+00:00",
+      "found_at": "2026-12-21T22:06:33.940879+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3860253736",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3860253736",
+      "title": "魏玛：民主之战 | Weimar: The Fight for Democracy [简体中文 · AI 汉化]",
+      "creator": "",
+      "description": "[b]《魏玛：民主之战》简体中文模组｜非官方 AI 汉化[/b] [b]汉化内容[/b] [list] [*]170 张卡牌、主版图、政府和四党面板、标记、玩家辅助与剧本计分表。 [*]桌面右上角有 40 页中文规则书和 6 页速查。鼠标悬停在书页上，按 Page Up 或 Page Down 翻页。 [*]按印刷牌号重排时间线牌堆，修复重复牌面、缺牌和部分开局脚本引用。支持四个剧本的开局设置。 [/list] [b]开局方法[/b] 先按颜色入座。红色为社民党 SPD，蓝色为中央党 Z，粉色为共产党 KPD，白色为国家人民党 DNVP。 在桌面左上角选择剧本并点击「开始游戏」。脚本随机安排座次并准备牌堆和标记，随后按聊天提示依次放置起始党部。选「手动设置」仅隐藏菜单。 [b]翻译与勘误[/b] 本模组由 AI 翻译、排版并辅助校对，部分原版例图和符号保留英文。译文可能有误，遇到歧义请以英文原版规则及官方勘误为准。若有错误可在评论指出。 [b]鸣谢[/b] 感谢 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3711545526]andrenn87 的 Weimar: The Fight for Democracy[/url]，本版以其零售印刷版桌面、卡图和组件为基础。 感谢 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3724238490]gaojln 的《卡牌汉化 Weimar: The Fight for Democracy》[/url]，为中文措辞、剧本辅助和开局菜单提供了参考。 也感谢 gc2-2 制作基础模组，以及所有参与整理和分享的玩家。 原作设计 Matthias Cramer，插画与平面设计 Christian Opperer。游戏、插画与原模组内容归各自权利人所有。本模组为非官方玩家汉化，喜欢这款游戏请支持正版。 [b]Simplified Chinese · Unofficial AI translation[/b] Includes Chinese cards, boards, rules and scripted setup for four scenarios. Thanks to andrenn87, gaojln and gc2-2 for their work on the original mods.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/16732949528004352926/66218B54793A29C7A4EE7C798577EA8B0108479C/",
+      "preview": "https://images.steamusercontent.com/ugc/16732949528004352926/66218B54793A29C7A4EE7C798577EA8B0108479C/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-12-21T07:54:16+00:00",
+      "found_at": "2026-12-21T22:06:33.940879+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3860261061",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3860261061",
+      "title": "Secret Hitler Expansion - Community Sets Edition",
+      "creator": "",
+      "description": "Play with the familiar 60 abilities or build your own deck before the first election. This standalone community fork of [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1722851473]Sionar and Piggy’s expansion[/url] includes the full table for 5–10 players. [h2]How to play[/h2] [olist] [*]The host subscribes and loads [b]Secret Hitler Expansion - Community Sets Edition[/b] from Games → Workshop. Everyone else joins the lobby. [*]Find [b]Community Sets[/b] beside the reference cards and click [b]Open album[/b]. [*]For the original deck, leave the defaults alone. To add [b]Dekko’s Set[/b], open its tab and click [b]Set OFF[/b] to turn it on. [*]Press [b]Start[/b] or [b]Start Draft[/b]. With a normal three-ability deal, keep two and return one before the first vote. [/olist] [h2]What’s included[/h2] [list] [*][b]Dekko’s Set[/b] adds 10 abilities, 2 artifacts and their effects. Try Oracle to see and swap upcoming policies, or Wager to bet on the government’s next policy. [*][b]Deck selection[/b] lets the host and promoted players mix 60 Standard abilities, 45 Players cards and community cards using IN and OUT. [*][b]Card Wall and Field Guide[/b] let each player browse privately. Use Show sets to choose which previews appear on the table. [*][b]SH Expansion Tool → Page 2[/b] has controls for nine new abilities. Resolve Testament, Last Will and the two new artifacts by hand. For a manually edited deck, turn Deck check OFF before setup. [/list] See [b]Notebook → Community Sets[/b] for setup and timing. For multiplayer stats, Sionar’s SHStats service receives seated Steam names and IDs. Hosts and promoted players can record results. Solo and Hotseat keep playtest data local. [h2]Create a set[/h2] [b]Have an idea?[/b] Try the [url=https://github.com/CoryZGithub/sh-expansion/blob/master/MAKE_A_SET.md]three-step card guide[/url] or suggest a card in the comments. [b]Building in Tabletop Simulator?[/b] No GitHub account or Workshop upload needed. [olist] [*]Load this table and save an untouched copy as [b]Before[/b]. [*]Add your cards and scripts. Save the undealt table in a new slot as [b]After[/b]. [*]Privately send Dekko both .json saves, your new artwork and credits, and a short note on what changed and how to test it. [url=https://github.com/CoryZGithub/sh-expansion/blob/master/MAKE_A_SET.md#send-a-set-made-in-tabletop-simulator]How to find and send the files[/url] [/olist] Dekko will test the changes against the latest table. Approved sets appear here as optional album tabs, off by default. [b]Prefer GitHub?[/b] Follow the [url=https://github.com/CoryZGithub/sh-expansion/blob/master/sets/CREATING.md]creator guide[/url] and [url=https://github.com/CoryZGithub/sh-expansion/blob/master/CONTRIBUTING.md#send-changes-back]submit a pull request[/url]. [h2]Credits[/h2] Based on Sionar and Piggy’s expansion and Lost Savage’s Consolidator Edition. This branch is maintained separately. The original Workshop item remains available. [url=https://www.secrethitler.com/]Secret Hitler[/url] was designed by Max Temkin, Mike Boxleiter and Tommy Maranges, with illustrations by Mackenzie Schubert. The game and this adaptation are shared under [url=https://creativecommons.org/licenses/by-nc-sa/4.0/]CC BY-NC-SA 4.0[/url]. Third-party artwork belongs to its respective creators. See Notebook → Credits, [url=https://github.com/CoryZGithub/sh-expansion/blob/master/assets/abilities/art/anime/README.md]ability art credits[/url] and [url=https://github.com/CoryZGithub/sh-expansion/blob/master/sets/legacy/Sources.md]additional card credits[/url].",
+      "thumbnail": "https://images.steamusercontent.com/ugc/12221934218400037142/C28D9839C54BD00422FC7395FCDE3155E04004BD/",
+      "preview": "https://images.steamusercontent.com/ugc/12221934218400037142/C28D9839C54BD00422FC7395FCDE3155E04004BD/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "Origin Story",
+        "Stamp Swap"
+      ],
+      "created_at": "2026-12-21T08:18:41+00:00",
+      "found_at": "2026-12-21T22:06:33.940879+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3860415411",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3860415411",
+      "title": "Krieg's Iron Warriors Collection",
+      "creator": "",
+      "description": "The many iron warrior models ive collected over my time playing warhammer.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/16481778842397907386/4547AF7641B1CA266E57B1EF7579292C36B23794/",
+      "preview": "https://images.steamusercontent.com/ugc/16481778842397907386/4547AF7641B1CA266E57B1EF7579292C36B23794/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-21T14:48:36+00:00",
+      "found_at": "2026-12-21T22:06:33.940879+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3860424610",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3860424610",
+      "title": "(TCG) Trickcal Great Snack War",
+      "creator": "",
+      "description": "ORIGINAL GAME CREATED BY https://x.com/SwarmOfRipper Translation of the cards and manual done by me The first two packs are included, card list (korean): https://docs.google.com/spreadsheets/d/15Z-xeK_8D4gZ7Ygz1IHhKg9E04fEf2qqB9zWuVGSVDA/edit?gid=0#gid=0 manual: https://drive.google.com/file/d/1M4YMDkY16PnxGJIMvs9YbXxyUZxwbELt/view?usp=drive_link made using legacy version",
+      "thumbnail": "https://images.steamusercontent.com/ugc/13494696758658333675/9F3716391B190B030F7F6E5D6BB451989D2C2F12/",
+      "preview": "https://images.steamusercontent.com/ugc/13494696758658333675/9F3716391B190B030F7F6E5D6BB451989D2C2F12/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "Origin Story"
+      ],
+      "created_at": "2026-12-21T15:04:46+00:00",
+      "found_at": "2026-12-21T22:06:33.940879+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3860542997",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3860542997",
+      "title": "Hearthstone x MTG Set Cube",
+      "creator": "",
+      "description": "A full Magic the Gathering set inspired by Hearthstone, made by yours truly to celebrate Hearthstone's 10th Anniversary! Play iconic Hearthstone cards like Flamewreathed Faceless, Millhouse Manastorm, Zephrys and Zilliax! And Duskfallen Aviana I guess. Featuring: • [B]A full draftable MTG set with over 280 unique cards[/B], made with care and following the design principles of real MTG sets. • [B]New mechanics from Hearthstone[/B], like Heroes and Weapons! • [B]A pack generator[/B] to help accelerate the drafting process. • [B]A hand-written guide with everything you need to play the set[/B], both for experienced and new MTG players: explanation of the set and its mechanics, clarifications of interactions and keywords, ways to draft a set, and even breakdowns on card choices that will make you go [i]\"Huh. Cool, I guess.\"[/i] !!! • A selection of [B]Hearthstone music[/B] to feel just like in the Tavern. • And a bunch more! I hope you enjoy playing the set and reliving some Hearthstone fun times! If you have any feedback on the set, from balance to cards you feel are missing or that should be removed - anything!-, you're more than welcome to post it in the comments, and I would be delighted to hear it. :) ------------ Extra Credits: ------------ - MegaTHEshkaF for their fixed Music Box and base music chip: https://steamcommunity.com/sharedfiles/filedetails/?id=3292567962 - SleepyTheSlimeKing for the original Music Box: https://steamcommunity.com/sharedfiles/filedetails/?id=3114355269 - Niichan's Girl for their MTG Mystery Booster Generator: https://steamcommunity.com/sharedfiles/filedetails/?id=2023923228 - giantweevil for their MSE Importer (you have no idea how painful getting the cards with names would have been without this): https://steamcommunity.com/sharedfiles/filedetails/?id=2551006084 - Worm for their Red Dragon Inn's floor, used here for extra tavern vibes: https://steamcommunity.com/sharedfiles/filedetails/?id=3205651982 - And Magic Set Editor, which I used to make and manage the set. ----------- No AI was used in this project whatsoever. This was all (painfully) done by myself.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/17415569490190111016/3EAA99D0CB081A22C2ECD3573383C1CD09204CF7/",
+      "preview": "https://images.steamusercontent.com/ugc/17415569490190111016/3EAA99D0CB081A22C2ECD3573383C1CD09204CF7/",
+      "keywords": [
+        "Origin Story",
+        "Red Rising"
+      ],
+      "created_at": "2026-12-21T18:20:23+00:00",
+      "found_at": "2026-12-21T22:06:33.940879+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3860597889",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3860597889",
+      "title": "Mazansi Monopoly (Rand Edition) (Original) -HD Version-",
+      "creator": "",
+      "description": "Made by Vipe",
+      "thumbnail": "https://images.steamusercontent.com/ugc/15530291597881683111/23DFACEE9AD07735E2A722D6055CCDD3FE2339B4/",
+      "preview": "https://images.steamusercontent.com/ugc/15530291597881683111/23DFACEE9AD07735E2A722D6055CCDD3FE2339B4/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-12-21T19:52:53+00:00",
+      "found_at": "2026-12-21T22:06:33.940879+00:00",
+      "is_new": true
+    },
+    {
       "id": "3858684098",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858684098",
       "title": "XeroX501 | Pocket Player XL & Cartridge Builder",
@@ -126,7 +304,7 @@
       ],
       "created_at": "2026-12-19T06:13:25+00:00",
       "found_at": "2026-12-20T18:29:23.668961+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3858734769",
@@ -142,7 +320,7 @@
       ],
       "created_at": "2026-12-19T08:36:38+00:00",
       "found_at": "2026-12-20T18:29:23.668961+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3859106110",
@@ -157,7 +335,7 @@
       ],
       "created_at": "2026-12-19T18:34:55+00:00",
       "found_at": "2026-12-20T18:29:23.668961+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3859137470",
@@ -172,7 +350,7 @@
       ],
       "created_at": "2026-12-19T19:20:50+00:00",
       "found_at": "2026-12-20T18:29:23.668961+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3859140317",
@@ -187,7 +365,7 @@
       ],
       "created_at": "2026-12-19T19:24:47+00:00",
       "found_at": "2026-12-20T18:29:23.668961+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3859271209",
@@ -202,7 +380,7 @@
       ],
       "created_at": "2026-12-19T22:40:07+00:00",
       "found_at": "2026-12-20T18:29:23.668961+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3859288411",
@@ -219,7 +397,7 @@
       ],
       "created_at": "2026-12-19T23:09:13+00:00",
       "found_at": "2026-12-20T18:29:23.668961+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3859288800",
@@ -235,7 +413,7 @@
       ],
       "created_at": "2026-12-19T23:09:56+00:00",
       "found_at": "2026-12-20T18:29:23.668961+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3859401427",
@@ -250,7 +428,7 @@
       ],
       "created_at": "2026-12-20T03:20:11+00:00",
       "found_at": "2026-12-20T18:29:23.668961+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3859467887",
@@ -266,7 +444,7 @@
       ],
       "created_at": "2026-12-20T06:06:49+00:00",
       "found_at": "2026-12-20T18:29:23.668961+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3859584931",
@@ -281,7 +459,7 @@
       ],
       "created_at": "2026-12-20T10:34:50+00:00",
       "found_at": "2026-12-20T18:29:23.668961+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3859664270",
@@ -297,7 +475,7 @@
       ],
       "created_at": "2026-12-20T12:58:37+00:00",
       "found_at": "2026-12-20T18:29:23.668961+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3858530907",
