@@ -1,6 +1,6 @@
 {
   "scan": {
-    "completed_at": "2026-12-21T22:06:42.974338+00:00",
+    "completed_at": "2026-12-22T20:26:45.748992+00:00",
     "initialized": true,
     "baseline_keywords": [
       "Apiary",
@@ -68,15 +68,15 @@
     },
     "historical_pages_checked": 1,
     "sort": "mostrecent",
-    "started_at": "2026-12-21T22:06:33.940879+00:00",
+    "started_at": "2026-12-22T20:26:37.495486+00:00",
     "window_days": 7,
-    "created_after": 1797618569,
-    "created_before": 1797890793,
+    "created_after": 1797718002,
+    "created_before": 1797971197,
     "keywords_scanned": 29,
     "results_per_page": 50,
     "baseline_at": "2026-10-16T23:00:04.157499+00:00",
-    "last_successful_scan": "2026-12-21T22:06:42.974338+00:00",
-    "new_items_added": 11,
+    "last_successful_scan": "2026-12-22T20:26:45.748992+00:00",
+    "new_items_added": 4,
     "older_unseen_items_rejected": 0,
     "unavailable_items_rejected": 0
   },
@@ -113,6 +113,70 @@
   ],
   "items": [
     {
+      "id": "3860757202",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3860757202",
+      "title": "MCCG Planet Crackers",
+      "creator": "",
+      "description": "The result of a 2 day long game jam to create a CCG based on Dominion. This was my girlfriend's entry into the game jam. You can see this game played on youtube, here: https://youtu.be/J2J9lqaq3tg Rules: Build a deck of 12 assets, with a maximum of one copy of each card. Choose 2 to start in play, then shuffle the remaining into a face-down deck. Each player gets 4 more assets starting in play, at random. Each player also has a Material Deck. The material deck is shuffled, and each player draws 5 cards. On your turn, choose one of your assets that you haven't chosen so far this turn, and play materials with E values equal to the asset's cost, or more. When you do, get the effect of that asset, once per time your played materials were able to pay its cost. After resolving all of the asset's effects, discard the materials you played to pay its cost. Continue activating assets in this way until you decide to pass your turn. At the end of your turn, discard your hand, then draw a new hand of 5 cards. If you ever need to draw a card while your deck is empty, shuffle your discard pile to form a new deck first. When an Asset says it makes a number of C that is a number of Cracks in the planet. When activating an Asset that makes cracks, first choose an Available material in the centre of the table. The topmost row is always available. The second row is only available if at least one pile in the top row is empty. The third row is only available if at least one pile in the second row is empty. After you finish resolving each effect of an asset, spend the total amount of cracks you made to gain cards from the chosen pile. The cost of each material is shown at the top of the card. When you gain an asset, move a copy of it from the centre to your discard pile. Keywords: Some assets have a number of keywords on them: Fixed. When you activate a fixed asset, only get its effect once. Assembly. When an asset with Assembly is put into play, put the shown number of Delay Counters on the asset, represented by any token. Any card with Delay Counters on them (regardless of it they had the assembly keyword) is treated as if it has none of it's usual text, and instead read, \"1E: Remove a delay counter from this card.\" Every time a material leaves the supply, add it's Crack cost to the tracker. When the tracker reaches 75 or more Cracks, the game ends, immediately.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/15911663005222511499/B6716783ECFEFF7D2405938850E041C9BA240CDB/",
+      "preview": "https://images.steamusercontent.com/ugc/15911663005222511499/B6716783ECFEFF7D2405938850E041C9BA240CDB/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-22T00:57:43+00:00",
+      "found_at": "2026-12-22T20:26:37.495486+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3860788487",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3860788487",
+      "title": "Custom Unmatched Fighter Red and The Eggs",
+      "creator": "",
+      "description": "",
+      "thumbnail": "https://images.steamusercontent.com/ugc/16533824720558980302/A1550EF60B96271A889C03ACA6416249F53F4BA7/",
+      "preview": "https://images.steamusercontent.com/ugc/16533824720558980302/A1550EF60B96271A889C03ACA6416249F53F4BA7/",
+      "keywords": [
+        "Red Rising"
+      ],
+      "created_at": "2026-12-22T02:22:15+00:00",
+      "found_at": "2026-12-22T20:26:37.495486+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3861154757",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3861154757",
+      "title": "Check Skate",
+      "creator": "",
+      "description": "Chess on Ice - A light hokcey game for two (Just opened to playtesting. Feedback welcome!)",
+      "thumbnail": "https://images.steamusercontent.com/ugc/16513313175215730611/6EE99C2B3B8C897275B7EE09DE3A22AB3EE0328C/",
+      "preview": "https://images.steamusercontent.com/ugc/16513313175215730611/6EE99C2B3B8C897275B7EE09DE3A22AB3EE0328C/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities"
+      ],
+      "created_at": "2026-12-22T17:17:32+00:00",
+      "found_at": "2026-12-22T20:26:37.495486+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3861162530",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3861162530",
+      "title": "Scoundrel [Automated] (EN/PT-BR)",
+      "creator": "",
+      "description": "Automated version of Scoundrel for Tabletop Simulator, with custom pixel art, an interactive tutorial, and English / Português-BR support. How the game works: Scoundrel is a solo roguelike card game played with a 44-card deck (no Jokers, Red Face Cards, or Red Aces) and 20 HP. Each room deals 4 cards. You have to deal with 3 of them, and the 4th carries over to the next room: - Spades & Clubs are Monsters (2-10, J=11, Q=12, K=13, A=14). - Diamonds (2-10) are Weapons. They reduce monster damage, but after killing a monster, a weapon can only be used on weaker monsters. - Hearts (2-10) are Health Potions (max 20 HP, only 1 potion heals per room). Before touching any card in a room, you can flee to put all 4 cards on the bottom of the deck, just not twice in a row. Survive the whole deck to win (your score is your remaining HP). If you die, your score is negative based on the monsters left in the dungeon. Everything is handled automatically on the board (damage, weapon limits, room transitions, fleeing, scoring), and you can switch between English and PT-BR or play the tutorial anytime. Original game by Zach Gage & Kurt Bieg. Rules: https://www.scoundrelcardgame.com/how-to-play",
+      "thumbnail": "https://images.steamusercontent.com/ugc/13272384239090028359/A66F0520BDC6A8B9B5372CF38AE98417A1DF2E1D/",
+      "preview": "https://images.steamusercontent.com/ugc/13272384239090028359/A66F0520BDC6A8B9B5372CF38AE98417A1DF2E1D/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "Origin Story",
+        "Red Rising"
+      ],
+      "created_at": "2026-12-22T17:30:46+00:00",
+      "found_at": "2026-12-22T20:26:37.495486+00:00",
+      "is_new": true
+    },
+    {
       "id": "3858407990",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3858407990",
       "title": "Battle for Giardinia",
@@ -127,7 +191,7 @@
       ],
       "created_at": "2026-12-18T19:49:21+00:00",
       "found_at": "2026-12-21T22:06:33.940879+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3859573684",
@@ -144,7 +208,7 @@
       ],
       "created_at": "2026-12-20T10:12:53+00:00",
       "found_at": "2026-12-21T22:06:33.940879+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3859990643",
@@ -162,7 +226,7 @@
       ],
       "created_at": "2026-12-20T21:00:59+00:00",
       "found_at": "2026-12-21T22:06:33.940879+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3860083499",
@@ -177,7 +241,7 @@
       ],
       "created_at": "2026-12-20T23:51:49+00:00",
       "found_at": "2026-12-21T22:06:33.940879+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3860224786",
@@ -192,7 +256,7 @@
       ],
       "created_at": "2026-12-21T06:10:27+00:00",
       "found_at": "2026-12-21T22:06:33.940879+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3860253736",
@@ -207,7 +271,7 @@
       ],
       "created_at": "2026-12-21T07:54:16+00:00",
       "found_at": "2026-12-21T22:06:33.940879+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3860261061",
@@ -225,7 +289,7 @@
       ],
       "created_at": "2026-12-21T08:18:41+00:00",
       "found_at": "2026-12-21T22:06:33.940879+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3860415411",
@@ -240,7 +304,7 @@
       ],
       "created_at": "2026-12-21T14:48:36+00:00",
       "found_at": "2026-12-21T22:06:33.940879+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3860424610",
@@ -257,7 +321,7 @@
       ],
       "created_at": "2026-12-21T15:04:46+00:00",
       "found_at": "2026-12-21T22:06:33.940879+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3860542997",
@@ -273,7 +337,7 @@
       ],
       "created_at": "2026-12-21T18:20:23+00:00",
       "found_at": "2026-12-21T22:06:33.940879+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3860597889",
@@ -288,7 +352,7 @@
       ],
       "created_at": "2026-12-21T19:52:53+00:00",
       "found_at": "2026-12-21T22:06:33.940879+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3858684098",
