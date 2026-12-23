@@ -1,6 +1,6 @@
 {
   "scan": {
-    "completed_at": "2026-12-22T20:26:45.748992+00:00",
+    "completed_at": "2026-12-23T19:59:01.687020+00:00",
     "initialized": true,
     "baseline_keywords": [
       "Apiary",
@@ -68,15 +68,15 @@
     },
     "historical_pages_checked": 1,
     "sort": "mostrecent",
-    "started_at": "2026-12-22T20:26:37.495486+00:00",
+    "started_at": "2026-12-23T19:58:55.679591+00:00",
     "window_days": 7,
-    "created_after": 1797718002,
-    "created_before": 1797971197,
+    "created_after": 1797798405,
+    "created_before": 1798055935,
     "keywords_scanned": 29,
     "results_per_page": 50,
     "baseline_at": "2026-10-16T23:00:04.157499+00:00",
-    "last_successful_scan": "2026-12-22T20:26:45.748992+00:00",
-    "new_items_added": 4,
+    "last_successful_scan": "2026-12-23T19:59:01.687020+00:00",
+    "new_items_added": 10,
     "older_unseen_items_rejected": 0,
     "unavailable_items_rejected": 0
   },
@@ -113,6 +113,164 @@
   ],
   "items": [
     {
+      "id": "3860732635",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3860732635",
+      "title": "World of Warcraft Miniature Game HD+",
+      "creator": "",
+      "description": "[b]Features:[/b] HD cards Complete WoW minis content + Fanmade. Figures with HP/Tick Bars. Figures and their cards highlight each other. Automated dice roller. 12 Premade decks (Warbands). 3D Maps. [b]Future update:[/b] More official maps. More premade decks. PvE Content + Campaign. Check out my WoW TCG Campaign here: https://steamcommunity.com/sharedfiles/filedetails/?id=3576903477",
+      "thumbnail": "https://images.steamusercontent.com/ugc/13012689603322794822/D9D5F8774A273FF357EB9291AF5E36677E9E7E1C/",
+      "preview": "https://images.steamusercontent.com/ugc/13012689603322794822/D9D5F8774A273FF357EB9291AF5E36677E9E7E1C/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-22T00:01:23+00:00",
+      "found_at": "2026-12-23T19:58:55.679591+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3861370143",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3861370143",
+      "title": "Kaiju Clash",
+      "creator": "",
+      "description": "Kaiju Clash is a 2 player tactical strategy game where you engage in 3 on 3 kaiju battles! Discover wild combos and use them to defeat your opponent! Featuring: - 30+ kaiju, each with entirely unique playstyles and abilities - Upgrades, used to enhance kaiju and make them even stronger - Consumable items that give you a leg up on your opponent - A tile based board that ensures no two games will ever be the same - A dice based stat system to help keep track of all those numbers Have fun and be creative, your victory relies on crafting the best team possible! ---------------------------------------------------------------------------------------------- Please leave a comment or email crowbranchgames@gmail.com and tell me what you thought, your feedback is greatly appreciated! Rules: https://docs.google.com/document/d/1k33MT__Mhpio25WmVHMbJcO_7_-WlSQcu21S6koe0LM/edit?tab=t.0 (Also found in game)",
+      "thumbnail": "https://images.steamusercontent.com/ugc/15378264489632747126/7A7AEA5CDAB9CB493AC162056AC44EDDCAB67334/",
+      "preview": "https://images.steamusercontent.com/ugc/15378264489632747126/7A7AEA5CDAB9CB493AC162056AC44EDDCAB67334/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities"
+      ],
+      "created_at": "2026-12-22T23:53:44+00:00",
+      "found_at": "2026-12-23T19:58:55.679591+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3861378576",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3861378576",
+      "title": "Roll of Ruin Tabletop",
+      "creator": "",
+      "description": "ROLL OF RUIN TABLETOP Made by Retrogamingdad Roll of Ruin Tabletop is the Tabletop Simulator edition of Roll of Ruin: Battle for Dominance, a co-op dice battler for 1-4 players. Gather your heroes, face five Bosses in campaign order, and try to bring down Grimtooth Unbound before your armies run out of dice. PLAYERS: 1-4 (solo players can run AI allies) PLAYTIME: about 15-30 minutes per battle; a full 5-Boss campaign is an evening of play DIFFICULTY: Medium WHAT'S ON THE TABLE - Painted Boss boards for all 5 Bosses (Grimtooth, Mirelda, Ironclad, Vesper and Grimtooth Unbound), each with an enraged board that swaps in at Phase 2 - Hero mats for the Red, Yellow, Green and Blue seats, with Fighter, Wizard and Druid class cards - 7 upgrade cards for the campaign, 12 Daily Challenge cards, status tokens and trays - Rounded dice that really roll, plus a purple intent die, the Boss pool dice and black Clash dice - Reference cards: Round & Boss Turn, Solo AI Allies, Options, Campaign track and the Legacy Sheet HOW IT PLAYS Each round the Boss reveals its intent. Heroes take turns committing 3, 4 or 5 dice and choosing a Basic Attack or a class ability that matches their roll. Then the Boss strikes back. Boss HP is your army: lose all your dice and your hero is out. Beat the Boss to draft an upgrade for the whole party and move on to the next chapter. OPTIONAL MODES (switches on the helper panel) - Grand Armies: the original 40-dice game for longer, epic fights - Clash: the Boss rolls 2d6 against each damage total; a lower roll misses - Daily Challenge: one of 12 challenge cards each day, with a star goal - Legacy campaign: Scars, Titles, Unlocks and a Hall of Fame, saved with the table THE ROLL OF RUIN HELPER An optional panel on the right of the screen rolls and reads the dice, plays AI allies, runs the Boss turn, announces phases and deals the upgrade draft. Everything can also be played by hand with the Notebook rules (Rules, Solo AI, Daily & Legacy tabs). CONTROLS - Setup panel on the table: Heroes, Boss, Mode, SET UP FIGHT, NEW CAMPAIGN - Roll of Ruin Helper panel (right side of the screen): Roll Intent, Commit 3 / 4 / 5, abilities, Lucky Die, AI turn, Run AI allies, Boss Turn, Draft Upgrade, Legacy Sheet - Standard Tabletop Simulator controls for moving, flipping and rolling Not yet on this table: the rulebook's Loot, Ultimates, Rage meter, Minions and Wager modules. Made by Retrogamingdad",
+      "thumbnail": "https://images.steamusercontent.com/ugc/12440727821372211618/3DC1AB0D1C533B5E0A6A21614E2E4F790BA14175/",
+      "preview": "https://images.steamusercontent.com/ugc/12440727821372211618/3DC1AB0D1C533B5E0A6A21614E2E4F790BA14175/",
+      "keywords": [
+        "Origin Story",
+        "Red Rising",
+        "Rolling Realms",
+        "Stamp Swap"
+      ],
+      "created_at": "2026-12-23T00:13:05+00:00",
+      "found_at": "2026-12-23T19:58:55.679591+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3861399991",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3861399991",
+      "title": "SETI + Space Agencies PT-BR (automatizado, solo e 2 a 4 jogadores)",
+      "creator": "",
+      "description": "SETI + Space Agencies em português, com automação Versão em português do Brasil feita por fã, para jogar solo contra o Rival ou de 2 a 4 jogadores. Passe o mouse sobre uma carta para ler o texto em português. O que o jogo faz sozinho • Preparação da mesa, com escolha das espécies que entram no sorteio • Turnos, rodadas, renda e pontuação final • Mover, lançar, orbitar e pousar sondas, com custos e bônus • Varredura, pesquisa de tecnologia e análise de dados • Efeitos das cartas, missões e gatilhos • As 8 espécies alienígenas e as 11 agências • Rival no modo solo, com 5 dificuldades Como começar • Cada jogador senta em uma cor • Marque se quer Space Agencies e agências, e clique em Iniciar • No solo, escolha a dificuldade • Coloque primeiro a agência e depois as 2 cartas de início rápido Ainda é manual • A carta Not a Planet Since 2006 (Plutão) • O gatilho da Gateway to Mars para cartas que citam \"Mars\" em itálico • Na agência Helion, separar a tecnologia guardada • Na agência Orbital, usar os 2 movimentos em sondas diferentes Encontrou um erro? Comente com o nome da carta ou da espécie, quantos jogadores eram e, se puder, um print. Créditos • Baseado no mod SETI + Space Agencies (ENG), de M. Dam e ffedericoni • Esse mod, por sua vez, foi feito a partir do mod alemão-inglês de Rebe • SETI: Search for Extraterrestrial Intelligence, de Tomáš Holek, publicado pela Czech Games Edition • Tradução e automação: Raphael, com ajuda de IA Projeto de fã, gratuito e sem ligação com as editoras. Todos os direitos do jogo são dos seus donos. Se gostar, compre o jogo original.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/11439786385252786327/BC35D0E93FEF572177D24FC4828C92E8F68156B4/",
+      "preview": "https://images.steamusercontent.com/ugc/11439786385252786327/BC35D0E93FEF572177D24FC4828C92E8F68156B4/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-12-23T01:09:46+00:00",
+      "found_at": "2026-12-23T19:58:55.679591+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3861446319",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3861446319",
+      "title": "Farkle (10,000) - Scripted, 1-6 Players + Computer Opponents",
+      "creator": "",
+      "description": "The classic dice game, with scripted commands. Roll six dice, set aside scorers, and push your luck. Bank your points or lose them all to a Farkle! - Automatic scoring with a live scoring and previous turn breakdowns - Double-click, drag, or right-click dice to set them aside - Hot Dice, Farkle alerts, and a results screen - Stuck or tilted dice re-roll automatically; rolled numbers are protected :p - Optional rules: game length, computer opponents (1-3), 500-point opening, piggybacking - Four table felts - 1-6 players Host presses New Game to start. Players pick a seat color to play.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/18350257845406250332/34F2EC9BBA3F9F92845BC99A20A34C2103D4FB99/",
+      "preview": "https://images.steamusercontent.com/ugc/18350257845406250332/34F2EC9BBA3F9F92845BC99A20A34C2103D4FB99/",
+      "keywords": [
+        "Rolling Realms"
+      ],
+      "created_at": "2026-12-23T03:16:33+00:00",
+      "found_at": "2026-12-23T19:58:55.679591+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3861490137",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3861490137",
+      "title": "18EB",
+      "creator": "",
+      "description": "NOTE: Version 1.1 I cannot found version 2.0 file so use 1.0 file In dropbox and 1,1 rule to fixed this mod. all file is upadated again. Following is designer and old updater note Designed by Michael Carter, Jeremy Long, and Alexandra Sime. Self-Published in 2020 For 2-4 players in about 300 Minutes Following Description taken from Boardgamegeek: 18EB is an 18xx game in the spirit of Francis Tresham's 1829 for 2-4 players set in the Dungeons and Dragons Eberron fantasy campaign world. Specific elements of Eberron's history were used as inspiration for gameplay mechanics unique to 18EB. During the pre-Galifar era, the continent of Khorvaire was home to many small and fractious nations. 18EB (Unification) models this disconnected collection of nations as independent Minor Companies and 5-share Majors. A merger mechanic in the mid-game allows the 5-share Companies to become 10-share Major Companies (one of the Five Nations). At Phase 5, the Day of Mourning takes place, destroying all infrastructure in the nation of Cyre and adding a 6th Major Company: The Mournland. The White Arch Bridge between Thaliost and Rekkenmark is also destroyed, severing the board into a relatively sparse eastern half, and a relatively dense western half. The Companies must then undertake a period of Reconstruction to rejoin the two halves of the board and maximize their revenue from east-west routes during the end-game. Rulebook can be found in game. Print and Play Files can be found at: Dropbox v1.0 Scripted with GC2's 18Engine Github",
+      "thumbnail": "https://images.steamusercontent.com/ugc/11450277263065188666/12A58DF661E6EED9B2F523305FFAF7B313CDAA49/",
+      "preview": "https://images.steamusercontent.com/ugc/11450277263065188666/12A58DF661E6EED9B2F523305FFAF7B313CDAA49/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities"
+      ],
+      "created_at": "2026-12-23T05:39:17+00:00",
+      "found_at": "2026-12-23T19:58:55.679591+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3861503131",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3861503131",
+      "title": "Domů",
+      "creator": "",
+      "description": "Domů (say DOH-moo: \"homeward\") A dice race around a big map of the countryside, for 2 to 6 players. You have three travellers. Leave your cottage, go once around the country and come home. First with all three home wins. A turn • Roll two dice: one for each of two travellers, or both for the same one. The spaces you can reach light up: click one, or drag your traveller there. • Stop on somebody and they fly back to their bed. They get a grudge for it, to turn a die up or down by one later. • Sleep in the pubs: nobody can knock you out there, and a pub you stopped at is your new bed. • Take the shortcuts by ferry, through the forest or over the mountain pass, if you roll the right number. • Mind the vodník, the water goblin. On doubles he swims to the next signpost and drags whoever stands there all the way home. Good to know • Sit at a colour to play. The host presses START. The Notebook has the rules. • Two house rules to switch on: a 6 to leave home, and an exact roll to get home. • Alone? Press TRY IT ALONE and practice players join you. They also fill empty seats. • Somebody has to go? The game plays for them until they sit down again. • About 15 minutes with two players, half an hour with four.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/14516532858730555911/160750958BEBD15A8BD80ADF82BBEE5C35F771CF/",
+      "preview": "https://images.steamusercontent.com/ugc/14516532858730555911/160750958BEBD15A8BD80ADF82BBEE5C35F771CF/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "Rolling Realms"
+      ],
+      "created_at": "2026-12-23T06:27:27+00:00",
+      "found_at": "2026-12-23T19:58:55.679591+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3861552171",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3861552171",
+      "title": "Arkham Horror LCG - The Creeping Death",
+      "creator": "",
+      "description": "Inspired by the same-named song by Metallica, The Creeping Death takes you into the woods west of Arkham where you must find and rescue as many firstborn as you can before the ancient terror strips the life from them. Disclaimer: All artwork uses generative AI. This is considered a beta version, so bugs are to be expected. There's currently no automated setup or other scripted functionality. You will also need some encounter cards from the original core set.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/15784438641381969646/E5DBDF11DCFBA927E36131185B24F5AA0009ED43/",
+      "preview": "https://images.steamusercontent.com/ugc/15784438641381969646/E5DBDF11DCFBA927E36131185B24F5AA0009ED43/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-12-23T09:19:04+00:00",
+      "found_at": "2026-12-23T19:58:55.679591+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3861606756",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3861606756",
+      "title": "Embedded City · 嵌入式城市",
+      "creator": "",
+      "description": "嵌入式城市 · Embedded City 一款为 Tabletop Simulator 制作的 2–4 人城市拼筑桌游。 从建筑袋轮流抽取建筑，在 7×7 道路网中选择空位嵌入你的街角。每落一块，整座城市都会重新计算：右侧总分、牌面贴章实时更新，最后以完整建成城市的结算报告分出胜负。 【玩法特色】 • 2–4 人，支持热座与联网；可添加电脑 Bot 对局。 • 六类建筑：居民楼、商场、公园、学校、办公楼、工厂；中央政府大楼固定。 • 新版分档：居民楼看上下左右不同配套设施数量升档；相邻学校带来高档；商场邻接居民楼有额外加成；同类建筑还有分数转移。 • 实时计分与牌面分数贴章：每次落子自动重算全城，终局逐格报告。 • 三首原创程序合成 BGM，随大厅静置、对局、终局结算自动切换。 • 游戏内记事本包含玩法速查、规则原文与完整裁定细则。 • 完整热座流程：结束对局、返回大厅、结算明细页签、规则查看。 【操作提示】 • 大厅选择热座或联网，设置真人／Bot席位后点击「开始对局」。 • 轮到你时先抽牌，再把它从待嵌入区拖到棋盘任意空位；松手后自动吸附并计分。 • 左侧为回合与状态控制；右侧为当前牌、剩余建筑袋与实时分数；底部/棋盘可拖动视角。 • 右上角「记事本」可随时查看玩法与计分规则。 单局约 15–35 分钟。全部素材与脚本随创意工坊存档提供；祝筑城愉快！ — Embedded City is a 2–4 player city-building board game for Tabletop Simulator. Draw buildings, embed them into a 7×7 street grid, and watch the whole city rescore in real time. Includes hotseat and online play, optional bots, live score medallions, detailed final scoring, an in-game rulebook, and three original procedurally synthesized music cues for idle, play, and results.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/15794776866066156631/90A12D96916A5F11105EB6139C434114149898BE/",
+      "preview": "https://images.steamusercontent.com/ugc/15794776866066156631/90A12D96916A5F11105EB6139C434114149898BE/",
+      "keywords": [
+        "Between Two Cities",
+        "Origin Story"
+      ],
+      "created_at": "2026-12-23T11:55:18+00:00",
+      "found_at": "2026-12-23T19:58:55.679591+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3861670911",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3861670911",
+      "title": "Sentinels of Equestria",
+      "creator": "",
+      "description": "Sentinels of Equestria is an unofficial, fan-made expansion for Sentinels of the Multiverse: Enhanced Edition, bringing the world of My Little Pony: Friendship is Magic to your tabletop. Join your favorite ponies as they battle powerful villains, defend Equestria, and overcome dangerous environments. Each Hero features a unique deck designed around their personality, abilities, and adventures from the show. Features Custom Hero decks with distinct mechanics and playstyles. Alternate Hero character cards offering new strategies. Villain decks inspired by Equestria's greatest adversaries. Environment decks featuring familiar locations from the series. Compatibility with existing Enhanced Edition content. Mix and match Equestrian Heroes with your favorite Sentinels, take on classic Villains, or create entirely pony-themed adventures! All content is conveniently packaged inside a single purple bag for easy import into your existing Tabletop Simulator games. This project is a labor of love and remains in active development. Feedback, balance suggestions, and playtest reports are always welcome! This is a free, unofficial fan project. It is not affiliated with or endorsed by Hasbro, Greater Than Games, or their respective rights holders. Friendship is magic. Now let's save the multiverse!",
+      "thumbnail": "https://images.steamusercontent.com/ugc/15912477727703729074/4D18D424B727045E06E45326BA1BBF9CEEE8415B/",
+      "preview": "https://images.steamusercontent.com/ugc/15912477727703729074/4D18D424B727045E06E45326BA1BBF9CEEE8415B/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-23T14:11:46+00:00",
+      "found_at": "2026-12-23T19:58:55.679591+00:00",
+      "is_new": true
+    },
+    {
       "id": "3860757202",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3860757202",
       "title": "MCCG Planet Crackers",
@@ -125,7 +283,7 @@
       ],
       "created_at": "2026-12-22T00:57:43+00:00",
       "found_at": "2026-12-22T20:26:37.495486+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3860788487",
@@ -140,7 +298,7 @@
       ],
       "created_at": "2026-12-22T02:22:15+00:00",
       "found_at": "2026-12-22T20:26:37.495486+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3861154757",
@@ -156,7 +314,7 @@
       ],
       "created_at": "2026-12-22T17:17:32+00:00",
       "found_at": "2026-12-22T20:26:37.495486+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3861162530",
@@ -174,7 +332,7 @@
       ],
       "created_at": "2026-12-22T17:30:46+00:00",
       "found_at": "2026-12-22T20:26:37.495486+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3858407990",
