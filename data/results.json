@@ -1,6 +1,6 @@
 {
   "scan": {
-    "completed_at": "2026-12-23T19:59:01.687020+00:00",
+    "completed_at": "2026-12-24T20:00:05.583123+00:00",
     "initialized": true,
     "baseline_keywords": [
       "Apiary",
@@ -68,15 +68,15 @@
     },
     "historical_pages_checked": 1,
     "sort": "mostrecent",
-    "started_at": "2026-12-23T19:58:55.679591+00:00",
+    "started_at": "2026-12-24T19:59:58.392387+00:00",
     "window_days": 7,
-    "created_after": 1797798405,
-    "created_before": 1798055935,
+    "created_after": 1797883141,
+    "created_before": 1798142398,
     "keywords_scanned": 29,
     "results_per_page": 50,
     "baseline_at": "2026-10-16T23:00:04.157499+00:00",
-    "last_successful_scan": "2026-12-23T19:59:01.687020+00:00",
-    "new_items_added": 10,
+    "last_successful_scan": "2026-12-24T20:00:05.583123+00:00",
+    "new_items_added": 6,
     "older_unseen_items_rejected": 0,
     "unavailable_items_rejected": 0
   },
@@ -113,6 +113,100 @@
   ],
   "items": [
     {
+      "id": "3861561170",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3861561170",
+      "title": "Magical Athlete – Édition complète FR (8 joueurs)",
+      "creator": "",
+      "description": "Magical Athlete – Édition complète FR (8 joueurs) La course la plus chaotique qui soit, en français ! Choisissez vos athlètes, lancez les dés et profitez de leurs pouvoirs complètement loufoques. Le jeu de base et l'extension Second Wind 72 coureurs et les cartes Rebondissement traduits directement sur les cartes Boutons, messages et infobulles en français Jusqu'à 8 joueurs Ce mod est une traduction de la version 8 joueurs de Moogie, elle-même basée sur le mod original de Malixx. Merci à eux, allez soutenir leurs versions ! Auteurs du jeu : Richard Garfield, Takashi Ishida Illustratrice : Angela Kirkwood Éditeur : CMYK Mod original : Malixx Version 8 joueurs : Moogie Traduction française : laredeshot Si le jeu vous plaît, achetez-le pour soutenir ses créateurs. Extensions de fans (non officielles) : - Les Remplaçants, par Lucas Cimon (Ludochaordic), d’après des créations de Leaf, Andrew « Action » Morgan et silbzeyezy - DIY Expansion, par Badolo Games - Athlètes du Quotidien, par PixelRoux",
+      "thumbnail": "https://images.steamusercontent.com/ugc/15829114295859007302/D768612BC42AC1F74C138CE57337EF283F4BBE54/",
+      "preview": "https://images.steamusercontent.com/ugc/15829114295859007302/D768612BC42AC1F74C138CE57337EF283F4BBE54/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-12-23T09:46:49+00:00",
+      "found_at": "2026-12-24T19:59:58.392387+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3861960710",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3861960710",
+      "title": "Fredwardo's MC custom content",
+      "creator": "",
+      "description": "My custom Content for MC",
+      "thumbnail": "https://images.steamusercontent.com/ugc/16513026801290864688/666D452C0B9271B6FEE87177831C1194FB46D5B7/",
+      "preview": "https://images.steamusercontent.com/ugc/16513026801290864688/666D452C0B9271B6FEE87177831C1194FB46D5B7/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-23T22:39:36+00:00",
+      "found_at": "2026-12-24T19:59:58.392387+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3862016148",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3862016148",
+      "title": "Outgunned Superhero RPG",
+      "creator": "",
+      "description": "Outgunned Superhero RPG Thanks to @Pingu Kitsune for the fantastic dice I borrowed for my table",
+      "thumbnail": "https://images.steamusercontent.com/ugc/15395313812109876559/4FE5C4074370263706DBF38DC3F3F4B794E44848/",
+      "preview": "https://images.steamusercontent.com/ugc/15395313812109876559/4FE5C4074370263706DBF38DC3F3F4B794E44848/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-24T00:47:18+00:00",
+      "found_at": "2026-12-24T19:59:58.392387+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3862037416",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3862037416",
+      "title": "Marvel Champions LCG Indonesian Edition",
+      "creator": "",
+      "description": "An Indonesian translation of Marvel Champions LCG, featuring localized card text for a more accessible and enjoyable experience for Indonesian players. Credits - Original TTS Mod: Vex - Indonesian Translation & Localization: Valkryeknight - Original Game: Fantasy Flight Games Special thanks to Vex for creating the original mod. All rights belong to their respective owners. This is an unofficial, non-commercial fan translation.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/10257428457878310546/E9B7DFD913C33EE7B409B8CDF9460EE2658C4C8A/",
+      "preview": "https://images.steamusercontent.com/ugc/10257428457878310546/E9B7DFD913C33EE7B409B8CDF9460EE2658C4C8A/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-12-24T01:40:41+00:00",
+      "found_at": "2026-12-24T19:59:58.392387+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3862441074",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3862441074",
+      "title": "Small World Complete 2026 (RU) - русские правила",
+      "creator": "",
+      "description": "[b]Small World Complete: 2026 — Русская локализация [RU][/b] Полная русская версия мода Small World Complete: 2026 (v14.2.2) от PleasureSponge: перевод всех текстов, подсказок, 58 карт событий, интерфейса и скриптов + русские книги правил. Геймплей, правила, арт и ассеты не менялись; скрипты лишь привязаны к русским названиям объектов. [i]English summary — at the end of this description.[/i] [h2]Что переведено[/h2] [list] [*][b]Народы, способности, жетоны, дополнения, лидеры[/b] и элементы стола — русские названия и подсказки (терминология официального русского издания «Мир Хобби»; не издававшиеся дополнения — в том же стиле). [*][b]58 карт «Сказок и легенд»[/b] — русские названия и подсказки с полным текстом правил (54 события + 4 служебные карты). [*][b]Интерфейс:[/b] панель настройки поля и панель «БЫСТРЫЙ СТАРТ». [*][b]Скрипты:[/b] кнопки «БЕСПЛАТНО» / «ПЛАТА 1–5», «УПАДОК», «ПРИЗРАЧНЫЕ», счётчики призовых монет, колода и карты событий, счётчик раундов, шутки и сообщения в чат. [*][b]12 вкладок блокнота[/b] (Правила, Белый, … Чёрный). [*][b]Русские книги правил[/b] — все 4 PDF заменены на существующие русские материалы (ниже). [/list] [h2]Как играть[/h2] Подпишитесь и откройте мод в Tabletop Simulator: [b]Games → Workshop → «Small World Complete: 2026 — Русская локализация [RU]»[/b]. Оригинал подписывать не нужно — версия самодостаточна. В сети хост загружает русскую версию, друзьям ничего ставить не надо. Это отдельный мод: он не изменяет и не заменяет оригинал. [h2]Русские правила[/h2] 4 книги-правил заменены на существующие русские PDF (специально для мода ничего не переводилось и не перерисовывалось): [list] [*][b]«Правила игры „Маленький мир“»[/b] — официальные правила («Мир Хобби» / Hobby Games), 12 стр.: https://hobbygames.ru/download/rules/Smallworld_rulebook-web.pdf [*][b]«Памятка игры Smallworld»[/b] — официальная памятка («Мир Хобби» / Hobby Games), 2 стр.: https://hobbygames.ru/download/rules/Smallworld_reference-web.pdf [*][b]«Лидеры: правила»[/b] — любительский перевод с «Тесеры», 1 стр.: https://teseraru.com/images/items/361653/Small_World_Leaders_RUS.pdf [*][b]«Остров некроманта: правила»[/b] — любительский перевод с «Тесеры», 3 стр. (перевод и вёрстка — Gravicapa, при участии Yxmihey, Sds, Tanone, Yaruar и др.): https://teseraru.com/images/items/47498/necromant.pdf [/list] Страница правил Hobby Games: https://hobbygames.ru/small-world/rules Файлы на «Тесере»: https://tesera.ru/game/small-world-leaders-of-small-world/files/ и https://tesera.ru/game/small-world-necromancer-island/files/ Книги не вшиты в мод: TTS скачивает PDF при первом открытии (нужен интернет). Книги лежат на столе и в сумках «Лидеры» и «Остров некроманта». Официальных русских изданий «Лидеров» и «Острова некроманта» нет — взяты любительские переводы, терминология в них может немного отличаться. Права на тексты правил принадлежат их авторам и правообладателям. [h2]Благодарности и пожелания автору[/h2] Огромное спасибо [b]PleasureSponge[/b] за прекрасный мод Small World Complete: 2026 — за скрипты, автоматизацию и внимание к деталям! Это лучший способ играть в «Маленький мир» онлайн. Желаю автору творческих успехов, новых идей и побольше хороших партий! Поддержите оригинальный мод — без него этой локализации бы не было. Спасибо всем, на чьих работах построен оригинал: [list] [*][b]Small World Complete: 2026[/b] — PleasureSponge: https://steamcommunity.com/sharedfiles/filedetails/?id=3670271804 [*][b]Small World Complete[/b] — Eldin: https://steamcommunity.com/sharedfiles/filedetails/?id=1772389232 (благодарность JustTheBast) [*][b]Small World Complete(changed)[/b] — killerkora: https://steamcommunity.com/sharedfiles/filedetails/?id=2809489215 [*]Настольная игра [b]Small World[/b] — Philippe Keyaerts, Days of Wonder; русское издание — «Мир Хобби» / Hobby Games. Поддерживайте официальные издания! [/list] [h2]Обратная связь[/h2] Нашли опечатку или ошибку перевода — напишите в комментариях. Если вы автор оригинала или материалов по правилам и хотите изменить кредиты/оформление — напишите, всё поправим. [h2]English[/h2] [b]Small World Complete: 2026 — Russian localization [RU][/b] Complete Russian localization of [b]Small World Complete: 2026[/b] (v14.2.2) by PleasureSponge: all object names and tooltips, the 58 Tales & Legends event cards, the setup panel, the Quick Start panel, and all script buttons and messages are translated. Gameplay, rules, art and assets are unchanged; scripts are only adapted to the translated object names. The 4 rulebook PDFs point to existing Russian materials (links only, not re-hosted): the official rulebook and reference sheet from Hobby Games (hobbygames.ru) and fan translations of the Leaders and Necromancer Island rules from Tesera (tesera.ru). Tabletop Simulator downloads them on first open. This is a separate Workshop item and does not modify or replace the original mod. Full credit and huge thanks to PleasureSponge (Small World Complete: 2026), Eldin (Small World Complete, thanks JustTheBast), killerkora (Small World Complete(changed)), Philippe Keyaerts / Days of Wonder, Hobby World / Hobby Games, and the Tesera translators (Leaders; Necromancer Island — translation and layout by Gravicapa, with thanks to Yxmihey, Sds, Tanone, Yaruar and others). If you are the original author or a rights holder and would like the credits, links or layout changed (or the item adjusted/removed), please contact me via Steam — I'll be happy to fix it. Feedback on translation mistakes is welcome in the comments.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/12584954436494871290/B106B53E626B934E8A7007470902EA4AA9401A58/",
+      "preview": "https://images.steamusercontent.com/ugc/12584954436494871290/B106B53E626B934E8A7007470902EA4AA9401A58/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-12-24T18:03:36+00:00",
+      "found_at": "2026-12-24T19:59:58.392387+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3862450393",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3862450393",
+      "title": "Starry Arcane - 4 Player MTG Commander Table",
+      "creator": "",
+      "description": "[h1]STARRY ARCANE by C-Mon[/h1] [b]A 4-seat Commander table for Magic: The Gathering.[/b] This is the 4-player version of my 6-player table. It plays the same way, with the same scenes, tools and rules help, on a new table built for four. Everyone sits closer together, so the other boards are easier to see. [h2]A new table for four[/h2] [list] [*]A square glass table with cut corners [*]A captive star in gold rings under the middle, above a pool of stars [*]Four stained-glass lanterns as legs, joined by gold arches [*]A dice tower right next to every dice tray [/list] [b]Good to know:[/b] the first load is heavy. After that, it should load much faster. [b]On a Mac?[/b] It should work there too. If something looks wrong, please tell me in the comments. [h2]How to start[/h2] [olist] [*]Click a free seat [*]Press MENU on your rail [*]Pick how you want to play [/olist] [h2]Three ways to play[/h2] [list] [*][b]Free mode:[/b] the table only does what you press [*][b]Mentor:[/b] a guide explains each step [*][b]Mentor + Judge:[/b] the table also checks the rules [/list] [h2]About the Judge[/h2] [list] [*]It is still being tested, but most of it works well [*]If it stops something your card allows, press \"A card allows it\" [*]Want no rule checks? Use Free mode [/list] [h2]Features[/h2] [list] [*]Hand-built scenes, including the Tournament Arena [*]Playmats in your own colors [*]Dice towers, deck boxes and a rising centerpiece [*]Life keys for 1, 5 and 10, with a floating number that shows what you gained or lost [*]Auras and Equipment tuck under their creature, each with its own DETACH button [*]Click to attack and block [*]Two-commander decks [*]An in-game how-to book [*]Paste your deck list as text (Moxfield and Archidekt can both export one) [*]Mini-games between turns [*]Clean scripts: the table removes known self-copying TTS scripts from objects you bring in, so your saves stay clean [/list] [h2]More seats[/h2] [list] [*]Up to 6 players: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3859990643]Starry Arcane - 6 Player MTG Commander Table[/url] [*]8 players: coming next [/list] [h2]Why I made this[/h2] Starry Arcane turned into a passion project. After I moved away from my best friend, I wanted something we could still do together, and Magic became our thing. This table is how we play. Now he and the rest of our friends can sit down together from anywhere, and the distance doesn't feel so far. I hope it brings your group together too. If anything looks wrong on your side, please tell me in the comments. [h2]Copyright[/h2] Starry Arcane's own script, 3D models and table art are (c) 2026 C-Mon. This is only about my own original work, not anything that belongs to Wizards of the Coast. Please ask me before reuploading or reusing my models, art or script. A comment here is the best way. Playing, hosting, streaming and sharing the link are always welcome. Thank you! Starry Arcane is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC. Card images and data from Scryfall. Card art belongs to its artists. Not affiliated with Scryfall, Moxfield, Archidekt or Berserk Games. Free, always. Provided as is, with no warranty.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/15921371480191552520/67961A0A582B8376A4FEFEFF334D66D32AF61749/",
+      "preview": "https://images.steamusercontent.com/ugc/15921371480191552520/67961A0A582B8376A4FEFEFF334D66D32AF61749/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "My Little Scythe",
+        "Origin Story",
+        "Red Rising"
+      ],
+      "created_at": "2026-12-24T18:21:44+00:00",
+      "found_at": "2026-12-24T19:59:58.392387+00:00",
+      "is_new": true
+    },
+    {
       "id": "3860732635",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3860732635",
       "title": "World of Warcraft Miniature Game HD+",
@@ -125,7 +219,7 @@
       ],
       "created_at": "2026-12-22T00:01:23+00:00",
       "found_at": "2026-12-23T19:58:55.679591+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3861370143",
@@ -141,7 +235,7 @@
       ],
       "created_at": "2026-12-22T23:53:44+00:00",
       "found_at": "2026-12-23T19:58:55.679591+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3861378576",
@@ -159,7 +253,7 @@
       ],
       "created_at": "2026-12-23T00:13:05+00:00",
       "found_at": "2026-12-23T19:58:55.679591+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3861399991",
@@ -174,7 +268,7 @@
       ],
       "created_at": "2026-12-23T01:09:46+00:00",
       "found_at": "2026-12-23T19:58:55.679591+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3861446319",
@@ -189,7 +283,7 @@
       ],
       "created_at": "2026-12-23T03:16:33+00:00",
       "found_at": "2026-12-23T19:58:55.679591+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3861490137",
@@ -205,7 +299,7 @@
       ],
       "created_at": "2026-12-23T05:39:17+00:00",
       "found_at": "2026-12-23T19:58:55.679591+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3861503131",
@@ -222,7 +316,7 @@
       ],
       "created_at": "2026-12-23T06:27:27+00:00",
       "found_at": "2026-12-23T19:58:55.679591+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3861552171",
@@ -237,7 +331,7 @@
       ],
       "created_at": "2026-12-23T09:19:04+00:00",
       "found_at": "2026-12-23T19:58:55.679591+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3861606756",
@@ -253,7 +347,7 @@
       ],
       "created_at": "2026-12-23T11:55:18+00:00",
       "found_at": "2026-12-23T19:58:55.679591+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3861670911",
@@ -268,7 +362,7 @@
       ],
       "created_at": "2026-12-23T14:11:46+00:00",
       "found_at": "2026-12-23T19:58:55.679591+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3860757202",
