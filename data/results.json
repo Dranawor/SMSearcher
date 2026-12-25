@@ -1,6 +1,6 @@
 {
   "scan": {
-    "completed_at": "2026-12-24T20:00:05.583123+00:00",
+    "completed_at": "2026-12-25T19:53:52.214352+00:00",
     "initialized": true,
     "baseline_keywords": [
       "Apiary",
@@ -68,15 +68,15 @@
     },
     "historical_pages_checked": 1,
     "sort": "mostrecent",
-    "started_at": "2026-12-24T19:59:58.392387+00:00",
+    "started_at": "2026-12-25T19:53:45.505028+00:00",
     "window_days": 7,
-    "created_after": 1797883141,
-    "created_before": 1798142398,
+    "created_after": 1797969605,
+    "created_before": 1798228425,
     "keywords_scanned": 29,
     "results_per_page": 50,
     "baseline_at": "2026-10-16T23:00:04.157499+00:00",
-    "last_successful_scan": "2026-12-24T20:00:05.583123+00:00",
-    "new_items_added": 6,
+    "last_successful_scan": "2026-12-25T19:53:52.214352+00:00",
+    "new_items_added": 3,
     "older_unseen_items_rejected": 0,
     "unavailable_items_rejected": 0
   },
@@ -113,6 +113,54 @@
   ],
   "items": [
     {
+      "id": "3862683782",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3862683782",
+      "title": "Last Night on Earth with Most Expansions",
+      "creator": "",
+      "description": "If you enjoy this game please support the original creator by buying a copy. [flyingfrogproductions.mybigcommerce.com] All rights for Last Night on Earth belong to Flying Frog Productions, I make no claim over any part of this mod. Currently missing content includes Survival of the Fittest (missing two scenarios) and the Blood in the Forest Expansion. All credit for creating the original mod goes to Jenna and the other wonderful people who helped put this together. I've just updated broken links to models and everything should load now. Link to Jenna's Mod [https://steamcommunity.com/sharedfiles/filedetails/?id=614091173] Additional thanks to: UniversalHead and Mattias for providing unofficial combined rulebooks Deadmaxx for the Zombie Holding Pen image G_B0NE for creating the Zombie Nights custom campaign hockeyjedi for creating the Last Night At The Mall custom scenario",
+      "thumbnail": "https://images.steamusercontent.com/ugc/9269010513980874946/F6F22D640754F446866CF50515FF71C06E5B69E2/",
+      "preview": "https://images.steamusercontent.com/ugc/9269010513980874946/F6F22D640754F446866CF50515FF71C06E5B69E2/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "Origin Story"
+      ],
+      "created_at": "2026-12-25T03:42:08+00:00",
+      "found_at": "2026-12-25T19:53:45.505028+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3862760529",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3862760529",
+      "title": "IMPERFECT HATRED // An ULTRAKILL 100-Commander Proxy Deck",
+      "creator": "",
+      "description": "Card Fronts made by u/juanpi0w0 [reddit] Card Backs & Tuckbox by @GabeGT The IMPERFECT HATRED // ULTRADECK is a proxy of a Rakdos (Black/Red) 100-Card Commander deck, led by Greven, Predator Captain [V1 in this case]. This mod contains // 1 Custom-made ULTRAKILL Tuckbox, 99 Main Deck Cards, and 2 Versions of a commander to choose from. [explained inside the game] Hallo people visiting this workshop page! This is my first MTG Skin and first Workshop upload ever, so apologies if some stuff isn't the greatest qwp I spent about a night working on this, n figuring out how to import all of It into TTS, and I'm happy with the results. I'm uploading this to the workshop so other ULTRAKILL fans may use this If they please. I don't know if the deck is actually any good since I'm still new to MTG myself, and learning the game. All that said, Enjoy the ULTRAKILLING and hope you have a good time with this. :3 // NO AI WAS USED TO MAKE ANY OF THE ASSETS, 100% HUMAN MADE MOD // All Official Assets taken from ULTRAKILL, rights to Hakita n the rest of the ULTRAKILL team.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/16139250987289799824/8130762288838662A66BE6558FDB3C2311811AF3/",
+      "preview": "https://images.steamusercontent.com/ugc/16139250987289799824/8130762288838662A66BE6558FDB3C2311811AF3/",
+      "keywords": [
+        "My Little Scythe",
+        "Red Rising"
+      ],
+      "created_at": "2026-12-25T07:51:54+00:00",
+      "found_at": "2026-12-25T19:53:45.505028+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3862834487",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3862834487",
+      "title": "Muster Box - Bolt Action Army Deployer",
+      "creator": "",
+      "description": "[h1]Paste your list. Click once. Play.[/h1] Muster Box turns your EasyArmy list into a deployed Bolt Action army. [h2]What it does[/h2] [list] [*][b]Reads your EasyArmy PDF[/b]. Copy the text, paste it, done [*][b]Makes a card for every unit[/b]. Weapons, points and quality on the front, special rules on the back [*][b]Matches miniatures to units[/b] by color and name, and lets you fix anything by hand [*][b]Deploys everything at once[/b], or one squad at a time [*][b]Adds an order die[/b] to each unit from a single die in the box [*][b]Keeps jointed models working[/b]. Tanks with moving turrets go in and come out in one piece, unlike vanilla! [/list] [h2]Try it now[/h2] This table includes a sample army, already imported: a 212 point US Rifle Platoon with 4 order dice and a soviet tank to show how jointed turrets work. Right click the box, choose [b]Muster Box[/b] and press [b]Deploy all[/b]. Want to try the import yourself? This is the list used in the example: [url=https://wg.easyarmy.com/BoltAction/ViewL/269288c6-b4cc-4af4-894c-9e05d29eaad3]Sample list on EasyArmy[/url] [h2]Use your own army[/h2] [b]The box cannot read a link or a PDF file. You have to copy the TEXT of your list and paste it.[/b] [olist] [*]Put your miniatures in the box. Tint each squad with its own color. Vehicles and teams can stay untinted. [*]Add one order die. [*]Open your list on EasyArmy, either the web page or the PDF, in Chrome or Edge. [*]Press [b]Ctrl+A[/b] to select everything and [b]Ctrl+C[/b] to copy it. [*]In the game, right click the box > [b]Muster Box[/b] > [b]Import list...[/b] [*]Press [b]Ctrl+V[/b] to paste the text and accept. [*]Check [b]Assign colors[/b] for anything still pending. [*]Press [b]Deploy all[/b]. [/olist] Be sure to copy the whole page. PDF works better than the web. Save the box with [b]Save Object[/b] to keep your army ready for any table. [h2]Good to know[/h2] [list] [*]Flip a card (F) to read the unit's special rules. [*]Drop miniatures back into the box when you finish. Cards and copied dice clean themselves up. [*]Tint the hull of a tank, not its turret. [/list] [h2]Found a bug?[/h2] Leave a comment with the red error text and, if it is about a list, the text you pasted. [h3]Credits[/h3] Script by [b]Luubstar[/b]. [list] [*]Soviet T-34: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1495488628]Bolt Action: Soviet Union[/url] by Lazyboy [*]US Army miniatures: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1479689054]Bolt Action: The United States[/url] by Lazyboy [*]Order dice: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3541016689]Bolt Action Table for V3[/url] by CyberTaniwha [/list] All models belong to their respective owners. If you are the author of any of them and want it removed, leave a comment and I will take it down.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/14596699344899387770/6FF12833C2A9B4A019199726CBE308B37CF62516/",
+      "preview": "https://images.steamusercontent.com/ugc/14596699344899387770/6FF12833C2A9B4A019199726CBE308B37CF62516/",
+      "keywords": [
+        "Red Rising"
+      ],
+      "created_at": "2026-12-25T11:23:25+00:00",
+      "found_at": "2026-12-25T19:53:45.505028+00:00",
+      "is_new": true
+    },
+    {
       "id": "3861561170",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3861561170",
       "title": "Magical Athlete – Édition complète FR (8 joueurs)",
@@ -125,7 +173,7 @@
       ],
       "created_at": "2026-12-23T09:46:49+00:00",
       "found_at": "2026-12-24T19:59:58.392387+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3861960710",
@@ -140,7 +188,7 @@
       ],
       "created_at": "2026-12-23T22:39:36+00:00",
       "found_at": "2026-12-24T19:59:58.392387+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3862016148",
@@ -155,7 +203,7 @@
       ],
       "created_at": "2026-12-24T00:47:18+00:00",
       "found_at": "2026-12-24T19:59:58.392387+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3862037416",
@@ -170,7 +218,7 @@
       ],
       "created_at": "2026-12-24T01:40:41+00:00",
       "found_at": "2026-12-24T19:59:58.392387+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3862441074",
@@ -185,7 +233,7 @@
       ],
       "created_at": "2026-12-24T18:03:36+00:00",
       "found_at": "2026-12-24T19:59:58.392387+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3862450393",
@@ -204,7 +252,7 @@
       ],
       "created_at": "2026-12-24T18:21:44+00:00",
       "found_at": "2026-12-24T19:59:58.392387+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3860732635",
