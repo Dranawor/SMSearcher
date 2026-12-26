@@ -1,6 +1,6 @@
 {
   "scan": {
-    "completed_at": "2026-12-25T19:53:52.214352+00:00",
+    "completed_at": "2026-12-26T18:54:13.025965+00:00",
     "initialized": true,
     "baseline_keywords": [
       "Apiary",
@@ -68,15 +68,15 @@
     },
     "historical_pages_checked": 1,
     "sort": "mostrecent",
-    "started_at": "2026-12-25T19:53:45.505028+00:00",
+    "started_at": "2026-12-26T18:54:06.796411+00:00",
     "window_days": 7,
-    "created_after": 1797969605,
-    "created_before": 1798228425,
+    "created_after": 1798055632,
+    "created_before": 1798311246,
     "keywords_scanned": 29,
     "results_per_page": 50,
     "baseline_at": "2026-10-16T23:00:04.157499+00:00",
-    "last_successful_scan": "2026-12-25T19:53:52.214352+00:00",
-    "new_items_added": 3,
+    "last_successful_scan": "2026-12-26T18:54:13.025965+00:00",
+    "new_items_added": 6,
     "older_unseen_items_rejected": 0,
     "unavailable_items_rejected": 0
   },
@@ -113,6 +113,106 @@
   ],
   "items": [
     {
+      "id": "3862567290",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3862567290",
+      "title": "Heinz's Necromunda Maps",
+      "creator": "",
+      "description": "Maps made for Necromunda and/or Wrath & Glory. Currently only two maps, but I will update whenever I finish a new map. Maps created using dunami5's Necromunda Map Builder [2.0] https://steamcommunity.com/sharedfiles/filedetails/?id=3800447213 Plus various objects I found all over the workshop or created myself. (included in a bag on the table) A big thanks to all content creators for Tabletop Simulator!",
+      "thumbnail": "https://images.steamusercontent.com/ugc/17730285196482254300/6D0A16138CECCAAF2F14E1ABFBAD800804C7BA93/",
+      "preview": "https://images.steamusercontent.com/ugc/17730285196482254300/6D0A16138CECCAAF2F14E1ABFBAD800804C7BA93/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities"
+      ],
+      "created_at": "2026-12-24T22:11:55+00:00",
+      "found_at": "2026-12-26T18:54:06.796411+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3862764531",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3862764531",
+      "title": "Arkham Horror 3rd Edition — EN Fan Update 1.1",
+      "creator": "",
+      "description": "This is a fan-made continuation of the Arkham Horror 3rd Edition mod by miskatonic_harmonic, which hasn't been updated since May 2023. The original mod can be found here: https://steamcommunity.com/sharedfiles/filedetails/?id=2577586550 “The shadows of Arkham never left — they were just waiting for someone to turn the lights back on.” The original is a fantastic mod, and I used it as the base to translate the whole game into Brazilian Portuguese. Along the way I kept adding new features, fixing things and adapting everything to Tabletop Simulator 2.0. Now I'm bringing all of that back to English. The base game and the Dead of Night, Under Dark Waves and Secrets of the Order expansions are all here. If you already played the original, this is what you need to know: 🎲 Setup - Scenarios are still set up with one click, but now you can also reset one and start another without reloading the table (experimental, use with caution); - Story, Normal and Challenge modes. 🕵️ Investigators - New panel to pick or randomize your investigator. Starting assets, money, counters and the 3D miniature come along automatically; - Investigator sheets and starting assets remade in higher quality; - One-click swap to the Recursive Echoes versions of Dexter, Minh, Rex and Wendy; - Optional fan-made content created by me: Bob Jenkins, Nathaniel Cho and an alternate Silas Marsh. Try them and tell me if they feel balanced! 🌑 Less bookkeeping - Doom, clues, Gate Bursts, anomalies and monsters go to the right place on the map by themselves. Prefer to do it yourself? There is a Manual mode; - Terror is finally automated in Ithaqua's Children and Tyrants of Ruin; - Encounter cards open enlarged and only for the player who drew them; - Health and Sanity tracking for investigators, monsters, allies and items. 📚 Interface - New interface with a round counter, match timer, lighting and sound options. Windows can be minimized if they get in your way; - Interactive guide for beginners, plus a catalog explaining every feature. Both are at the south edge of the table. Read the change notes for the full list. HOW TO START: sit in one of the 6 player colors (Red, Green, Yellow, Blue, Purple or Orange), click \"Setup Scenario\" on the scenario you want and pick your investigators from the panel on the left. VERY IMPORTANT: Tabletop Simulator was recently updated to version 2.0, and this changed how some things work in the game. I had to readapt a lot, so there may be unexpected bugs. The mod may also be heavy for some PCs. After everyone has picked an investigator, I recommend closing the investigator panel on the left. That way the game has less to load and runs lighter. ALSO IMPORTANT: I used AI to help with the programming of this mod (I don't understand anything about programming). Some features are experimental, and I may have broken something without noticing. If you see anything broken or bugged, leave a comment or send me a message so I can fix it. All feedback is important. ALSO IMPORTANT²: some of the art was treated by me with the help of AI. I only did this when I couldn't find the original art, or couldn't find it in good quality. These are the minority and quite hard to notice, but I think it's important to say it because some people don't like it. I avoided it as much as possible. I value the work of real artists, especially those who created the fantastic art of Arkham Horror! Do you speak Portuguese? The PT-BR version is here: https://steamcommunity.com/sharedfiles/filedetails/?id=3473068109 Credits: - All credits go to Fantasy Flight Games, the publisher of Arkham Horror Third Edition. If you like the game, please support them by buying the physical copy; - To miskatonic_harmonic, creator of the original mod, its table and its scripts. If all I did was already a lot of work, I can only imagine what it took to build everything from scratch; - To those the original mod got its assets from: Shottas (base game, Dead of Night and Under Dark Waves), †Deicide† (Secrets of the Order) and MilkIsRacist (animated 3D investigators).",
+      "thumbnail": "https://images.steamusercontent.com/ugc/9282806247736203491/7FECE7265A3827E1E663945EB0E09601DC28A802/",
+      "preview": "https://images.steamusercontent.com/ugc/9282806247736203491/7FECE7265A3827E1E663945EB0E09601DC28A802/",
+      "keywords": [
+        "Origin Story",
+        "Red Rising",
+        "Stamp Swap"
+      ],
+      "created_at": "2026-12-25T08:06:25+00:00",
+      "found_at": "2026-12-26T18:54:06.796411+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3863289921",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3863289921",
+      "title": "Magic Commander + Riftbound - Scripted Table (2-6 players)",
+      "creator": "",
+      "description": "[h1]Magic: The Gathering Commander + Riftbound[/h1] One scripted table for both games, 2 to 6 players. One button switches the whole table between Magic and Riftbound. [h2]Getting started[/h2] [olist] [*]Sit at a seat. [*]Press IMPORT and paste your deck, or press RANDOM DECK. [*]SPIN the wheel to see who starts. [*]Numpad 0 starts the turns and passes them. [/olist] The game may ask for permission to load card data. Allow it, or the import will not work. There is a guide sheet on the table: hold Alt over it to zoom, press F to flip it. [h2]Magic[/h2] [list] [*][b]Import[/b]: Moxfield or Archidekt links, or a pasted card list. Commanders (partners too), library and tokens go to their own zones. The table checks cards, colors and bans. [*][b]Random deck[/b]: pick a bracket from 1 to 5 and a deck comes to you. [*][b]Your mat[/b]: life, commander damage, commander tax, mana pool, and card counts for library, exile, graveyard and hand. [*][b]Action buttons[/b]: untap, draw, scry, surveil, mill, reveal, shuffle, mulligan and undo. The numpad works too. [*][b]Auto steps[/b]: the table untaps and draws for you when your turn starts. Each player chooses. [*][b]Auto mana[/b]: tapping a land or a mana artifact adds its mana. [*][b]Combat[/b]: phase bar, attackers and blockers with arrows, and the damage is applied for you. [*][b]Reminders[/b]: a list of your cards that do something at upkeep, draw, end step, or when a card enters. [*][b]Equipment and Auras[/b]: they attach to the creature and add their bonuses. [*][b]Card menu[/b]: counters, tokens, copies, change the print, planeswalker abilities and emblems. [*][b]Win history[/b]: type !wins in chat. [*][b]Booster box[/b]: open boosters on the table. [*][b]Markers[/b]: Monarch, Initiative, City's Blessing and \"Pay the 1?\". [/list] [h2]Riftbound[/h2] [list] [*][b]Import[/b]: deck links, deck codes or pasted lists. There is a random deck button too. [*][b]Game modes[/b]: duel, teams and free for all, up to 6 players. [*][b]Battlefields[/b]: before the game, each player blindly picks 1 of the opponent's 3 battlefields. [*][b]Turn helper[/b]: phase bar, and Ready + Draw does the start of your turn for you. [*][b]Deck check, undo, attack arrows and effect reminders[/b]. [*]Runes, points, tokens, and Might, attack and defence counters. [*][b]Booster box[/b]: open boosters on the table. [/list] [h2]For everyone[/h2] [list] [*]Your own sleeves and playmat, from an image link or a file. [*]Soundboard, wheel to choose who starts, coin flip. [*]Dice bags (D6 to D20). Right-click a bag or a die to change the color. [*]Press the \"?\" button for help. [/list] [h2]Good to know[/h2] Some card effects (triggers, costs, conditional bonuses) still have to be done by hand. [h2]Patch notes - v5.3[/h2] [b]Both games[/b] [list] [*]Dice bags on the table: click a bag to take a D6, D8, D10, D12 or D20 [*]Change the color of your dice: right-click a bag for all your dice, or a die for just that one [*]Updated guide sheets [/list] [b]Magic[/b] [list] [*]Importing a deck no longer freezes the table (lists, Archidekt and Moxfield) [*]The \"Choose a print\" window opens much faster, even for cards with hundreds of prints [*]Life: the number shows how much you lost or gained, and LOW when your life is low [/list] [b]Riftbound[/b] [list] [*]New table felt [*]UNDO button [*]Deck check on import [*]Arrows for attackers [*]Reminders for card effects [*]Fixed the images and names of some Radiance cards [/list] [h2]Credits[/h2] Keyword symbols are based on the tokens from \"MTG 4 player table - scripted\" (Workshop 2296042369). Card data and images: Scryfall. Icons: Tabler Icons. Unofficial fan content. Not affiliated with or endorsed by Wizards of the Coast or Riot Games.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/12045982551073425293/485427427DF33C2AB3CC13380EC3DFFB90C81BF0/",
+      "preview": "https://images.steamusercontent.com/ugc/12045982551073425293/485427427DF33C2AB3CC13380EC3DFFB90C81BF0/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "Duel of Meloch"
+      ],
+      "created_at": "2026-12-26T00:55:55+00:00",
+      "found_at": "2026-12-26T18:54:06.796411+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3863403603",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3863403603",
+      "title": "War at sea Axis and Allies",
+      "creator": "",
+      "description": "The biggest mod I've made by far and I never even fully finished it but that's ok. There are still a few ships I couldn't 3d scan but they are all 3d scans of the original ships from the game. I was in the middle of making the ships that could rotate there turrets be able to rotate them yet I only finished half maybe and just don't quite have the time anymore. The custom painted miniatures are done by my dad so shout out to him. Anyway enjoy and hopefully the insane amount of items doesn't blow up your pc.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/9339061475164212372/A8B81AFF204761A20C542E4EB29EE8FC6E0EA87D/",
+      "preview": "https://images.steamusercontent.com/ugc/9339061475164212372/A8B81AFF204761A20C542E4EB29EE8FC6E0EA87D/",
+      "keywords": [
+        "My Little Scythe",
+        "Origin Story"
+      ],
+      "created_at": "2026-12-26T05:51:16+00:00",
+      "found_at": "2026-12-26T18:54:06.796411+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3863757905",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3863757905",
+      "title": "20 Strong: Tainted Grail [Scripted] (TTS2.0)",
+      "creator": "",
+      "description": "[h1]About the Game[/h1] In [b]Tainted Grail[/b], you will choose your path as four different enemy types stand in your way, each offering a unique difficulty level and rewards for defeating them. Switch between enemies to build a well-rounded hero before facing the final boss. Combat combos are essential, as the Dial severely limits the dice you can assign to enemies. However, you can overcome these restrictions by playing Combat Cards to unlock additional options. The combination of deck-building and Combat Cards creates new strategic possibilities every time you face an enemy! If you don't want to fight a particular enemy, or want to search further down its deck for a different opponent, you can discard it into the Menhir Stack at the end of an engagement. After eight turns, you will face an extremely challenging boss, accompanied by one or more minions from the Menhir Stack. Defeat the boss to win the game! [h2]Get the Game[/h2] [url=https://chiptheorygames.com/products/20-strong-tainted-grail]20 Strong: Tainted Grail – Chip Theory Games[/url] [h1]How to Play (Game Flow)[/h1] [b]1. Set Up the Game[/b] Choose your Hero and Boss, then click [b]Prepare Game[/b]. The script prepares the board, shuffles the decks, sets your starting stats, and draws your starting hand. [b]2. Play Your Turn[/b] Manage your Health, Strategy, and Recovery using the provided controls. Draw Combat Cards and activate enemies. Resolve all game actions according to the rulebook. [b]3. Manage the Dial[/b] Use the UI buttons to change the Dial's color whenever required by the game. [b]4. Continue Playing[/b] The script handles routine card management and enemy placement. You remain responsible for combat, card effects, and all gameplay decisions. [h1]Script Features[/h1] [b]Game Setup (Menu and START Button)[/b] [list] [*]Displays a Hero and Boss selection menu. Hovering over a selection shows the corresponding card on the right, while each Hero button displays their starting stats. [*]Places the selected Hero and Boss cards in their designated positions, with the correct side facing up (each card features two characters, one on each side). [*]Places the three grey stat dice (Health, Strategy, and Recovery) according to the selected Hero's starting values. [*]Sets the Dial token to the yellow position. [*]Adds the Hero's Combat Card to the shared Combat Deck, shuffles the deck, and draws a starting hand equal to the Hero's Strategy value. [*]Shuffles all four enemy decks. [/list] [b]During Gameplay (Bottom-Right Control Panels)[/b] [b]Stats[/b] [list] [*]The +/- buttons adjust stat values and automatically rotate the corresponding dice. [*]If a stat die is accidentally moved or rotated, the script automatically returns it to its correct position and face. [*]Hovering over a stat label displays the Hero's default starting value. [/list] [b]Dial [list] [*]The buttons rotate the Dial token to the required color. [/list] [b]Draw Combat Card[/b] [list] [*]Draw the top card from the Combat Deck into your hand. [*]If the deck runs out, the discard pile is automatically shuffled to create a new deck. [/list] [b]Activate Enemies[/b] [list] [*]Each of the four enemy decks has its own activation button. [*]Clicking a button places the top enemy card face-up in the first available slot in the enemy row. [/list] [h2]What the Script Does NOT Automate (Player Responsibilities)[/h2] [list] [*]Turn and Phase Management [*]Enemy Selection [*]Menhir Stack and Boss [*]Combat [*]Damage and Health [*]Dice Exhaustion [*]Rewards and Upgrades [*]End-of-Round Cleanup [*]Difficulty Levels [/list] [h1]Important Notes[/h1] [list] [*]Based on the latest 2026 version of the game, including all content available in that version. [*]Automates selected setup procedures and repetitive tasks only. [*]Gameplay decisions and resolution of game mechanics remain the player's responsibility. [*]Please refer to the original rulebook for the official rules. [*]This is a fan-made Tabletop Simulator adaptation and is not an official digital release. [/list] [h1]Credits[/h1] [b]Original Game Designers[/b]: [url=https://boardgamegeek.com/boardgamedesigner/60315/josh-j-carlson]Josh J. Carlson[/url], [url=https://boardgamegeek.com/boardgamedesigner/143464/ryan-howard]Ryan Howard[/url] [b]Publisher[/b]: [url=https://boardgamegeek.com/boardgamepublisher/22593/chip-theory-games]Chip Theory Games[/url] [b]Tabletop Simulator Mod:[/b] Cook All credit for the original game, its artwork, and its design belongs to their respective creators.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/17725990632828092866/537C37CB89B848FBF9F637AE7C105D6AD356B4A0/",
+      "preview": "https://images.steamusercontent.com/ugc/17725990632828092866/537C37CB89B848FBF9F637AE7C105D6AD356B4A0/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "Origin Story"
+      ],
+      "created_at": "2026-12-26T17:12:14+00:00",
+      "found_at": "2026-12-26T18:54:06.796411+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3863757951",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3863757951",
+      "title": "Casino Blackjack - Vollautomatisiert (DE/EN | 9 Spieler, Powerups & Prestige)",
+      "creator": "",
+      "description": "Casino Blackjack — Vollautomatisiert (1–9 Spieler | DE / EN) Ein hochwertiger, vollautomatischer Casino-Blackjack-Tisch im edlen 360°-VIP-Casino-Salon mit 31 interaktiven Powerups, Rubinen, Prestige-System (Stufen 0–8), zwei bündig im Tisch verbauten 3D-Uhren und automatischem Steam-ID-Spieler-Tresor! Highlights & Features • Vollautomatischer Rundenablauf (1–9 Spieler): 6-Deck-Kartenschuh (312 Karten) mit automatischem Nachmischen, schnelles Austeilen, automatische Blackjack-Erkennung, Split-Hände mit aktivem Highlight, Double Down, Versicherung (2:1) & automatische Chip-Auszahlungen. • Klassische Regeln + Sondergewinne: Blackjack zahlt 3:2 (+ Reward Token), Dealer zieht bis 16 und bleibt bei 17 stehen. Extra-Auszahlungen für 5-Karten-Sieg (3:1), 6-Karten / 5×21 (4:1 + Royal Token) und 7-7-7 (7:1 + Powerup). • 31 Interaktive Powerups (Deutsch & Englisch): Mit übersichtlicher 6×6-Übersichtstafel, dedizierter Powerup-Phase nach dem Dealer-Zug (einstellbar: 5/8/12/15s/AUS) und optionalen Chaos-/Feind-Powerups. • Zwei bündige 3D-Uhren & BETS-Plakette: Links die Runden-Uhr (15/20/30s/AUS) — startet automatisch ab dem ersten Einsatz (manuell oder per HUD). Rechts die Gratis-Powerup-Uhr (10/20/30 Min./AUS), die allen besetzten Plätzen automatisch 1× Powerup Draw ins Wallet legt. Die zweiseitige BETS / NO BETS-Karte flippt automatisch passend zur Phase. • Prestige-System (Stufen 0–8) & Rubine: Eigene 3D-Prestige-Steine, 7 maßgeschneiderte 3D-Truhen, 9 Rubine, Trophäen & VIP-Abzeichen — alle gesammelt auf der linken 6×6-Übersichtstafel. • Automatischer Spieler-Tresor (Steam-ID): Beim Hinsetzen auf eine der 9 Spielerfarben wird dein Beutel automatisch geladen (oder für neue Spieler mit Start-Chips, 1× Powerup Draw, Prestige-0-Figur & zweisprachiger Anleitungskarte erstellt). Beim Verlassen oder Farbwechsel wird deine gesamte WALLET-Box automatisch gespeichert. • Komfort-Extras: 113 nahtlose Chip-Stufen, physischer Chip-Wechsler (HOCH / RUNTER), großzügige WALLET-Ablagen mit 55 rotierten Snap-Punkten, faires Rebuy-System und übersichtliches Host-Menü. Kurz-Anleitung • Wähle eine der 9 Spielerfarben (neue Spieler starten als Grau/Zuschauer) — dein Beutel erscheint automatisch in deiner WALLET-Box. • Lege Chips ins BET-Feld (oder nutze die HUD-Buttons) — die Runde startet automatisch mit der Runden-Uhr oder sofort, sobald alle auf BEREIT klicken. • Lagere Powerups, Tokens & Rubine sicher in deiner WALLET-Box; zum Aktivieren einfach auf den violetten POWERUP-Spot (oder den roten DEALER POWERUP-Spot) ziehen. [/hr] [EN] Casino Blackjack — Fully Automated (1–9 Players | EN / DE) A polished, fully automated casino Blackjack table set inside a 360° VIP casino salon featuring 31 bilingual interactive powerups, rupees, an 8-tier Prestige system, two flush-mounted 3D clocks, and an automatic Steam-ID player vault! [EN] Key Features • Fully Automated Gameplay (1–9 Players): 6-deck shoe (312 cards) with auto-reshuffling, fast dealing, instant Blackjack checks, highlighted split hands, Double Down, Insurance (2:1), and automatic chip payouts. • Classic Rules + Bonus Payouts: Blackjack pays 3:2 (+ Reward Token), Dealer stands on all 17. Bonus wins for 5-Card Win (3:1), 6-Card / 5-Card 21 (4:1 + Royal Token), and Triple 7s (7:1 + Powerup). • 31 Bilingual Powerups (EN & DE): Full 6×6 display board, a dedicated post-dealer Powerup Phase (5/8/12/15s/OFF) for last-second saves, plus optional hostile powerups toggle. • Dual Flush-Mounted 3D Clocks & BETS Sign: Left Round Clock (15/20/30s/OFF) starts automatically on the first bet (manual or HUD). Right Free Powerup Clock (10/20/30 min/OFF) drops 1× Random Powerup Draw into every seated player's wallet. The double-sided BETS / NO BETS tile flips automatically between phases. • Prestige System (P0–P8) & Rupees: Custom 3D prestige stones, 7 custom 3D chests, 9 collectible rupees, trophies & VIP badges displayed on the left 6×6 board. • Automatic Steam-ID Vault: Pick any of the 9 seat colors to automatically load your saved bag (or receive a starter bag with chips, 1× Random Powerup Draw, Prestige 0 stone & bilingual guide notecard). Your entire WALLET box auto-saves when leaving or switching seats. • Quality of Life: 113 seamless chip tiers, physical Chip Converter (UP / DOWN), spacious WALLET trays with 55 rotation-locked snap points, fair Rebuy, and a clean Host Menu. [EN] Quick Start • Choose one of the 9 seat colors (new arrivals join as Grey spectator) — your bag loads automatically into your WALLET box. • Place chips onto your BET circle (or use the HUD buttons) — the round starts automatically with the Round Clock or instantly when everyone clicks ready. • Store powerups, tokens & rupees safely inside your WALLET box; drag them onto the purple POWERUP spot (or red DEALER POWERUP spot) to activate.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/17155897010076161435/6F970676EB8D9D60ECBC61B9AE62BFD004EB7F2B/",
+      "preview": "https://images.steamusercontent.com/ugc/17155897010076161435/6F970676EB8D9D60ECBC61B9AE62BFD004EB7F2B/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "Red Rising"
+      ],
+      "created_at": "2026-12-26T17:12:19+00:00",
+      "found_at": "2026-12-26T18:54:06.796411+00:00",
+      "is_new": true
+    },
+    {
       "id": "3862683782",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3862683782",
       "title": "Last Night on Earth with Most Expansions",
@@ -127,7 +227,7 @@
       ],
       "created_at": "2026-12-25T03:42:08+00:00",
       "found_at": "2026-12-25T19:53:45.505028+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3862760529",
@@ -143,7 +243,7 @@
       ],
       "created_at": "2026-12-25T07:51:54+00:00",
       "found_at": "2026-12-25T19:53:45.505028+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3862834487",
@@ -158,7 +258,7 @@
       ],
       "created_at": "2026-12-25T11:23:25+00:00",
       "found_at": "2026-12-25T19:53:45.505028+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3861561170",
