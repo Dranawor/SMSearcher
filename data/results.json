@@ -1,6 +1,6 @@
 {
   "scan": {
-    "completed_at": "2026-12-26T18:54:13.025965+00:00",
+    "completed_at": "2026-12-27T18:54:00.276952+00:00",
     "initialized": true,
     "baseline_keywords": [
       "Apiary",
@@ -68,15 +68,15 @@
     },
     "historical_pages_checked": 1,
     "sort": "mostrecent",
-    "started_at": "2026-12-26T18:54:06.796411+00:00",
+    "started_at": "2026-12-27T18:53:53.944064+00:00",
     "window_days": 7,
-    "created_after": 1798055632,
-    "created_before": 1798311246,
+    "created_after": 1798138453,
+    "created_before": 1798397633,
     "keywords_scanned": 29,
     "results_per_page": 50,
     "baseline_at": "2026-10-16T23:00:04.157499+00:00",
-    "last_successful_scan": "2026-12-26T18:54:13.025965+00:00",
-    "new_items_added": 6,
+    "last_successful_scan": "2026-12-27T18:54:00.276952+00:00",
+    "new_items_added": 10,
     "older_unseen_items_rejected": 0,
     "unavailable_items_rejected": 0
   },
@@ -113,6 +113,168 @@
   ],
   "items": [
     {
+      "id": "3863289998",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3863289998",
+      "title": "Splendor: Pokémon (Automation and AI)",
+      "creator": "",
+      "description": "[English Description] Built upon original Workshop item 3628942304 (by R3n0) with full gameplay automation, local strategy AI auto-fill, one-click Alt-Art deck swapping, and live CN/EN bilingual switching! ✨ Key Features: 1. 🌐 Live Chinese / English Switch (UI + All Textures!) - Click the language button in the left panel anytime (before or mid-game) to switch between Chinese and English. - Dynamically swaps all 100 Pokémon card faces, 5 card backs, 4 player mats, display board, START/RESET buttons, plus every UI panel, tooltip, Pokémon name, and chat log. 2. 🤖 Smart Auto-Fill AI Opponents (Easy / Med / Hard) - Set Target Players (2P / 3P / 4P) and toggle \"Auto-Fill AI\" ON — the mod automatically fills remaining empty seats with AI based on seated humans (e.g., 4P with 2 humans seated = 2 AI auto-added). - 3 built-in Lua AI difficulties with visual move highlights on the table. 3. ✨ One-Click Alt-Art Rare & Legend Packs - Toggle \"Alt-Art Cards\" ON before clicking START to automatically swap the Rare & Legend decks with the Alt-Art packs (Ash's Pikachu, Team Rocket's Meowth, Zeraora, Victini, etc.). 4. 🖱 Direct Tabletop Controls & Full Automation - Click directly on Poké Balls, market cards, decks, or reserved cards with glowing 3D ring/outline indicators, then click Confirm / Cancel above your mat: • Auto color-sorted Poké Ball bag; overflow balls (>10) lay flat below Row 5 for easy direct-click discarding. • Auto permanent-bonus discount & Master Ball calculation; caught Pokémon auto-cascade cleanly by color. • Private hover preview on face-down blind-reserved cards — visible ONLY to the seat owner! • Auto Evolution detection (market + reserved cards) with golden highlight; evolved-from cards tuck neatly face-down under your Trainer Standee. • Live Victory Points (★ VP) and Evolution Count (✦ Evo) badges right on each player mat. • Automatic turn rotation, 18-VP final round trigger, and Evolution-count tiebreaker. 5. 🔒 Anti-Drag Auto-Lock & START / RESET Buttons - Automatically locks managed pieces during gameplay to prevent accidental dragging (toggleable anytime in the left panel). - Dedicated START button (deals & starts match) and RESET button (restores all decks, balls, standees, and markers to a clean initial table).",
+      "thumbnail": "https://images.steamusercontent.com/ugc/10059293210446342990/E8D680EE6A5E9FA5502CDFC888F5649EB4151936/",
+      "preview": "https://images.steamusercontent.com/ugc/10059293210446342990/E8D680EE6A5E9FA5502CDFC888F5649EB4151936/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "Origin Story",
+        "Stamp Swap"
+      ],
+      "created_at": "2026-12-26T00:56:03+00:00",
+      "found_at": "2026-12-27T18:53:53.944064+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3863845992",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3863845992",
+      "title": "Everdell [reworked] (All Expansions) - Image Fix v1.0",
+      "creator": "",
+      "description": "Community repair of Everdell [reworked] (All Expansions). The game and the setup menu are in English. Image Fix v1.0 Replaces 11 broken Steam Cloud image links. Restores the three Hotel cards in Newleaf, one Through Every Season Farm, the Golden Occupied Token texture and the power previews for Bats, Cats, Honey Bees, Snails, Butterflies, Pigs, Spiders and Stoats. The setup scripts and table layout are unchanged. The original music playlist is omitted. This is a separate, unofficial version. Credits Original table by HerrSturm, with expansion work by Will Replacement card links from Everdell - Complete Collection by Narri L Golden token link from Everdell Newleaf Assets by Dagaroth Everdell by James A. Wilson. Published by Starling Games.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/12922319856759013806/6B46E16855FFBC6EDA9A9CFF24EA801E5D3DFAEE/",
+      "preview": "https://images.steamusercontent.com/ugc/12922319856759013806/6B46E16855FFBC6EDA9A9CFF24EA801E5D3DFAEE/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-12-26T19:16:44+00:00",
+      "found_at": "2026-12-27T18:53:53.944064+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3864076628",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3864076628",
+      "title": "Grey Eminence: Heart of Europe [Scripted]",
+      "creator": "",
+      "description": "2-5 players · English · Scripted · Basic and Advanced rules Join our Discord community to find other players. https://discord.gg/QwNQS4sEKe The year is 1378. Europe is on the verge of chaos. The Emperor is dead and storm clouds gather over the Holy Roman Empire. Ambitious princes across Germany and Italy conspire to seize power for themselves. At stake is the fate of Europe for centuries to come. In Grey Eminence: Heart of Europe, you relive the epic struggle for power in late-Medieval Central Europe. In the sprawling Holy Roman Empire, which spanned today’s Germany, Switzerland, the Netherlands, Czechia and Northern Italy, hundreds of states competed against each other for territory and influence. While all were nominally vassals of the Emperor, in reality they all served their own interests. In 1378, when the crown fell to a young boy, chaos and war ensued. Each player takes control of a distinct country within the Holy Roman Empire, vying for influence and prestige. During the game, you will send your emissaries to provinces across Central Europe on missions of diplomacy, intrigue, military, development and religion. Since every country’s starting position is unique, the path to victory will look different every time - but it will always require strategic cunning, timely betrayals and at least a little bit of bloodshed. Asymmetric & Replayable Setup • Play as any one of 8 countries within the Holy Roman Empire: Austria, Bohemia, Brandenburg, Burgundy, Holland, Milan, the Palatinate of the Rhine and Saxony. • Each country starts from a unique position on the map, with its own strategic advantages. In Advanced play, each country also has a unique historical ability. • Receive a political role at the start of the game. Become Chancellor, Marshal, Cardinal, Steward or Spymaster, or take the special role of Emperor as Bohemia. In Advanced play, your role lets you alter the rules wherever you send your emissaries. • Start with the same 5 cards in hand as every other player. Your deck contains 5 cards unique to your country, arranged according to your role. The Emperor chooses which suit comes first. Card-Driven Strategic Gameplay • Take alternating turns sending out your emissaries on missions of diplomacy, intrigue, military, development or religion. • Progressive turn order keeps the game moving quickly, with frequent opportunities to react to your opponents. • Each suit has its own card back, so you can see which suits your opponents hold. They can see yours, too. Spies are everywhere. • Your deck is never shuffled. When it runs out, your discard pile is flipped to form your new deck, allowing attentive players to anticipate what may be coming next. • Exert political pressure across Central Europe peacefully or militarily to expand your realm. • Interact with other players through various cards, roles, buildings, armies and contested provinces - negotiating, deceiving or fighting your way toward victory. Multiple Paths to Victory • Maintain the balance of power and win by amassing the most prestige (victory points). • Win an early victory by controlling at least 6 of the 7 electorates at the end of a round (all 7 when playing 1v1). • Betray the Empire and help France or Hungary dominate it by force. Become the final boss, but make everyone your enemy. Starting Your First Game • This mod is free. Each player needs Tabletop Simulator. The host subscribes, creates a multiplayer room and loads the game from Games → Workshop. • Wait for the artwork to load, then invite your group. Choose Basic for your first game. Pick countries or choose Random, and leave unused seats Off. Assign players to the active seats, then click Start Setup. • Follow the prompts to set up and play. Open My Hand to inspect your cards privately and hover over a card there to read its full effect. • Choose Table → Rulebook to look up a card, rule or page in private. Choose Pages for the illustrated rulebook. Use the book on the table to show everyone the same page. Save and Resume Keep the same host throughout a session. Let setup finish and wait for the pieces to stop moving, then use Games → Save & Load before leaving. Live host transfers can disconnect the group. If you need a new host, send the saved JSON file privately to someone you trust. It contains hidden cards. Have the new host load the save in a private room and invite everyone back. Each player should take the same seat color as before.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/11249437895549454471/A0731DF0378C362E7391332869D18E359A4B5FCB/",
+      "preview": "https://images.steamusercontent.com/ugc/11249437895549454471/A0731DF0378C362E7391332869D18E359A4B5FCB/",
+      "keywords": [
+        "My Little Scythe",
+        "Rolling Realms"
+      ],
+      "created_at": "2026-12-27T02:17:29+00:00",
+      "found_at": "2026-12-27T18:53:53.944064+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3864212498",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3864212498",
+      "title": "Axis & Allies: Battle of the Bulge (Rules Enforced)",
+      "creator": "",
+      "description": "Learning a big wargame is hard when the table lets you move anything anywhere. This version of Battle of the Bulge runs the rules for you, so you can focus on the fight. Pick up a unit and green outlines show every hex it can legally reach. Illegal moves are refused, with the reason on screen. The table pays supply, applies hits, handles retreats, moves the front line, tracks the turn and counts Axis points. What you get - All eight turns, with weather, supply, trucks, tank blitzes, reinforcements and air combat - Dice you press, shake and throw - Tanks, artillery and infantry that fire, and aircraft that dogfight and bomb - A redrawn map, reinforcement cards and tokens - Music, with an off switch - Play both sides yourself or with a friend How to start Choose a side, or choose One player, both sides. The gold button always ends your step. Press How to play for a one-page guide. If you prefer to move pieces freely, open Options and turn Rules off. Credits Built on \"Axis and Allies Battle of the Bulge\" by Cron The destroyer, who invited others to improve it. Silent Night and Taps are traditional tunes. This is an unofficial fan project and is not affiliated with Hasbro, Wizards of the Coast or Renegade Game Studios. You will need the original rulebook for the full written rules.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/9615097326547262833/931CC6275EF45D2BB5267E93D407E726FFCBE136/",
+      "preview": "https://images.steamusercontent.com/ugc/9615097326547262833/931CC6275EF45D2BB5267E93D407E726FFCBE136/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-12-27T08:11:15+00:00",
+      "found_at": "2026-12-27T18:53:53.944064+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3864336567",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3864336567",
+      "title": "Together Apart",
+      "creator": "",
+      "description": "Distance shouldn't stand in the way of date night. Together Apart is an interactive two-player Tabletop Simulator experience designed specifically for couples, whether you're sitting side by side or living thousands of miles apart. Laugh together, challenge each other, test how well you know one another, and create meaningful memories through 22 interactive mini-games featuring friendly competition, teamwork, creativity, and relationship-building activities. Included Mini-Games Crack My Code Poison Candy Sweetheart Tic-Tac-Toe Connect Hearts Perfect Match How Well Do You Know Me? Couples' Challenge Wheel Would You Rather This or That Secret Word Heartman Defuse Who's More Likely Mind Meld 5-Second Rule Truth or Dare Never Have I Ever Finish the Sentence Taboo Wavelength Hot Seat Couple Feud Features 22 interactive mini-games Personalized player names and session scoreboards Private answers and hidden selections in applicable games Long-distance-friendly romantic and playful challenges 260 cards across five expanded game decks Competitive and cooperative gameplay Free Play, Date Night, Tournament, Cooperative, and Streamer modes Scripted controls and on-screen game interfaces Whether you're planning a virtual date night, celebrating an anniversary, getting to know each other better, or simply looking for something fun to do together, there's something for every couple. Two players. Endless memories. No distance too great.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/18272467024445504782/93072767EFFDB226B98460ACC386C50205225492/",
+      "preview": "https://images.steamusercontent.com/ugc/18272467024445504782/93072767EFFDB226B98460ACC386C50205225492/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-27T12:32:09+00:00",
+      "found_at": "2026-12-27T18:53:53.944064+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3864338121",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3864338121",
+      "title": "Together Apart",
+      "creator": "",
+      "description": "# Together Apart: The Couples’ Game Room Distance shouldn't stand in the way of date night. **Together Apart** is an interactive two-player Tabletop Simulator experience designed specifically for couples, whether you're sitting side by side or living thousands of miles apart. Laugh together, challenge each other, test how well you know one another, and create meaningful memories through 22 interactive mini-games featuring friendly competition, teamwork, creativity, and relationship-building activities. ## Included Mini-Games - Crack My Code - Poison Candy - Sweetheart Tic-Tac-Toe - Connect Hearts - Perfect Match - How Well Do You Know Me? - Couples' Challenge Wheel - Would You Rather - This or That - Secret Word - Heartman - Defuse - Who's More Likely - Mind Meld - 5-Second Rule - Truth or Dare - Never Have I Ever - Finish the Sentence - Taboo - Wavelength - Hot Seat - Couple Feud ## Features - 22 interactive mini-games - Personalized player names and session scoreboards - Private answers and hidden selections in applicable games - Long-distance-friendly romantic and playful challenges - 260 cards across five expanded game decks - Competitive and cooperative gameplay - Free Play, Date Night, Tournament, Cooperative, and Streamer modes - Scripted controls and on-screen game interfaces Whether you're planning a virtual date night, celebrating an anniversary, getting to know each other better, or simply looking for something fun to do together, there's something for every couple. **Two players. Endless memories. No distance too great.**",
+      "thumbnail": "https://images.steamusercontent.com/ugc/10834887815183486732/93072767EFFDB226B98460ACC386C50205225492/",
+      "preview": "https://images.steamusercontent.com/ugc/10834887815183486732/93072767EFFDB226B98460ACC386C50205225492/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-27T12:35:00+00:00",
+      "found_at": "2026-12-27T18:53:53.944064+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3864366298",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3864366298",
+      "title": "Castle Wars (Türkçe v3.0)",
+      "creator": "",
+      "description": "Klasik 2 kişilik strateji ve kart oyunu Castle Wars'ın, Tabletop Simulator v3.0 sürümü için hazırlanmış tam Türkçe uyarlamasıdır. Özellikler: • 56 kartın tamamı Türkçe metin ve özel Türkçe görsellerle yenilendi. • Tüm oyun arayüzü, kurallar, bildirimler, deste seçimleri ve masa alanları (Oyun / Atma / Deste Alanı) tamamen Türkçeleştirildi. • Tam otomatik tur, kaynak (Tuğla, Kristal, Silah), bina ve efekt sistemi korunmuştur. Nasıl Kazanılır? • Kaleni 100 seviyeye ulaştır, • Veya rakibinin kalesini 0'a indirerek yık! --- Orijinal FlaS Modu (v3.0): stom66 & Searanger (CatButt Creations) Türkçe Çeviri & Görsel Uyarlama: WinudBey",
+      "thumbnail": "https://images.steamusercontent.com/ugc/15821649257657582061/115C511CAC5DD3D7BAAE20A490D639BA9CD281D1/",
+      "preview": "https://images.steamusercontent.com/ugc/15821649257657582061/115C511CAC5DD3D7BAAE20A490D639BA9CD281D1/",
+      "keywords": [
+        "Between Two Castles"
+      ],
+      "created_at": "2026-12-27T13:22:43+00:00",
+      "found_at": "2026-12-27T18:53:53.944064+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3864496072",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3864496072",
+      "title": "EDH Radom Deck Buildier",
+      "creator": "",
+      "description": "Generate randomized Magic: The Gathering Commander decks directly inside Tabletop Simulator. Features - Random or custom commander selection - Automatic commander color identity - Commander-specific themes - Select up to two themes - Bracket selection (B1–B5) - Random preconstructed decks - Competitive cEDH deck selection - Adjustable land, ramp, draw, and interaction counts - Adjustable Game Changers and fast mana - Two-card combo detection - Companion support - Double-faced card support - Automatic token generation - Automatic deck placement and shuffling on supported tables - Commander history to reduce repeats - Ban list and Game Changers updates",
+      "thumbnail": "https://images.steamusercontent.com/ugc/11142184687392459504/2F9F10C8A783DEE8403653518FF9888205D50E81/",
+      "preview": "https://images.steamusercontent.com/ugc/11142184687392459504/2F9F10C8A783DEE8403653518FF9888205D50E81/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities"
+      ],
+      "created_at": "2026-12-27T16:34:55+00:00",
+      "found_at": "2026-12-27T18:53:53.944064+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3864553260",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3864553260",
+      "title": "Halo: Campaign Evolved The Board Game",
+      "creator": "",
+      "description": "The unofficial mod for the official Halo: Campaign Evolved: The Board Game scrapped together on TTS using my uploaded model and custom textures! I tried to recreate the games locations as close as possible in places, to really give it a good classic feel. This mod assumes (for now) you have a mission booklet and rulebook on hand or are with someone who does, this mod does not provide one (yet)! This mod also takes the liberty to make some Quality of Life improvements, such as a dedicated card, token, and model for the Stealth Elite and Random Spawn tokens. It also includes the 2 Bonus missions that came with the Judgement box for Hunters! All original tokens and cards are NOT scans, but instead made by me by hand (I don't have a scanner!). I have no affiliation with Microsoft or Mantic Games. All rights to them.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/12748289251881389514/1EF761573B5D5E80771667FF0C270D6715080191/",
+      "preview": "https://images.steamusercontent.com/ugc/12748289251881389514/1EF761573B5D5E80771667FF0C270D6715080191/",
+      "keywords": [
+        "My Little Scythe",
+        "Origin Story"
+      ],
+      "created_at": "2026-12-27T17:58:02+00:00",
+      "found_at": "2026-12-27T18:53:53.944064+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3864554740",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3864554740",
+      "title": "Mystikz//Battlerz",
+      "creator": "",
+      "description": "Short Store Description (Top-of-Page Summary) MYSTIKZ // BATTLERZ is a tactical shonen-anime trading card game played on a shared 3×3 Dimensional Grid. Summon and evolve elemental Mystikz, bolt weapons directly onto your Center Portal, retrieve face-up Mana back to your hand, and clash in simultaneous ATK vs. DEF battles where every single tile move decides the match. About This Game Twelve years ago, The Fracture tore open the sky above the neon metropolis of Neo-Solis, linking Earth to Aethra—a wild dimension of volcanic warlords, abyssal leviathans, clockwork dragons, and ancient spirit guardians known as Mystikz. To contain the dimensional surge, the Dimensional Institute engineered the 3×3 Dimensional Grid. Today, Battlerz slot calibrated 50-card Data-Decks into their Rift-Link Gauntlets and duel across a tight, high-stakes tactical arena where positioning is everything. Command the 3×3 Chokepoint Grid Forget static horizontal card rows. In MYSTIKZ // BATTLERZ, both players share a 3×3 tactical board with a strict 2v2 active unit limit on 7 playable squares. Step onto flanking tiles, swap positions mid-combat, and fight for control of the single central Attack Zone—the only square that can strike the opponent's Center Portal. Never Lose to \"Mana Screw\" Again Place any card from your hand face-up into your Mana Zone—and retrieve 1 untapped Mana card back to your hand once per turn! Never lose a duel just because you had to bury your Lv. 3 Ace on Turn 1, while constantly bluffing what Battle Spells or Strong Counters you're holding in reserve. Bolt Weapons Onto Your Base Equip Center Gear directly onto your stationary Center Portal to defend your 3 Harmonic Shields and 5 Core HP. Unlike Mystikz, Center Equipment carries ATK and DEF only (no CRIT)—acting as a heavy defensive turret that blasts invaders out of the Attack Zone. Simultaneous ATK vs. DEF Beam Clashes Combat isn't passive. Stay untapped and hold Mana open to Counter your opponent's assault—even firing your own Strong Attack defensively! Both units deal damage at the exact same millisecond while Battle Spells resolve mid-clash in Last-In, First-Out (LIFO) order.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/11177053027738779858/C2E4C5784E8562ACA7E17A5804ED44CFC5A3D515/",
+      "preview": "https://images.steamusercontent.com/ugc/11177053027738779858/C2E4C5784E8562ACA7E17A5804ED44CFC5A3D515/",
+      "keywords": [
+        "Braided Skies",
+        "Duel of Meloch",
+        "Stamp Swap"
+      ],
+      "created_at": "2026-12-27T18:00:04+00:00",
+      "found_at": "2026-12-27T18:53:53.944064+00:00",
+      "is_new": true
+    },
+    {
       "id": "3862567290",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3862567290",
       "title": "Heinz's Necromunda Maps",
@@ -126,7 +288,7 @@
       ],
       "created_at": "2026-12-24T22:11:55+00:00",
       "found_at": "2026-12-26T18:54:06.796411+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3862764531",
@@ -143,7 +305,7 @@
       ],
       "created_at": "2026-12-25T08:06:25+00:00",
       "found_at": "2026-12-26T18:54:06.796411+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3863289921",
@@ -160,7 +322,7 @@
       ],
       "created_at": "2026-12-26T00:55:55+00:00",
       "found_at": "2026-12-26T18:54:06.796411+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3863403603",
@@ -176,7 +338,7 @@
       ],
       "created_at": "2026-12-26T05:51:16+00:00",
       "found_at": "2026-12-26T18:54:06.796411+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3863757905",
@@ -193,7 +355,7 @@
       ],
       "created_at": "2026-12-26T17:12:14+00:00",
       "found_at": "2026-12-26T18:54:06.796411+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3863757951",
@@ -210,7 +372,7 @@
       ],
       "created_at": "2026-12-26T17:12:19+00:00",
       "found_at": "2026-12-26T18:54:06.796411+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3862683782",
