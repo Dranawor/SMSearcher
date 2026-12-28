@@ -1,6 +1,6 @@
 {
   "scan": {
-    "completed_at": "2026-12-27T18:54:00.276952+00:00",
+    "completed_at": "2026-12-28T23:50:46.892008+00:00",
     "initialized": true,
     "baseline_keywords": [
       "Apiary",
@@ -68,15 +68,15 @@
     },
     "historical_pages_checked": 1,
     "sort": "mostrecent",
-    "started_at": "2026-12-27T18:53:53.944064+00:00",
+    "started_at": "2026-12-28T23:50:39.021140+00:00",
     "window_days": 7,
-    "created_after": 1798138453,
-    "created_before": 1798397633,
+    "created_after": 1798224840,
+    "created_before": 1798501839,
     "keywords_scanned": 29,
     "results_per_page": 50,
     "baseline_at": "2026-10-16T23:00:04.157499+00:00",
-    "last_successful_scan": "2026-12-27T18:54:00.276952+00:00",
-    "new_items_added": 10,
+    "last_successful_scan": "2026-12-28T23:50:46.892008+00:00",
+    "new_items_added": 6,
     "older_unseen_items_rejected": 0,
     "unavailable_items_rejected": 0
   },
@@ -113,6 +113,101 @@
   ],
   "items": [
     {
+      "id": "3864615954",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3864615954",
+      "title": "Shipwrekced",
+      "creator": "",
+      "description": "PLEASE NOTE THIS GAME IS IN PROCESS OF BEING IMPROVED. ALL OF THE BASIC GAMEPLAY FUNCTIONS ARE AVAILABLE BUT SOME WORK NEEDS TO BE DONE TO REFINE THE APPEARANCE. Shipwrecked: The Wild Game of Bidding, Bluffing, and Survival. Bid on a new resource card each round to reach a specified number of points. Outwit your opponents in each bid to obtain the card you want at the price you want. Balance between resource cards to generate enough income for future bids while making sure to get high point cards to achieve victory.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/17490957131212903320/C1366F2172AF7B3ECFBEBB11499E80E1836BFD4D/",
+      "preview": "https://images.steamusercontent.com/ugc/17490957131212903320/C1366F2172AF7B3ECFBEBB11499E80E1836BFD4D/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities"
+      ],
+      "created_at": "2026-12-27T19:28:12+00:00",
+      "found_at": "2026-12-28T23:50:39.021140+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3864647096",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3864647096",
+      "title": "Star Wars Outer Rim Semi Automatic",
+      "creator": "",
+      "description": "Base Game + Unfinished Business Its not my mod. I have no access to the assets. I just fixed some things from https://steamcommunity.com/sharedfiles/filedetails/?id=2951331573 which is a copy of a broken mod (link down below) as the bothered me and my playgroup completely and I think others too. Also added some things to speed up the start of the game. Fixes contain: - Replaced broken character assets with assets from: https://steamcommunity.com/sharedfiles/filedetails/?id=3240543609 - Fixed hidden but still clickable StartUp Button when reloading the game which would shuffle ALL cards and character tokens again Added: - Bag for Ambitions to draw them randomly - Bag for Random Character Pick - Simple Red Dice to decide the first player Original (broken) mod: https://steamcommunity.com/sharedfiles/filedetails/?id=2837166284",
+      "thumbnail": "https://images.steamusercontent.com/ugc/17442125281561607486/EB37D3F3C7D0C5DF4E718C6DDD3DFA7483F96C88/",
+      "preview": "https://images.steamusercontent.com/ugc/17442125281561607486/EB37D3F3C7D0C5DF4E718C6DDD3DFA7483F96C88/",
+      "keywords": [
+        "My Little Scythe",
+        "Origin Story",
+        "Red Rising"
+      ],
+      "created_at": "2026-12-27T20:17:25+00:00",
+      "found_at": "2026-12-28T23:50:39.021140+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3864696051",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3864696051",
+      "title": "Custom Unmatched Fighters Mario and Luigi",
+      "creator": "",
+      "description": "The Iconic Duo of Mario and Luigi join the battle field to defeat their foes and save the day again. This deck is more inspired by the Mario and Luigi RPG games (minus the models). By far my favorite character I have gone onto create Here is a link to their deck if you want a closer look or find other characters I have made. https://unmatched.cards/decks/9-4P/versions/OnVvt6GqX Character Ability Power-Up At the beginning of Game place 4 ? Blocks around the board. At least 1 needs to be in each zone When Mario or Luigi is in the same space as a ? take it off the board and role the item die Both fighters can only hold 1 item at a time If you want to take a new item then discard the old one Once Mario or Luigi use an item, get rid of the token Items Coin - Just a Shiny Coin Ice Flower - Cancel all effects on your opponent's card. Mushroom - Add +1 to your Card’s Value Fire Flower - You may deal 1 damage to an opposing fighter in your zone Feather - Add +1 to your movement Star - Your movement is now +2. You may move through opposing fighters. Deal 1 damage to a fighter every time your fighter moves through them",
+      "thumbnail": "https://images.steamusercontent.com/ugc/9951163573753995378/E68B6CC3B8257651850A032C8CAEDABDF877118D/",
+      "preview": "https://images.steamusercontent.com/ugc/9951163573753995378/E68B6CC3B8257651850A032C8CAEDABDF877118D/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-27T21:35:27+00:00",
+      "found_at": "2026-12-28T23:50:39.021140+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3864903275",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3864903275",
+      "title": "Custom KT24 Deathwatch Kill Team",
+      "creator": "",
+      "description": "New Deathwatch Veteran kill team i played with a few months back and i forgot to upload, they've had a few changes so i provided the unscripted models alongside the scripted ones. Based on the old 3rd edition artwork by the now late John Blanche, made to be accurate to lore based on im pretty sure 28mm scale? i made these a long time ago now, but im pretty sure its 28mm and not 32mm scale. Modeled them about a year ago and have been using variants ever since, these were my latest. Was mostly inspired by Midwinter Minis Necromunda space marines video where he did something similar. I tried making Deathwatch pauldrons and completely failed like 4 times over so i gave up and just made them normal marines.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/10659234072286057291/56C3387F3AC192603CB680F5694DA63729A569CE/",
+      "preview": "https://images.steamusercontent.com/ugc/10659234072286057291/56C3387F3AC192603CB680F5694DA63729A569CE/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-28T05:13:06+00:00",
+      "found_at": "2026-12-28T23:50:39.021140+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3864965512",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3864965512",
+      "title": "Cyberpunk RED Rulebook",
+      "creator": "",
+      "description": "The Cyberpunk RED TTRPG Sourcebook in English. If you enjoy it then consider actually buying it from the actual publishers at https://talsorianstore.com/products/cyberpunk-red-digital-edition This is my first time uploading anything to the workshop, do tell me if I messed something up. Only tested on TTS version 14.2.2",
+      "thumbnail": "https://images.steamusercontent.com/ugc/13664302641914976978/05FA0F6BADA05B2743C92C9B6BB3B5FA3447951E/",
+      "preview": "https://images.steamusercontent.com/ugc/13664302641914976978/05FA0F6BADA05B2743C92C9B6BB3B5FA3447951E/",
+      "keywords": [
+        "My Little Scythe",
+        "Red Rising"
+      ],
+      "created_at": "2026-12-28T08:27:14+00:00",
+      "found_at": "2026-12-28T23:50:39.021140+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3865040654",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3865040654",
+      "title": "Salamander Custom Army",
+      "creator": "",
+      "description": "[h1]Salamanders Army[/h1] Custom painted Salamanders miniatures for Tabletop Simulator. Vulkan's sons, forged in fire, with lava bases and glowing embers. [b]Into the fires of battle, unto the anvil of war![/b] [hr][/hr] [h1]Modding requests[/h1] Missing a unit in your Salamanders army? I take modding requests! Leave a comment below or contact me on Steam: [url=https://steamcommunity.com/profiles/76561198166254931/]My Steam profile[/url] Or if you are already part of https://discord.gg/ADNStHzDE (TTS Miniature Wargames Discord) then you can tag me @YeTaZ or DM me Please include the unit name, the weapons or loadout, and a reference picture if you have one. [hr][/hr] [h1]Support my work[/h1] This mod is free and always will be. If you enjoy it and want to support me, you can buy me a coffee. It is completely optional, but very much appreciated! [url=https://buymeacoffee.com/yetaz]Buy me a coffee[/url] [hr][/hr] [h1]Included models (78)[/h1] [b]Characters (19)[/b] [list] [*]Vulkan He'stan [*]Adrax Agatone [*]Primaris Captain [*]Captain in Gravis Armour (x2) [*]Captain in Terminator Armour [*]Phobos Captain [*]Outrider Captain on Drake (Bike) [*]Lieutenant with Combi-weapon [*]Chaplain [*]Judiciar [*]Librarian in Terminator Armour [*]Techmarine [*]Apothecary Biologis [*]Primaris Company Champion [*]Company Heroes (x2) [*]Company Veteran with Heavy Bolter [*]Ancient [/list] [b]Infantry (49)[/b] [list] [*]Intercessors (x5) + Sergeants (x2) [*]Infernus Marines (x2) + Sergeant [*]Sternguard Veterans: Bolter, Heavy Bolter, Melta, Pyreblaster [*]Bladeguard Veteran, Sergeant and Ancient [*]Hellblaster [*]Scouts: Bolter, Shotgun, Sniper + Sergeant [*]Eradicators: Melta, Multi-melta + Sergeant [*]Aggressors (x2) + Sergeants (x2) [*]Inceptors: Assault Bolters, Plasma [*]Terminators: Storm Bolter (x3), Assault, Heavy Flamer, Assault Cannon [*]Outrider on Drake (Bike) [*]Assault Intercessors (x4) + Sergeants (x3): Power Fist, Power Sword, Thunder Hammer [*]Incursors (x3) + Sergeant [/list] [b]Dreadnoughts & Warsuits (5)[/b] [list] [*]Redemptor Dreadnought [*]Redemptor Dreadnought with Flamer [*]Ballistus Dreadnought [*]Invictor Tactical Warsuit (open and closed) [/list] [b]Vehicles (5)[/b] [list] [*]Land Raider Redeemer [*]Gladiator Valiant [*]Repulsor Executioner [*]Rhino [*]Drop Pod [/list] [hr][/hr] [h1]Credits[/h1] [list] [*][b]Kitbash, painting and TTS conversion:[/b] [url=https://steamcommunity.com/profiles/76561198166254931/]Yetaz[/url] [*][b]Original sculpts and parts:[/b] GreyTide Studio [/list] Please do not reupload these models without asking me first. If you use them in your own mod, credit me with a link to my Steam profile. [i]This is an unofficial, non-commercial fan project. Warhammer 40,000 and Salamanders are trademarks of Games Workshop Ltd. This mod is not affiliated with or endorsed by Games Workshop.[/i] [h1]License & Terms of Use[/h1] By using this mod, you agree to the following terms. They apply to my own work: the kitbashes, paint jobs, textures and Tabletop Simulator conversions. [b]You are allowed to:[/b] [list] [*]Use these models for free in your own Tabletop Simulator games, with friends or online [*]Share the link to this Workshop page [*]Make screenshots, videos and streams with these models [/list] [b]You are NOT allowed to do the following without my written approval:[/b] [list] [*]Recolor, retexture or repaint the models [*]Edit, kitbash or convert the models, or use parts of them [*]Reupload the models or textures, on Steam or anywhere else [*]Include the models in your own public mod or collection of assets [*]Sell the models or use them commercially in any way [*]Claim this work as your own [/list] [b]Want to change something? Just ask![/b] Send me a message on [url=https://steamcommunity.com/profiles/76561198166254931/]Steam[/url] and tell me which model you want to use, what you want to change and where you want to share it. Please wait for my approval before you start. No reply does not mean yes. [b]What happens if you break these terms?[/b] [list] [*]Your permission to use my work ends immediately [*]I will ask you to remove the content [*]If it is not removed, I may report it to Steam and submit a copyright (DMCA) takedown request [*]Steam may then remove your upload and take action against your account [*]I may refuse any future requests from you [/list] [i]Original parts by other creators remain their property and are covered by their own licenses. These terms do not replace or limit those licenses.[/i]",
+      "thumbnail": "https://images.steamusercontent.com/ugc/9577121606084563093/B1C2001D654A037BE4E800DBD81003F4B9A6D3D7/",
+      "preview": "https://images.steamusercontent.com/ugc/9577121606084563093/B1C2001D654A037BE4E800DBD81003F4B9A6D3D7/",
+      "keywords": [
+        "My Little Scythe",
+        "Origin Story"
+      ],
+      "created_at": "2026-12-28T11:53:30+00:00",
+      "found_at": "2026-12-28T23:50:39.021140+00:00",
+      "is_new": true
+    },
+    {
       "id": "3863289998",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3863289998",
       "title": "Splendor: Pokémon (Automation and AI)",
@@ -128,7 +223,7 @@
       ],
       "created_at": "2026-12-26T00:56:03+00:00",
       "found_at": "2026-12-27T18:53:53.944064+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3863845992",
@@ -143,7 +238,7 @@
       ],
       "created_at": "2026-12-26T19:16:44+00:00",
       "found_at": "2026-12-27T18:53:53.944064+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3864076628",
@@ -159,7 +254,7 @@
       ],
       "created_at": "2026-12-27T02:17:29+00:00",
       "found_at": "2026-12-27T18:53:53.944064+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3864212498",
@@ -174,7 +269,7 @@
       ],
       "created_at": "2026-12-27T08:11:15+00:00",
       "found_at": "2026-12-27T18:53:53.944064+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3864336567",
@@ -191,7 +286,7 @@
       ],
       "created_at": "2026-12-27T12:32:09+00:00",
       "found_at": "2026-12-27T18:53:53.944064+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3864338121",
@@ -208,7 +303,7 @@
       ],
       "created_at": "2026-12-27T12:35:00+00:00",
       "found_at": "2026-12-27T18:53:53.944064+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3864366298",
@@ -223,7 +318,7 @@
       ],
       "created_at": "2026-12-27T13:22:43+00:00",
       "found_at": "2026-12-27T18:53:53.944064+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3864496072",
@@ -239,7 +334,7 @@
       ],
       "created_at": "2026-12-27T16:34:55+00:00",
       "found_at": "2026-12-27T18:53:53.944064+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3864553260",
@@ -255,7 +350,7 @@
       ],
       "created_at": "2026-12-27T17:58:02+00:00",
       "found_at": "2026-12-27T18:53:53.944064+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3864554740",
@@ -272,7 +367,7 @@
       ],
       "created_at": "2026-12-27T18:00:04+00:00",
       "found_at": "2026-12-27T18:53:53.944064+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3862567290",
