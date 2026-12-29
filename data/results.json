@@ -1,6 +1,6 @@
 {
   "scan": {
-    "completed_at": "2026-12-28T23:50:46.892008+00:00",
+    "completed_at": "2026-12-29T21:15:01.359163+00:00",
     "initialized": true,
     "baseline_keywords": [
       "Apiary",
@@ -68,15 +68,15 @@
     },
     "historical_pages_checked": 1,
     "sort": "mostrecent",
-    "started_at": "2026-12-28T23:50:39.021140+00:00",
+    "started_at": "2026-12-29T21:14:55.399067+00:00",
     "window_days": 7,
-    "created_after": 1798224840,
-    "created_before": 1798501839,
+    "created_after": 1798329046,
+    "created_before": 1798578895,
     "keywords_scanned": 29,
     "results_per_page": 50,
     "baseline_at": "2026-10-16T23:00:04.157499+00:00",
-    "last_successful_scan": "2026-12-28T23:50:46.892008+00:00",
-    "new_items_added": 6,
+    "last_successful_scan": "2026-12-29T21:15:01.359163+00:00",
+    "new_items_added": 9,
     "older_unseen_items_rejected": 0,
     "unavailable_items_rejected": 0
   },
@@ -113,6 +113,146 @@
   ],
   "items": [
     {
+      "id": "3865535417",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3865535417",
+      "title": "Bingus Wars",
+      "creator": "",
+      "description": "A wargame based off of the gameplay of a team-based shooter - originally meant to be a tabletop version of TF2 which eventually evolved into something of its own. Control one of four colorful factions, kit out your army's loadouts with a whole arsenal of weapons, and fight your opponents on large maps over one of four different objectives. - - - Bingus Wars is not wholly complete, but should be in a playable state as of now, each faction has about as much content as the others, though the end goal is to have every class be available to each race. Feel free to use any weapons on any faction if you want to, the faction-specific weapons are not a balance feature, they are there because they look cool. Do yell at me for any bugs or unclear information. I plan on returning to this again someday and ironing out any kinks.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/17803827085511301960/B7DB24A5FD96642905FC7DFCDC36CF226FA25EA3/",
+      "preview": "https://images.steamusercontent.com/ugc/17803827085511301960/B7DB24A5FD96642905FC7DFCDC36CF226FA25EA3/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-12-29T02:38:27+00:00",
+      "found_at": "2026-12-29T21:14:55.399067+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3865540188",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3865540188",
+      "title": "Trench Crusade - From Below",
+      "creator": "",
+      "description": "She Saint on my Soil till I",
+      "thumbnail": "https://images.steamusercontent.com/ugc/16853216320423217212/CD586EFCF97B66C8D595124CB18B2BF1E8F3851B/",
+      "preview": "https://images.steamusercontent.com/ugc/16853216320423217212/CD586EFCF97B66C8D595124CB18B2BF1E8F3851B/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-29T02:50:23+00:00",
+      "found_at": "2026-12-29T21:14:55.399067+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3865543299",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3865543299",
+      "title": "Darla Dimple (Cats Don't Dance) - Disney Villainous",
+      "creator": "",
+      "description": "America's sweetheart, lover of animals and children, Darla Dimple joins Villainous. Manipulative and bigoted, Darla will do anything to keep her influence over Hollywood and make sure that animals will never work in her city again!",
+      "thumbnail": "https://images.steamusercontent.com/ugc/10545632853908605924/9922354EC06D35E4D23B278D6F3F5DE738B02C41/",
+      "preview": "https://images.steamusercontent.com/ugc/10545632853908605924/9922354EC06D35E4D23B278D6F3F5DE738B02C41/",
+      "keywords": [
+        "Between Two Cities"
+      ],
+      "created_at": "2026-12-29T02:59:19+00:00",
+      "found_at": "2026-12-29T21:14:55.399067+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3865679537",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3865679537",
+      "title": "Barbarossa Crimea",
+      "creator": "",
+      "description": "Reference sheets (in Russian) are located below the map, from left to right. Alt: zoom in. Numbers above the letters: switch page. 1 Setup 2 Symbols 3 How to read counters 1 Terrain 2 Movement 1 Combat results 1 Retreat, surrender, and breakthrough 1 Air power 2 Air power and USSR losses 3 Air power and Axis losses 1 Artillery and HQs 2 Super-heavy artillery: examples 3 Super-heavy artillery: results Original English materials on the table: Perekop • September 24 – October 1, 1941 • Turns 48–51 F: flip counter. Alt: zoom in. R: roll a D10 (10 = 0). Tables: hover your cursor and press the number above the letters. Bottom left: 1 terrain, 2 movement, 3 symbols, 4 reading counters. Top right: 1 combat, 2 retreat, 3 artillery and HQ, 4–5 heavy artillery. Bottom right: 1 air power, 2 USSR, 3 Axis. Axis: hold hexes 3606, 3705, 3708, and 3808 by the end of turn 51, while losing no more than 5 steps. Otherwise, the USSR wins. Regiment A (2-2-5) represents an unnamed reinforcement regiment arriving on turn 49. The game’s playbook and rulebook are included. This is the first introductory scenario; I may create more scenarios later. Enjoy the game! ------------------------------------------------------ Памятки RU под картой, слева направо. Alt: увеличить. Цифры над буквами: сменить страницу. 1 Расстановка 2 Условные знаки 3 Как читать фишки 1 Местность 2 Движение 1 Результаты боя 1 Отход, капитуляция и прорыв 1 Авиация 2 Авиация и потери СССР 3 Авиация и потери Оси 1 Артиллерия и штабы 2 Сверхтяжёлая артиллерия: примеры 3 Сверхтяжёлая артиллерия: результаты Английские оригиналы на столе: Перекоп • 24 сентября – 1 октября 1941 • Ходы 48–51 F: перевернуть фишку. Alt: увеличить. R: бросить D10 (10 = 0). Таблицы: наведите курсор и нажмите цифру над буквами. Слева внизу: 1 местность, 2 движение, 3 обозначения, 4 чтение фишек. Справа вверху: 1 бой, 2 отступление, 3 артиллерия и штаб, 4–5 тяжёлая артиллерия. Справа внизу: 1 авиация, 2 СССР, 3 Ось. Ось: удержать 3606, 3705, 3708, 3808 к концу хода 51, потеряв не более 5 ступеней. Иначе побеждает СССР. Полк A (2-2-5) представляет безымянный полк подкрепления хода 49. Плейбук и Рулбук игры есть, это первый обучающий сценарий в дальнейшем может быть сделаю еще сценарии, приятной игры",
+      "thumbnail": "https://images.steamusercontent.com/ugc/10856299008993265895/C953B6959847280FDEDD9023E6C5A1F6783E4227/",
+      "preview": "https://images.steamusercontent.com/ugc/10856299008993265895/C953B6959847280FDEDD9023E6C5A1F6783E4227/",
+      "keywords": [
+        "Origin Story",
+        "Rolling Realms"
+      ],
+      "created_at": "2026-12-29T09:44:40+00:00",
+      "found_at": "2026-12-29T21:14:55.399067+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3865718233",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3865718233",
+      "title": "Garden Rush [Scripted]",
+      "creator": "",
+      "description": "[url=https://boardgamegeek.com/boardgame/327082/garden-rush][img]https://i.ibb.co/SXXCqBvW/cta-bgg.png[/img][/url] [url=https://steamcommunity.com/id/Malixx]ABOUT THIS MOD[/url] [img]https://i.ibb.co/pB4pBJWm/separator.png[/img] Garden Rush is a two-player, tile-placement battle game in a vegetable garden in which players race to grow vegetables in their garden and fill their basket before their neighbor. Careful planning is needed to plant each vegetable in its unique pattern for future harvesting, while keeping an eye on the conveyor belt shared between the gardens. Players place one tile per turn to build their garden, following the harvesting patterns for each vegetable. Extra abilities, including Take That options, can be gained by using special tiles on the board or on the scoring track. The first player to reach 40 points or who has the highest score when the tiles run out, wins. [h3]Key Features[/h3] • One-Click Setup • Auto-Refilling Cards • Random First Player Selection • Snap Points • Custom Table Design [url=https://steamcommunity.com/id/Malixx]CREDITS[/url] [img]https://i.ibb.co/pB4pBJWm/separator.png[/img] [b]Designer:[/b] Ki Mansell [b]Artist:[/b] Paul Mafayon [b]Publisher:[/b] Space Cowboys [b]Modder:[/b] Malixx [code][b]Disclaimer[/b]: This is a non-official, fan-made mod. All rights and trademarks related to this game remain the property of their original creators and publishers. This project is not affiliated with or supported by the official creators or publishers. It is shared out of passion to help players discover the original game. If you enjoy this mod, please support the creators by purchasing the official game. For any removal requests, please contact me at [b]malixx.quilt499@slmail.me[/b] and I will respond promptly.[/code]",
+      "thumbnail": "https://images.steamusercontent.com/ugc/13154386313571066801/40F352A355BD91F0684E74DAE1837F366C4CC2D1/",
+      "preview": "https://images.steamusercontent.com/ugc/13154386313571066801/40F352A355BD91F0684E74DAE1837F366C4CC2D1/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "Origin Story"
+      ],
+      "created_at": "2026-12-29T11:28:10+00:00",
+      "found_at": "2026-12-29T21:14:55.399067+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3865736935",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3865736935",
+      "title": "Cyberpunk 2077 Vehicles",
+      "creator": "",
+      "description": "As usual Ive ported over some stuff for a custom game im running with friends and thought some other people might get some use outta them! This includes the 3 Basilisk varients (kurt hansens dogtown one, nomad and the militech one along with a custom transport varient). The militech minotaur and the chimera from the Phanton libertry dlc Sorry if theyre a little bad quality (especially the chimera) the route I took takes a lot of time to get all the textures ported over if I wanted the quality any higher so ive decreased the vertecies and texture qualities. Shouldnt be too noticable (Minus the chimera which came out kinda rough).",
+      "thumbnail": "https://images.steamusercontent.com/ugc/13054855983237638888/5C93633246BD6978EB1FE5593D467468592E0FC9/",
+      "preview": "https://images.steamusercontent.com/ugc/13054855983237638888/5C93633246BD6978EB1FE5593D467468592E0FC9/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-29T12:07:26+00:00",
+      "found_at": "2026-12-29T21:14:55.399067+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3865889446",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3865889446",
+      "title": "18EB V2 EN",
+      "creator": "",
+      "description": "Designed by Michael Carter, Jeremy Long, and Alexandra Sime. Self-Published in 2020 For 2-4 players in about 300 Minutes NOTE: Version 2.01 Following Description taken from Boardgamegeek: 18EB is an 18xx game in the spirit of Francis Tresham's 1829 for 2-4 players set in the Dungeons and Dragons Eberron fantasy campaign world. Specific elements of Eberron's history were used as inspiration for gameplay mechanics unique to 18EB. During the pre-Galifar era, the continent of Khorvaire was home to many small and fractious nations. 18EB (Unification) models this disconnected collection of nations as independent Minor Companies and 5-share Majors. A merger mechanic in the mid-game allows the 5-share Companies to become 10-share Major Companies (one of the Five Nations). At Phase 5, the Day of Mourning takes place, destroying all infrastructure in the nation of Cyre and adding a 6th Major Company: The Mournland. The White Arch Bridge between Thaliost and Rekkenmark is also destroyed, severing the board into a relatively sparse eastern half, and a relatively dense western half. The Companies must then undertake a period of Reconstruction to rejoin the two halves of the board and maximize their revenue from east-west routes during the end-game. Rulebook can be found in game. Local PnP assets - Five Nations v2.01 Scripted with GC2's 18Engine Github",
+      "thumbnail": "https://images.steamusercontent.com/ugc/11946587691287176672/0FF4BC455FDE89595DFA9EAEA1F0C44F559D01FD/",
+      "preview": "https://images.steamusercontent.com/ugc/11946587691287176672/0FF4BC455FDE89595DFA9EAEA1F0C44F559D01FD/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities"
+      ],
+      "created_at": "2026-12-29T16:36:04+00:00",
+      "found_at": "2026-12-29T21:14:55.399067+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3865893947",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3865893947",
+      "title": "【中文】上古卷轴：第二纪元的背叛者 Elder Scrolls: Betrayal of the Second Era",
+      "creator": "",
+      "description": "汉化版The Elder Scrolls: BotSE, by Chip Theory Games. Buy here: https://chiptheorygames.com/games/the-elder-scrolls/ Back new goodies: https://gamefound.com/en/projects/chip-theory-games/the-elder-scrolls-heroes-of-tamriel#/section/project-stor v4.1 Updates: - improved player and enemy chip actions and counters - conflict encounters will now broadcast a tip about using automatic setup buttons -Correct page #'s in gazateers for easier use -Town action tracker buttons Fixes: - chips no longer errantly joint to each other when stacked - fixed broken in the UK imgur hosted graphic for the dice rollers - town encounter inn button now properly clears cooldown track as well as restoring HP - Fixed province map zone getting deleted on Cleanup Session, which broke all sorts of stuff in a cleaned up and re-setup session - Skyrim Siege Encounter button now properly cleans up on an End of Session Cleanup - setup/cleanup encounter button once more behaves properly with unstable encounters and dice rolls - defeating an enemy with a status effect dice works as intended to clear both chip & die once again - Clear Player area button properly destructs on character race selection v4 More notes incoming.. - Dungeon and encounter auto-setups. For encounters, top of card will setup encounter - Physical dice tray bags back in. pretty and functional! - new fancy XML ui controls for HP /Cooldowns /xp /day. Sit in a seat for optimal use - added a UI option to specify which enemy type will be drawn from bag - implemented a custom enemy dice roller UI - defeated enemies will now also return any status dice on their chips while being defeated - removed right click context menu on skill token bag, instead added a checkbox for True Solo setup to more easily set skill token bag for True Solo - added handy references for province effects, end of session XP, battle types, and more. big thanks to discord user @peterc for granting permission to use his stellar assets! - reworked cooldown scripting, added a small bit of animation to better show handling of overfatigue dice moving to right side of track - fixed Skyrim's Native tooltip on enemy chips - identified and fixed slightly errant snap points on player mats - found another issue with province effect code that broke the scripting after a no icon encounter card drawn, fixed it - fixed class card setup spawning an extra copy of the class card on top of the deck - fixed Round Counter Die occasionally visually resetting itself oddly after a Clear Battle button click - Orc Marauder / Orc Bandit (VW enemy chip) will rename itself correctly when placed into own province bag - Set HP to 0 and Mark Enemy context menus on chips no longer require being seated at a particular color v3.1 Province effect scripted button More scan updates v3: Just about everything is updated! Session 2/3 Progression scripting. No more rebuilding characters! Table layout, dice storage and region elements optimized to help table run much quicker/smoother Character builder scripted tools Dice tooltips w/ skill information Monster chip / status die tooltip to display ability information Fully scripted day1 and town encounter setup R-Click context menu on enemy chips to set Hp to zero, make companion etc New model based tiles that should snap better Dice movement drop pad, for those that do not like to use the programmable hotkeys re-scanned many elements rebuilt playermats to more closely mimic real product",
+      "thumbnail": "https://images.steamusercontent.com/ugc/14588038934449424214/759DD33F577D8643851B302EB2424CD166E93DA6/",
+      "preview": "https://images.steamusercontent.com/ugc/14588038934449424214/759DD33F577D8643851B302EB2424CD166E93DA6/",
+      "keywords": [
+        "Rolling Realms"
+      ],
+      "created_at": "2026-12-29T16:43:39+00:00",
+      "found_at": "2026-12-29T21:14:55.399067+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3865939825",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3865939825",
+      "title": "The Lamplighter",
+      "creator": "",
+      "description": "You choose who pays for the dark. The Lamplighter is a solo card game. Travelers cross a dangerous road at night, one lane at a time. The shadows waiting for them carry gloom, and somebody has to take it: the travelers, your lamps, your purse, or you. Deliver enough travelers to the Gate before the gloom runs out. 1 player, ages 16+, 20 to 40 minutes. How to start: load the table and press \"Learn to play\". The guided first game teaches every card in five short rounds. What is included: - 16 single scenarios, and a campaign with upgrades - Two ways to play: the table moves the pieces and applies the rules, or you move every card and piece by hand with a helper beside you - Retail and deluxe pieces All art is placeholder art. A game by Scott Kabel. Questions and comments: kabeltopgames@gmail.com",
+      "thumbnail": "https://images.steamusercontent.com/ugc/13676371553831045823/870B5DADC6ED06D7FC5AFC7A6B830A3FECE754EB/",
+      "preview": "https://images.steamusercontent.com/ugc/13676371553831045823/870B5DADC6ED06D7FC5AFC7A6B830A3FECE754EB/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities"
+      ],
+      "created_at": "2026-12-29T17:55:41+00:00",
+      "found_at": "2026-12-29T21:14:55.399067+00:00",
+      "is_new": true
+    },
+    {
       "id": "3864615954",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3864615954",
       "title": "Shipwrekced",
@@ -126,7 +266,7 @@
       ],
       "created_at": "2026-12-27T19:28:12+00:00",
       "found_at": "2026-12-28T23:50:39.021140+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3864647096",
@@ -143,7 +283,7 @@
       ],
       "created_at": "2026-12-27T20:17:25+00:00",
       "found_at": "2026-12-28T23:50:39.021140+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3864696051",
@@ -158,7 +298,7 @@
       ],
       "created_at": "2026-12-27T21:35:27+00:00",
       "found_at": "2026-12-28T23:50:39.021140+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3864903275",
@@ -173,7 +313,7 @@
       ],
       "created_at": "2026-12-28T05:13:06+00:00",
       "found_at": "2026-12-28T23:50:39.021140+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3864965512",
@@ -189,7 +329,7 @@
       ],
       "created_at": "2026-12-28T08:27:14+00:00",
       "found_at": "2026-12-28T23:50:39.021140+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3865040654",
@@ -205,7 +345,7 @@
       ],
       "created_at": "2026-12-28T11:53:30+00:00",
       "found_at": "2026-12-28T23:50:39.021140+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3863289998",
