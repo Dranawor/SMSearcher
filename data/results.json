@@ -1,6 +1,6 @@
 {
   "scan": {
-    "completed_at": "2026-12-29T21:15:01.359163+00:00",
+    "completed_at": "2026-12-30T23:51:32.864958+00:00",
     "initialized": true,
     "baseline_keywords": [
       "Apiary",
@@ -68,15 +68,15 @@
     },
     "historical_pages_checked": 1,
     "sort": "mostrecent",
-    "started_at": "2026-12-29T21:14:55.399067+00:00",
+    "started_at": "2026-12-30T23:51:25.371436+00:00",
     "window_days": 7,
-    "created_after": 1798329046,
-    "created_before": 1798578895,
+    "created_after": 1798406101,
+    "created_before": 1798674685,
     "keywords_scanned": 29,
     "results_per_page": 50,
     "baseline_at": "2026-10-16T23:00:04.157499+00:00",
-    "last_successful_scan": "2026-12-29T21:15:01.359163+00:00",
-    "new_items_added": 9,
+    "last_successful_scan": "2026-12-30T23:51:32.864958+00:00",
+    "new_items_added": 11,
     "older_unseen_items_rejected": 0,
     "unavailable_items_rejected": 0
   },
@@ -113,6 +113,178 @@
   ],
   "items": [
     {
+      "id": "3866080170",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3866080170",
+      "title": "Samba debug",
+      "creator": "",
+      "description": "two small decks on table. the face up deck works as expected. the face down deck, using similar code fails to show the UI which is positioned above the deck with corresponding code. (just changing the UI z coordinate) You can see the UI if you hold the deck off the table and flip it.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/15682237294949297844/8BCC4531802A2A72E312E37AE922F610A7854C99/",
+      "preview": "https://images.steamusercontent.com/ugc/15682237294949297844/8BCC4531802A2A72E312E37AE922F610A7854C99/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities"
+      ],
+      "created_at": "2026-12-29T21:47:34+00:00",
+      "found_at": "2026-12-30T23:51:25.371436+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3866161287",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3866161287",
+      "title": "Les Petits Chevaux - Ludo",
+      "creator": "",
+      "description": "Created this mod to play the og ludo game with my girlfriend so if anyone want to play it you can too !",
+      "thumbnail": "https://images.steamusercontent.com/ugc/9320668016515363282/58F8C28866E7FC9F5AC7E2D9BF55E92AC32F7C20/",
+      "preview": "https://images.steamusercontent.com/ugc/9320668016515363282/58F8C28866E7FC9F5AC7E2D9BF55E92AC32F7C20/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-30T00:31:48+00:00",
+      "found_at": "2026-12-30T23:51:25.371436+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3866223120",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3866223120",
+      "title": "Music Chip Deep Rock Galactic OST",
+      "creator": "",
+      "description": "A Music Chip of my favorites themes of Deep Rock Galactic. I made it specifically for the DRG Board Game but you are free to use it as you wish. Made using The Music Box Mod from SleepyTheSlimeKing. https://steamcommunity.com/sharedfiles/filedetails/?id=3114355269&searchtext=music+vox",
+      "thumbnail": "https://images.steamusercontent.com/ugc/16063726200964106834/26BFA48444EC2A1416F57026FB9C6F60654EAFED/",
+      "preview": "https://images.steamusercontent.com/ugc/16063726200964106834/26BFA48444EC2A1416F57026FB9C6F60654EAFED/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-30T03:03:45+00:00",
+      "found_at": "2026-12-30T23:51:25.371436+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3866228150",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3866228150",
+      "title": "[PT-BR] Magical Athlete: Second Wind",
+      "creator": "",
+      "description": "SOBRE ESSE MOD Magical Athlete é um jogo de corrida de puro caos! Role um dado e mova seu corredor aquele número de espaços — mas todos os corredores têm habilidades malucas que quebram o jogo. Corra quatro vezes e, no final, quem tiver mais pontos vence! Antes das corridas começarem, os jogadores vão recrutar os quatro corredores que terão no jogo e escolher, antes de cada corrida, qual usar. As corridas alternam entre o lado \"suave\" do tabuleiro e o lado \"selvagem\" do tabuleiro. Uma corrida termina assim que dois corredores cruzam a linha de chegada — geralmente, apenas esses dois jogadores recebem pontos. Principais Recursos • Preparação Automatizada • Cartas & Elementos Nomeados • Snap Points CREDITOS Designer: Richard Garfield, Takashi Ishida Artista: Angela Kirkwood Editora: CMYK / Asmodee (Galápagos) Tradução: Pedro Raphael Modder Original: Malixx",
+      "thumbnail": "https://images.steamusercontent.com/ugc/13304728270587353561/B9909DB232E5ACDC4C0BFFBF128863BCB24A2D29/",
+      "preview": "https://images.steamusercontent.com/ugc/13304728270587353561/B9909DB232E5ACDC4C0BFFBF128863BCB24A2D29/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-12-30T03:17:04+00:00",
+      "found_at": "2026-12-30T23:51:25.371436+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3866230686",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3866230686",
+      "title": "Music Chip Root",
+      "creator": "",
+      "description": "A Music Chip I made for my Root games. Just the first two songs are actually from the official digital vesion of Root, all the other songs are from other sources but I think they fit into the games. Many of the songs where found in this video from the Board Game Ambience channel. https://www.youtube.com/watch?v=8zsSE1YlwAI Made using The Music Box Mod from SleepyTheSlimeKing. https://steamcommunity.com/sharedfiles/filedetails/?id=3114355269&searchtext=music+vox",
+      "thumbnail": "https://images.steamusercontent.com/ugc/15500128418032233315/2AD2DB53D294E83098C2E5DAA01EB0242CFCBD82/",
+      "preview": "https://images.steamusercontent.com/ugc/15500128418032233315/2AD2DB53D294E83098C2E5DAA01EB0242CFCBD82/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-30T03:24:40+00:00",
+      "found_at": "2026-12-30T23:51:25.371436+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3866294492",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3866294492",
+      "title": "Fire Emblem Fates MTG Commander Deck",
+      "creator": "",
+      "description": "Back with another Homebrew commander deck! This is a conquest themed fire emblem fates deck using Black and Blue mana -- themed around milling cards + attacking with a lot of creatures to buff your commander. I think i did better than my ledgerbound deck in regards to color accuracy, but this is mostly just for fun -- always love feedback. Art used is from either the Cipher 0 Fe card game or concept art / game screenshots",
+      "thumbnail": "https://images.steamusercontent.com/ugc/10626919946492569714/3E17A30382720E4D8DB2D7412A4C5ABF7E496F4E/",
+      "preview": "https://images.steamusercontent.com/ugc/10626919946492569714/3E17A30382720E4D8DB2D7412A4C5ABF7E496F4E/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-30T06:24:56+00:00",
+      "found_at": "2026-12-30T23:51:25.371436+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3866518626",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3866518626",
+      "title": "You're Getting Old",
+      "creator": "",
+      "description": "You're Getting Old A party game for you and your aging friends Have you ever scrolled Spotify's top 100 and wondered who any of these people are? Or decided that 8 PM is too late to start a movie? Bad news: you're getting old. Each round, someone reads a card with two prompts. If you've said or done what's on the OLD side, your avocado moves one space up the Path to Getting Old. Then comes REDEEM, a chance to prove you've still got it and move back down. The first player to reach the end loses, and whoever is lowest on the path wins, officially the youngest at heart. So grab your side parts, skinny jeans and craft beer, and find out who's aging fastest. Players: 2 to 6 Ages: 18 to 45, according to the box Play time: about 30 minutes In the box: 300 cards, 6 path cards and 6 avocados Publisher: Vango",
+      "thumbnail": "https://images.steamusercontent.com/ugc/17155935181978455542/28FF4EA70F8B8F2143F1D47925A1FBA45B58A160/",
+      "preview": "https://images.steamusercontent.com/ugc/17155935181978455542/28FF4EA70F8B8F2143F1D47925A1FBA45B58A160/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities"
+      ],
+      "created_at": "2026-12-30T15:02:34+00:00",
+      "found_at": "2026-12-30T23:51:25.371436+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3866542887",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3866542887",
+      "title": "Goren's bridge for two",
+      "creator": "",
+      "description": "the original goren's bridge for two now on tabletop simulator!",
+      "thumbnail": "https://images.steamusercontent.com/ugc/16870525136001617537/218E9407FC7FAB0FAABC6E147626E9EFAE418678/",
+      "preview": "https://images.steamusercontent.com/ugc/16870525136001617537/218E9407FC7FAB0FAABC6E147626E9EFAE418678/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "Origin Story"
+      ],
+      "created_at": "2026-12-30T15:39:54+00:00",
+      "found_at": "2026-12-30T23:51:25.371436+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3866621659",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3866621659",
+      "title": "xcom forest",
+      "creator": "",
+      "description": "This is a map building and saving system that is intended to support all sizes of Warhammer 40k, Combat Patrol, Kill Team, and even Age of Sigmar. Gone are the days of Additive Loading, and of needing a separate mod for each individual map! The saver tool creates a card that stores the map on it. You can then store these cards on the game table of choice, stack these cards in a deck for randomized selection, and save them all as a single object for easy transportation between mods. This also allows you to only need a single mod to upload all of your maps! The way this works is it saves the same save data that the game uses for a saved game/object, directly into the card itself. Clicking \"Load Map\" does the exact same thing as additive loading. There are a lot of details that are good to know about this map builder and the saving tool/map cards, so please be sure to read all of the note on the table before diving in! If you find any terrain or mat images you would like added, let me know on Discord! https://discord.com/invite/tts40k If you get an error when you try to save your map, and you brought terrain in from an outside source, it's most likely because a piece of terrain has scripting on it! The Map Builder cannot save anything with scripting on it.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/14099222211162880222/863364FD44A365050C2EE08E9439A136833326FB/",
+      "preview": "https://images.steamusercontent.com/ugc/14099222211162880222/863364FD44A365050C2EE08E9439A136833326FB/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities"
+      ],
+      "created_at": "2026-12-30T17:43:07+00:00",
+      "found_at": "2026-12-30T23:51:25.371436+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3866764925",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3866764925",
+      "title": "Лови Зерно (Seize the Bean)",
+      "creator": "",
+      "description": "You are a seasoned barista, skilled in the craft of coffee. You've had it with your day-job and set out to open your own café in the beautiful, diverse and thriving city of Berlin. Competing against other up-and-coming cafés, you set out to be the best, no matter the cost! Seize the Bean is a thematic deck builder with brutal resource management, card drafting, set collection, engine building, modular setup and wild components! Players compete to get the most good reviews by the end of the game. They do so by successfully serving customers in their line. Each turn will provide them limited actions which they can use to attract certain types of customers, gain resources, or even boost their actions for more effective results. By looking for opportunities in the ever-changing city, the players can take the right products and upgrades and build up their shop and clientele to victory. --- We've been fully funded on Kickstarter! So if you'd like to own a physical copy please come pre-order at: http://preorder.seizethebean.com View our WIP rulebook here: http://rulebook.seizethebean.com Give us your feedback at: http://feedback.seizethebean.com Join us on our Discord server: http://discord.qualitybeast.com Or join our Play-testers' Guild: http://playtest.qualitybeast.com And lastly, follow along via updates: http://newsletter.qualitybeast.com",
+      "thumbnail": "https://images.steamusercontent.com/ugc/16795961908720154540/A8193D848CACF5CF998CCAF5FD824BBB70F55E68/",
+      "preview": "https://images.steamusercontent.com/ugc/16795961908720154540/A8193D848CACF5CF998CCAF5FD824BBB70F55E68/",
+      "keywords": [
+        "Between Two Cities"
+      ],
+      "created_at": "2026-12-30T21:20:18+00:00",
+      "found_at": "2026-12-30T23:51:25.371436+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3866797927",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3866797927",
+      "title": "Cartoon Network: Crossover Crisis",
+      "creator": "",
+      "description": "A tabletop simulator adaptation of the 2016 deck-building card game. Based on properties that belong to Cartoon Network. This is my first tabletop game. Excuse the cropped cards at times. See notebook > author's notes for gameplay details & reccomendations",
+      "thumbnail": "https://images.steamusercontent.com/ugc/11775648853270394121/5CF7D8212A1402F4FD86B9733C85A1C1CAAB3646/",
+      "preview": "https://images.steamusercontent.com/ugc/11775648853270394121/5CF7D8212A1402F4FD86B9733C85A1C1CAAB3646/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-30T22:09:09+00:00",
+      "found_at": "2026-12-30T23:51:25.371436+00:00",
+      "is_new": true
+    },
+    {
       "id": "3865535417",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3865535417",
       "title": "Bingus Wars",
@@ -125,7 +297,7 @@
       ],
       "created_at": "2026-12-29T02:38:27+00:00",
       "found_at": "2026-12-29T21:14:55.399067+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3865540188",
@@ -140,7 +312,7 @@
       ],
       "created_at": "2026-12-29T02:50:23+00:00",
       "found_at": "2026-12-29T21:14:55.399067+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3865543299",
@@ -155,7 +327,7 @@
       ],
       "created_at": "2026-12-29T02:59:19+00:00",
       "found_at": "2026-12-29T21:14:55.399067+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3865679537",
@@ -171,7 +343,7 @@
       ],
       "created_at": "2026-12-29T09:44:40+00:00",
       "found_at": "2026-12-29T21:14:55.399067+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3865718233",
@@ -188,7 +360,7 @@
       ],
       "created_at": "2026-12-29T11:28:10+00:00",
       "found_at": "2026-12-29T21:14:55.399067+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3865736935",
@@ -203,7 +375,7 @@
       ],
       "created_at": "2026-12-29T12:07:26+00:00",
       "found_at": "2026-12-29T21:14:55.399067+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3865889446",
@@ -219,7 +391,7 @@
       ],
       "created_at": "2026-12-29T16:36:04+00:00",
       "found_at": "2026-12-29T21:14:55.399067+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3865893947",
@@ -234,7 +406,7 @@
       ],
       "created_at": "2026-12-29T16:43:39+00:00",
       "found_at": "2026-12-29T21:14:55.399067+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3865939825",
@@ -250,7 +422,7 @@
       ],
       "created_at": "2026-12-29T17:55:41+00:00",
       "found_at": "2026-12-29T21:14:55.399067+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3864615954",
