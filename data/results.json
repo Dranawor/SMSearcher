@@ -1,6 +1,6 @@
 {
   "scan": {
-    "completed_at": "2026-12-30T23:51:32.864958+00:00",
+    "completed_at": "2026-12-31T20:56:37.771807+00:00",
     "initialized": true,
     "baseline_keywords": [
       "Apiary",
@@ -68,15 +68,15 @@
     },
     "historical_pages_checked": 1,
     "sort": "mostrecent",
-    "started_at": "2026-12-30T23:51:25.371436+00:00",
+    "started_at": "2026-12-31T20:56:32.262982+00:00",
     "window_days": 7,
-    "created_after": 1798406101,
-    "created_before": 1798674685,
+    "created_after": 1798501892,
+    "created_before": 1798750592,
     "keywords_scanned": 29,
     "results_per_page": 50,
     "baseline_at": "2026-10-16T23:00:04.157499+00:00",
-    "last_successful_scan": "2026-12-30T23:51:32.864958+00:00",
-    "new_items_added": 11,
+    "last_successful_scan": "2026-12-31T20:56:37.771807+00:00",
+    "new_items_added": 7,
     "older_unseen_items_rejected": 0,
     "unavailable_items_rejected": 0
   },
@@ -113,6 +113,119 @@
   ],
   "items": [
     {
+      "id": "3866922479",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3866922479",
+      "title": "MAGIC! UNOV5.0.1 Nancy Patch! Tabletop 2.0",
+      "creator": "",
+      "description": "Hello! This tabletop was originally made by a user named claytaj. All I did was fix it for Tabletop 2.0",
+      "thumbnail": "https://images.steamusercontent.com/ugc/18060259647175781531/3369FDF0CE65DCF7C0C88712C694583112DC8D37/",
+      "preview": "https://images.steamusercontent.com/ugc/18060259647175781531/3369FDF0CE65DCF7C0C88712C694583112DC8D37/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-12-31T02:24:12+00:00",
+      "found_at": "2026-12-31T20:56:32.262982+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3866936273",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3866936273",
+      "title": "Rook Southern Style",
+      "creator": "",
+      "description": "[h1]Rook - Southern Edition[/h1] Bring the classic Southern card game to your table! Enjoy four-player partnership Rook with fully scripted gameplay, computer opponents, automatic scoring and traditional Southern house rules. Play with friends, challenge the computer, or mix human players and bots. [h2]Features[/h2] [list] [*]1–4 human players with optional computer opponents [*]Beginner, Average and Hard bot difficulties [*]Automatic shuffling, animated dealing and dealer rotation [*]Interactive bidding and private nest selection [*]Click-to-discard and drag-to-play controls [*]Protected hands and automatic rule enforcement [*]Trump-colored playing surface [*]Automatic trick collection and sound effects [*]Last-trick display with highlighted winning card [*]Live scorecards, round summaries and scoring history [*]Automatic scoring and next-round setup [*]Disconnect recovery and host controls [/list] [h2]Southern Edition Rules[/h2] [b]Partnerships[/b] Four players, with partners seated opposite each other. • Yellow & Green • Blue & Red [b]The Deck[/b] All 3s, 4s and 2s are removed except the Black 2. Each player receives 10 cards, five cards form the nest, and one random non-counting card is placed face up on top of the nest and remains out of play. [b]Card Rankings — Highest to Lowest[/b] Black 2 → Rook → 1 → 14 → 13 → 12 → 11 → 10 → 9 → 8 → 7 → 6 → 5 The Black 2 and Rook are always trump. The 1 is the highest ordinary card in each color. [b]Point Values[/b] [list] [*]Black 2 — 25 points [*]Rook — 20 points [*]Each 1 — 15 points [*]Each 10 — 10 points [*]Each 5 — 5 points [*]All other cards — 0 points [/list] [b]Total points per hand — 165[/b] [h2]How to Play[/h2] [b]1. Setup[/b] Choose your seat. The host assigns human players or bots to each position and selects Start Match. [b]2. Bidding[/b] Bidding begins to the dealer's left at 100 and increases in increments of 5, up to 165. Players may bid or pass. Once you pass, you're out of the auction. If everyone passes, the dealer takes the bid at 100. [b]3. The Nest[/b] The winning bidder privately receives the five nest cards. Click five cards to highlight them for discard, confirm your selection and choose trump. Any card may be discarded. The team winning the last trick receives all points in the nest. [b]4. Playing Tricks[/b] The winning bidder leads first. Drag a card to the center of the table to play. [list] [*]Play proceeds clockwise. [*]You must follow the color led whenever possible. [*]If unable to follow color, you may play any card. [*]The Black 2 and Rook must follow trump rules. [*]Highest trump wins, otherwise the highest card of the color led wins. [*]The trick winner leads next. [/list] Illegal plays are automatically returned to your hand. [b]5. Scoring[/b] • Make your bid — Earn all points captured. • Miss your bid — Lose the full amount of your bid. • Opponents always receive their captured points. [h2]Winning the Game[/h2] [b]500 points[/b] — Victory! [b]-300 points[/b] — Automatic loss by mercy rule. If both teams reach 500 in the same round, the highest score wins. An exact tie goes to the bidding team. [h2]Helpful Tips[/h2] • Hold ALT over cards and scorecards for a closer look. • The table color indicates trump. • The highlighted scorecard indicates whose turn it is. • Open the Notebook to review round history. [hr][/hr] Every family has its own way of playing Rook. This edition features the Southern house rules we grew up enjoying. Based on the [url=https://steamcommunity.com/sharedfiles/filedetails/?id=517986155]Original Rook Workshop Mod[/url]. Unofficial fan-made edition. All rights belong to their respective owners. [b]Grab a partner, call your trump, and don't get set![/b]",
+      "thumbnail": "https://images.steamusercontent.com/ugc/16361417996439522976/866F0BFB10DDE7F336719A536D93C282C596ED39/",
+      "preview": "https://images.steamusercontent.com/ugc/16361417996439522976/866F0BFB10DDE7F336719A536D93C282C596ED39/",
+      "keywords": [
+        "Origin Story",
+        "Red Rising"
+      ],
+      "created_at": "2026-12-31T02:56:56+00:00",
+      "found_at": "2026-12-31T20:56:32.262982+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3867094123",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3867094123",
+      "title": "Thundergrounds Draft Mode TTS Special",
+      "creator": "",
+      "description": "Thundergrounds Draft Mode TTS Special Two players build six rosters in Tabletop Simulator, then draft a kill team each from the combined pool. You have 120 points to field 5 to 14 models, including your leader. English rules and cost tables https://docs.google.com/document/d/1GmSYuEwWaxu6o3cbHL-ztyo-Ui5EzqMy1Y0SSa4SdKE/edit?usp=drivesdk HOW TO PLAY IN TABLETOP SIMULATOR Take the Red and Blue seats. Open the Kill Team Picker and choose your team in private. Use the three tabs to build your rosters with + and − or use a preset. Click Ready when you have checked all three. In solo play, you control both sides. Both players reveal their rosters at the same time. Once all six are visible, click Roll D6 to determine who picks a leader first. The table rerolls ties automatically. Click a model’s cost to draft it, or drag it into your area. Use Undo to reverse a pick. Click + on a card to take it. Click Finish draft to place both teams and their cards on KT24 Fork, then choose a game mode under Start Here. BUILDING THE SIX ROSTERS 1. Each player privately selects one team in the Kill Team Picker. Once both players have chosen, each gets two more teams at random. 2. Build all three rosters in secret and click Ready. When both players are ready, reveal all six rosters at once. 3. Only after the reveal, roll a D6 each. Reroll ties. The higher roller is the first player and picks a leader first. All six teams must be different. Exodite Dragon Masters are excluded. Build a full, legal roster for each team, including a LEADER. Choose all weapon loadouts and any rules that must be selected when building the team. DRAFT ORDER 1. Leaders (first player starts) Take turns choosing one leader each from the six teams. Place your leader in your draft area. The remaining leaders are unavailable. 2. Operatives (second player starts) Take turns picking one model from any roster or passing. You can pick again after passing. Two consecutive passes end this stage. 3. Ploys (second player starts) On each turn, take one Strategy Ploy and one Firefight Ploy from any of the six teams. Alternate until each player has four of each type. 4. Equipment (first player starts) Take turns choosing one item of faction equipment at a time. Each player can take up to four items, plus any free equipment. OPERATIVE COSTS Add Wounds and APL, then apply all relevant modifiers. Even after discounts, each model costs at least 5 points. • APL — Add 2 points if APL is above 3. Subtract 2 if it is below 2. • Move — Add 1 point for each inch above 6″. Subtract 1 point for each inch below 6″. • Save — Subtract 1 point for a 5+ Save. • Expendable — Subtract 2 points if Expendable or another rule prevents the operative from scoring victory points. • Piercing — Add 1 point for Piercing 1 or 2 points for Piercing 2. Use the highest value across the operative’s weapon profiles and apply it only once. • Specialist — Add 1 point if the roster limits how many operatives of this type you can take. • Leader — Add 1 point. Leaders do not count as specialists. See below for the extra cost of Fellgor Ravagers and Chaos Cult leaders. A specialist has 8 Wounds, APL 2, Move 6″, a 5+ Save and two weapon profiles with Piercing 1 and Piercing 2. It costs 12 points (8 + 2 − 1 + 2 + 1). LEADERS AND EXCEPTIONS Your kill team gains the faction rules and archetypes of your leader’s original team. Check the extra cost of your leader and which operatives can use their rules. • Astartes — A leader does not grant Astartes to the whole team. Each Astartes operative uses its original team’s version of the rule, including its shooting restrictions. • Hierotek Circle — Only NECRON operatives can reanimate. Always count five operatives for the Kill Op. Reanimation does not restore once-per-battle abilities or spent uses of Limited weapons. • Fellgor Ravagers — The leader costs 20 extra points. Frenzy applies only to CHAOS operatives. • Chaos Cult — The leader costs 10 extra points. Only DEVOTEE operatives can mutate. PLAYING YOUR DRAFTED TEAM Choose a shared keyword for your kill team. Replace the faction keyword on each operative’s profile with it. Wherever possible, use it in place of operative keywords in ploys and faction rules. Free equipment. You get every item that directly interacts with your leader’s faction rule for free. These items do not count towards your four equipment picks. Datacard rules. If an operative’s datacard refers to a faction rule, that rule still applies to the operative. For example, a Plague Marine keeps Poison even if your leader comes from another team. Command points. Each turning point, your team rules, leader and other abilities can generate a combined total of up to 2 CP. USING PLOYS • A specific operative — Choose one of your operatives to fill that role. You cannot choose your leader. • Part of a team — If only some members of the original team have the keyword, count them and assign it to half that many operatives of your choice. For NAVIS, use half the original Elucidian Starstriders NAVIS group. For CULT AGENT, choose one model. • A species keyword — Bonuses and restrictions for GROT or SQUID apply only to models with the corresponding keyword. • A faction ability — If you lack the ability, the condition tied to it cannot trigger. For example, the Tempestus Aquilons’ Hot Drop reroll requires the operative to have dropped in. Duplicate ploys can be drafted from different teams. Only one copy can take effect per turning point. If a rule requires a specific ploy, you can use the rule only if you drafted that ploy. CREDITS AND RESOURCES KT24 Fork — original table by xSpaghettyx KT24 Base Table https://steamcommunity.com/sharedfiles/filedetails/?id=3332999026 Thundergrounds Kill Team Miniature Mode https://steamcommunity.com/sharedfiles/filedetails/?id=3739101318 Datacards by Wen Qualtu https://github.com/Wen-Qualtu/kt-datacards Original KT Map Base Table by Seltro, MoonkeyMod, Focks, Zakanawaner, Ulfmithand, Rebelson666 and others https://steamcommunity.com/sharedfiles/filedetails/?id=2574389665 Tomb World terrain and card packs from a base table fork mod https://steamcommunity.com/sharedfiles/filedetails/?id=3563650422 KTMT (movement tool) https://steamcommunity.com/sharedfiles/filedetails/?id=3172612166 KT Command Node https://steamcommunity.com/sharedfiles/filedetails/3356996125 KT Command Node UI Extender https://steamcommunity.com/sharedfiles/filedetails/?id=3451008956 Volkus Terrain https://steamcommunity.com/profiles/76561198005031827/myworkshopfiles/ Official Kill Team rules download page https://www.warhammer-community.com/en-gb/downloads/kill-team/ Very secret button https://steamcommunity.com/sharedfiles/filedetails/?id=1927856280 Volkus Approved Ops 2025 maps https://steamcommunity.com/workshop/filedetails/?id=3563825086 NEKT Bheta-Decima maps https://steamcommunity.com/sharedfiles/filedetails/?id=3492715167 Octarius maps https://steamcommunity.com/profiles/76561198075018046/myworkshopfiles/ WTC Open 2025 maps https://steamcommunity.com/workshop/filedetails/?id=3496820053",
+      "thumbnail": "https://images.steamusercontent.com/ugc/10269353450479889076/249C088EF452E605CF3C79E155E71B93528E7AAD/",
+      "preview": "https://images.steamusercontent.com/ugc/10269353450479889076/249C088EF452E605CF3C79E155E71B93528E7AAD/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "My Little Scythe",
+        "Origin Story",
+        "Red Rising",
+        "Rolling Realms"
+      ],
+      "created_at": "2026-12-31T09:49:50+00:00",
+      "found_at": "2026-12-31T20:56:32.262982+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3867129835",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3867129835",
+      "title": "Rogue One: A Star Wars Story; The Battle of Scarif Animated!",
+      "creator": "",
+      "description": "The Full space battle of Scarif from the Star Wars film Rogue One: A Star Wars Story. Fully animated Start to finish...",
+      "thumbnail": "https://images.steamusercontent.com/ugc/12746586630031123331/05BE03EC138ABB32865FDEBE7A1A2431A8679FB3/",
+      "preview": "https://images.steamusercontent.com/ugc/12746586630031123331/05BE03EC138ABB32865FDEBE7A1A2431A8679FB3/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2026-12-31T11:06:24+00:00",
+      "found_at": "2026-12-31T20:56:32.262982+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3867137918",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3867137918",
+      "title": "Card Tiles",
+      "creator": "",
+      "description": "A set of tiles for playing Rummy, or even other card games. Tiles are in four colors, with symbols/suits. Two sets labeled 1-13, A, J, Q, and K. Also includes two black and two red jokers. Joker design is from game-icons.net Tiles are toggled to be able to be put into Hand Zones, so there's no need for hidden zones. A grid is set up with cells that are the size of the tiles so they can be easily and neatly laid out on the table.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/17767956554243567124/BC00C5958A74694693A11853826363E876BC6234/",
+      "preview": "https://images.steamusercontent.com/ugc/17767956554243567124/BC00C5958A74694693A11853826363E876BC6234/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities",
+        "Red Rising"
+      ],
+      "created_at": "2026-12-31T11:21:19+00:00",
+      "found_at": "2026-12-31T20:56:32.262982+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3867394251",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3867394251",
+      "title": "Meloetta - Unmatched Custom Fighter [v1.0]",
+      "creator": "",
+      "description": "[h1][i]\"Meloetta is here to grace the world of Unmatched with its serenity! Its cards all revolve around the amount of cards in your hand; hoard every card while in Aria forme, and ditch 'em all while in Pirouette forme. Dance with your cards correctly, and Meloetta & Jigglypuff will sing the tune of victory!\"[/i][/h1] Woah, it's Meloetta! It's like, a character! I think. Yeah. [b]Meloetta[/b] from [u][url=https://bulbapedia.bulbagarden.net/wiki/Meloetta_(Pokémon)]the Pokémon Black & White games[/url][/u] is now a playable character in [i]Unmatched[/i]! Many values in this deck's cards are based on a [b]special variable[/b]... and this variable's value depends on Meloetta's forme! In Aria forme, it's equal to the number of cards in your hand; in Pirouette forme, it's 7 minus the number of cards in your hand. What's more, this form can only be swapped by playing the card [b]Relic Song[/b]; a card whose value ENTIRELY depends on this special variable. You will need to plan out your turns to keep this melody on track! [b]Jigglypuff[/b] appears as Meloetta's sidekick, helping with board presence and sporting a few card tricks of its own. In addition, There's a cosmetic variant that replaces Jigglypuff with Igglybuff. Use it if your collection already has a Jigglypuff! This is just the character, so you'll need to [b]additive load[/b] it onto a game of Unmatched.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/15738573638877814020/5DA4A07CBC74A6C8B632D2F1A143155D2D597069/",
+      "preview": "https://images.steamusercontent.com/ugc/15738573638877814020/5DA4A07CBC74A6C8B632D2F1A143155D2D597069/",
+      "keywords": [
+        "Stamp Swap"
+      ],
+      "created_at": "2026-12-31T18:05:04+00:00",
+      "found_at": "2026-12-31T20:56:32.262982+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3867483067",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3867483067",
+      "title": "NPC Japan Minnies (AI) / miniaturas NPC japonesas (IA)",
+      "creator": "",
+      "description": "Miniaturas hechas 100% con IA. Le pedi imagenes a chatgpt y las converti en objeto con Hunyuan Con mis amigos nos dimos cuenta que hay muy pocas miniaturas de civiles japonesas, asi que me tome el trabajo de hacerlas 100% AI made minnies. Chatgpt made me images, hunyuan made the 3d objects. My friends and I realized that there are very little Japan inspired civilian minnies",
+      "thumbnail": "https://images.steamusercontent.com/ugc/10749822089483577150/B0CCB2F77EA2EB781B508FAB26B3DA8523F6A0E6/",
+      "preview": "https://images.steamusercontent.com/ugc/10749822089483577150/B0CCB2F77EA2EB781B508FAB26B3DA8523F6A0E6/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2026-12-31T20:39:22+00:00",
+      "found_at": "2026-12-31T20:56:32.262982+00:00",
+      "is_new": true
+    },
+    {
       "id": "3866080170",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3866080170",
       "title": "Samba debug",
@@ -126,7 +239,7 @@
       ],
       "created_at": "2026-12-29T21:47:34+00:00",
       "found_at": "2026-12-30T23:51:25.371436+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3866161287",
@@ -141,7 +254,7 @@
       ],
       "created_at": "2026-12-30T00:31:48+00:00",
       "found_at": "2026-12-30T23:51:25.371436+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3866223120",
@@ -156,7 +269,7 @@
       ],
       "created_at": "2026-12-30T03:03:45+00:00",
       "found_at": "2026-12-30T23:51:25.371436+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3866228150",
@@ -171,7 +284,7 @@
       ],
       "created_at": "2026-12-30T03:17:04+00:00",
       "found_at": "2026-12-30T23:51:25.371436+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3866230686",
@@ -188,7 +301,7 @@
       ],
       "created_at": "2026-12-30T03:24:40+00:00",
       "found_at": "2026-12-30T23:51:25.371436+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3866294492",
@@ -203,7 +316,7 @@
       ],
       "created_at": "2026-12-30T06:24:56+00:00",
       "found_at": "2026-12-30T23:51:25.371436+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3866518626",
@@ -219,7 +332,7 @@
       ],
       "created_at": "2026-12-30T15:02:34+00:00",
       "found_at": "2026-12-30T23:51:25.371436+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3866542887",
@@ -236,7 +349,7 @@
       ],
       "created_at": "2026-12-30T15:39:54+00:00",
       "found_at": "2026-12-30T23:51:25.371436+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3866621659",
@@ -252,7 +365,7 @@
       ],
       "created_at": "2026-12-30T17:43:07+00:00",
       "found_at": "2026-12-30T23:51:25.371436+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3866764925",
@@ -267,7 +380,7 @@
       ],
       "created_at": "2026-12-30T21:20:18+00:00",
       "found_at": "2026-12-30T23:51:25.371436+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3866797927",
@@ -282,7 +395,7 @@
       ],
       "created_at": "2026-12-30T22:09:09+00:00",
       "found_at": "2026-12-30T23:51:25.371436+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3865535417",
