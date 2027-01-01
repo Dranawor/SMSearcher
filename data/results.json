@@ -1,6 +1,6 @@
 {
   "scan": {
-    "completed_at": "2026-12-31T20:56:37.771807+00:00",
+    "completed_at": "2027-01-01T21:21:39.363391+00:00",
     "initialized": true,
     "baseline_keywords": [
       "Apiary",
@@ -68,15 +68,15 @@
     },
     "historical_pages_checked": 1,
     "sort": "mostrecent",
-    "started_at": "2026-12-31T20:56:32.262982+00:00",
+    "started_at": "2027-01-01T21:21:32.557787+00:00",
     "window_days": 7,
-    "created_after": 1798501892,
-    "created_before": 1798750592,
+    "created_after": 1798577797,
+    "created_before": 1798838492,
     "keywords_scanned": 29,
     "results_per_page": 50,
     "baseline_at": "2026-10-16T23:00:04.157499+00:00",
-    "last_successful_scan": "2026-12-31T20:56:37.771807+00:00",
-    "new_items_added": 7,
+    "last_successful_scan": "2027-01-01T21:21:39.363391+00:00",
+    "new_items_added": 8,
     "older_unseen_items_rejected": 0,
     "unavailable_items_rejected": 0
   },
@@ -113,6 +113,131 @@
   ],
   "items": [
     {
+      "id": "3866690030",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3866690030",
+      "title": "Between Legends",
+      "creator": "",
+      "description": "A Trading Card Game with a chess-like game board , for 1 to 4 players, as well as PVE!",
+      "thumbnail": "https://images.steamusercontent.com/ugc/13777506078908257237/79B9CE8739EADF2EEA77A5FA99B307D861E9AC19/",
+      "preview": "https://images.steamusercontent.com/ugc/13777506078908257237/79B9CE8739EADF2EEA77A5FA99B307D861E9AC19/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities"
+      ],
+      "created_at": "2026-12-30T19:30:32+00:00",
+      "found_at": "2027-01-01T21:21:32.557787+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3867503800",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3867503800",
+      "title": "CITY BLKOUT",
+      "creator": "",
+      "description": "3x3 Urban map, complete with plently of cover and sightlines.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/17119294796975970879/041F9883F724AFCB8C4C8861716A8DF9699C4162/",
+      "preview": "https://images.steamusercontent.com/ugc/17119294796975970879/041F9883F724AFCB8C4C8861716A8DF9699C4162/",
+      "keywords": [
+        "Between Two Cities"
+      ],
+      "created_at": "2026-12-31T21:13:52+00:00",
+      "found_at": "2027-01-01T21:21:32.557787+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3867557557",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3867557557",
+      "title": "Thrawn's Spoonette Legions REDUX (ALL VEHICLES 2026 UPDATED)",
+      "creator": "",
+      "description": "Spoonette's reupload. The original is broken. This is everything fixed from the original, pluss all new units. The new ones are custom textured by me, so theyre a little rough but i will continue to update said textures as time goes on. The goal is to also add Solar, Mechanicus, and Dark Mech. Maybe theyll be a seperate mod for size though. Leave a comment for issues. ORIGINAL MOD BY BIG TYPHUS DESCRIPTION BELOW All Legions in MkIV. I've (BIG TYPHUS) spent many hours modeling and texturing. Thanks to Seaborne for the unit and tank models that served as my base, and to Imperator Vegetarius for the DOW-style models that serve as backups until I have the photoscanned models. Also thanks for the legions datasheets. Cant find creator name. Sorry.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/10141188918632762063/1945CDF8F63B7B2D5100B7FAB44BD433303BFB74/",
+      "preview": "https://images.steamusercontent.com/ugc/10141188918632762063/1945CDF8F63B7B2D5100B7FAB44BD433303BFB74/",
+      "keywords": [
+        "My Little Scythe",
+        "Origin Story"
+      ],
+      "created_at": "2026-12-31T23:03:13+00:00",
+      "found_at": "2027-01-01T21:21:32.557787+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3867648117",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3867648117",
+      "title": "OCU - Extracurricular Encounters",
+      "creator": "",
+      "description": "OCU is a universe created by my friend and I. A magical university where every character is an OC created by us. This game uses characters both original to our tabletop AU and characters from our world. I modeled the gameplay off of Kinfire Delve and added elements of Earthborne Rangers, making it into something that feels similar but is different and fresh. I'm no artist so this uses ai made versions of our created characters for variety but I assure you that the mechanics and gameplay, the card abilities, basically anything that isn't art, was all me. I hope you have fun playing it. This version includes my first 2 sets and I do plan to create more boss encounters in the future. Until then, enjoy.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/14180191987592205540/2EB61481E4CAD82FC037D0D5ADF628638FBDCFEE/",
+      "preview": "https://images.steamusercontent.com/ugc/14180191987592205540/2EB61481E4CAD82FC037D0D5ADF628638FBDCFEE/",
+      "keywords": [
+        "My Little Scythe",
+        "Origin Story"
+      ],
+      "created_at": "2027-01-01T02:40:38+00:00",
+      "found_at": "2027-01-01T21:21:32.557787+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3868019913",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3868019913",
+      "title": "Serenity [Scripted]",
+      "creator": "",
+      "description": "[url=https://boardgamegeek.com/boardgame/475387/serenity][img]https://i.ibb.co/SXXCqBvW/cta-bgg.png[/img][/url] [url=https://steamcommunity.com/id/Malixx]ABOUT THIS MOD[/url] [img]https://i.ibb.co/pB4pBJWm/separator.png[/img] Serenity is a family-friendly puzzle game of planning and strategy. Each turn, draw a card to determine the color of the token you must move. Think ahead, adapt your plans, and make every swap count as you bring order to the board. Your goal is to transform chaos into order by grouping the four tokens of each color into the same column, arranged from the lowest to the highest value. Plan your moves carefully, optimize every decision, and create the perfect layout! Each player has a 4×8 board with 32 spaces. At the beginning of the game, 32 tokens are placed randomly on the board. The tokens represent 8 colors, each with 4 different values. On your turn, reveal the top card of the deck. The card indicates the color of the token that all players must move by swapping it with another token on their board. Each column containing all four tokens of the same color scores points, with a bonus if the tokens are arranged in ascending order. Every swap can improve one column... or disrupt another. Finding the right balance is the key to victory. [h3]Key Features[/h3] • One-Click Setup • Snap Points • Custom Table Design • Scripted Actions [url=https://steamcommunity.com/id/Malixx]CREDITS[/url] [img]https://i.ibb.co/pB4pBJWm/separator.png[/img] [b]Designer:[/b] Gérald Cattiaux [b]Artist:[/b] Christine Alcouffe [b]Publisher:[/b] Actarus Editions [b]Modder:[/b] Malixx [code][b]Disclaimer[/b]: This is a non-official, fan-made mod. All rights and trademarks related to this game remain the property of their original creators and publishers. This project is not affiliated with or supported by the official creators or publishers. It is shared out of passion to help players discover the original game. If you enjoy this mod, please support the creators by purchasing the official game. For any removal requests, please contact me at [b]malixx.quilt499@slmail.me[/b] and I will respond promptly.[/code]",
+      "thumbnail": "https://images.steamusercontent.com/ugc/9539879545369522478/44E183416AA0B3C79C903DBBADAFEB4A79F2DF15/",
+      "preview": "https://images.steamusercontent.com/ugc/9539879545369522478/44E183416AA0B3C79C903DBBADAFEB4A79F2DF15/",
+      "keywords": [
+        "Origin Story",
+        "Stamp Swap"
+      ],
+      "created_at": "2027-01-01T16:04:56+00:00",
+      "found_at": "2027-01-01T21:21:32.557787+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3868030176",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3868030176",
+      "title": "炸弹克星 By南徐舟",
+      "creator": "",
+      "description": "炸弹克星 完全脚本版 已完成全部汉化，和66个关卡的选关面板及自动化Setup BO[b]esigner:[/b] Hisashi Hayashi [b]Artist:[/b] Dominique Ferland [b]Publisher:[/b] Pegasus Spiele [b]Modder:[/b] Malixx I do not own the rights to the content used in this mod; all intellectual property belongs to the credited individuals and entities. This mod is created for the purpose of introducing the game to new players while respecting the original creators' work. If you enjoy the game, please support its creators by purchasing it through your local store or via online platforms. This mod is entirely fan-made and is not affiliated with or endorsed by the original creators or publishers of the game. If you are the copyright holder of any material used in this mod and wish to have it removed, please reach out to me directly at [b]malixx.quilt499@slmail.me[/b], and I will promptly comply with any DMCA takedown requests.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/13185966263573366835/D4E528C8A37868F324CF212AC26B5F8E049B02ED/",
+      "preview": "https://images.steamusercontent.com/ugc/13185966263573366835/D4E528C8A37868F324CF212AC26B5F8E049B02ED/",
+      "keywords": [
+        "Origin Story"
+      ],
+      "created_at": "2027-01-01T16:19:29+00:00",
+      "found_at": "2027-01-01T21:21:32.557787+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3868142970",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3868142970",
+      "title": "Night Lords (Warhammer: Horus Heresy Army Set)",
+      "creator": "",
+      "description": "AVE DOMINUS NOX! Bringing some Night Lords and First Claw of 10th Company to your tables! Here is my new set of Night Lords for Horus Heresy. Unit List: Konrad Curze (Female ver, lol) Many Command Characters (Praetors, Centurions, Chaplains, Champions, and whoever you wish it will be) First Claw of 10th Company (Talos Valcoran, Adhemar, Cyrion, Mercutian, Ruven, Uzas, Variel the Flayer, Xarl, Sar Zell) Terror Squad Night Raptors Seekers Breacher Squad (Hellsing reference, i dunno why) Tactical Squad Some Melee Guys (Despoilers, Assaults) Legion Inductii (with a stylish knives!) Heavy Support Squad (with all weapons i think) Destroyers (both versions) I made this pack as a gift for a friend who helped me with my other mods, specifically the Craftworld Eldar. Still, I feel it would be a huge crime not to share these guys with you. I made them in a rush, so please point out any bugs or mistakes you come across! Also, if you wanna support me or request a commission, you can contact me here: https://boosty.to/ahashuriel",
+      "thumbnail": "https://images.steamusercontent.com/ugc/11794878335234045196/E6773362F18E0F211948356B2F245292024A5A08/",
+      "preview": "https://images.steamusercontent.com/ugc/11794878335234045196/E6773362F18E0F211948356B2F245292024A5A08/",
+      "keywords": [
+        "My Little Scythe"
+      ],
+      "created_at": "2027-01-01T18:58:57+00:00",
+      "found_at": "2027-01-01T21:21:32.557787+00:00",
+      "is_new": true
+    },
+    {
+      "id": "3868180608",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3868180608",
+      "title": "Netrunner Deck Loader",
+      "creator": "",
+      "description": "This game lets you play Android: Netrunner using any deck that has been published on NRDB (https://netrunnerdb.com/). Input either the deck ID or the deck URL in the UI on the top right, then click spawn deck. This code is somewhat messy, but it gets the job done. I may try to fix some aspects of this later. Do this one at a time, otherwise they may spawn on top of each other. I am working on making it so the deck spawns in a different location for each player. A Netrunenr game is typically two players, but this module allows you to upload any published deck, including NAPD multiplayer decks.",
+      "thumbnail": "https://images.steamusercontent.com/ugc/11597087903805410388/0676137CFABAB3698328B767A9CADFCD1A34E12B/",
+      "preview": "https://images.steamusercontent.com/ugc/11597087903805410388/0676137CFABAB3698328B767A9CADFCD1A34E12B/",
+      "keywords": [
+        "Between Two Castles",
+        "Between Two Cities"
+      ],
+      "created_at": "2027-01-01T19:53:48+00:00",
+      "found_at": "2027-01-01T21:21:32.557787+00:00",
+      "is_new": true
+    },
+    {
       "id": "3866922479",
       "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3866922479",
       "title": "MAGIC! UNOV5.0.1 Nancy Patch! Tabletop 2.0",
@@ -125,7 +250,7 @@
       ],
       "created_at": "2026-12-31T02:24:12+00:00",
       "found_at": "2026-12-31T20:56:32.262982+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3866936273",
@@ -141,7 +266,7 @@
       ],
       "created_at": "2026-12-31T02:56:56+00:00",
       "found_at": "2026-12-31T20:56:32.262982+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3867094123",
@@ -161,7 +286,7 @@
       ],
       "created_at": "2026-12-31T09:49:50+00:00",
       "found_at": "2026-12-31T20:56:32.262982+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3867129835",
@@ -176,7 +301,7 @@
       ],
       "created_at": "2026-12-31T11:06:24+00:00",
       "found_at": "2026-12-31T20:56:32.262982+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3867137918",
@@ -193,7 +318,7 @@
       ],
       "created_at": "2026-12-31T11:21:19+00:00",
       "found_at": "2026-12-31T20:56:32.262982+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3867394251",
@@ -208,7 +333,7 @@
       ],
       "created_at": "2026-12-31T18:05:04+00:00",
       "found_at": "2026-12-31T20:56:32.262982+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3867483067",
@@ -223,7 +348,7 @@
       ],
       "created_at": "2026-12-31T20:39:22+00:00",
       "found_at": "2026-12-31T20:56:32.262982+00:00",
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3866080170",
